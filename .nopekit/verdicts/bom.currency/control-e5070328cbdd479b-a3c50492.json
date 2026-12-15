@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "bom.currency",
+  "rho": "e5070328cbdd479b88d5b89ddc183092036ab092700c539c28826e6d022ef72a",
+  "static": "949ee9b02949ff26439e1b592028434a1c1a0c1bf5ff1da8a0c77d15404154af",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "332b82ba547f002e027c308f028dcefe12a97b48942912861cd206a2846ea4f9",
+      "files": [
+        "<pack:sourcing>/bomlib.py",
+        "<pack:sourcing>/gates/sourcing.py"
+      ]
+    },
+    "selftest": {
+      "digest": "c32dfb60d83d9cba66db3b67512250e342746e17c676133b9767cf616838a59b",
+      "files": {
+        "selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+        "selftest/baseline.json": "02cd94b1c6894e474b395bddc33b540b24321aa132d795d0eb002617a06a6ab9",
+        "selftest/example_bom.json": "b90823efb39a143fc5ef8117c27c784d8f34c23400d649791546f197fac7befc",
+        "selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boms.py:foreign_quote",
+      "expect": "fail",
+      "note": "one line re-quoted in a currency the document holds no fx rate for — the vendor who sends the second quote on their own price list. The part, the quantity, the vendor and the number itself are unchanged; only the currency beside the number is, which is precisely the change a roll-up cannot see and must refuse",
+      "good": "selftest/good_boms.py:baseline_bom",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "5d82d00337566908aa65a00c2edb5ea5c7d6dccd3f297dfa4ce946c6f7d24277",
+    "files": {
+      "<pack:sourcing>/bomlib.py": "d8a43399a09178b12f0fc13ba2125ada8bd63c386abadc308f44f864cb1aa96e",
+      "<pack:sourcing>/selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+      "<pack:sourcing>/selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+    }
+  },
+  "reads": {
+    "params": [],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "bom"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [],
+      "files": {
+        "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "bom"
+    ],
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "lines",
+    "detail": "0 of 10 line(s) priced in a currency this document cannot convert (limit 0) — base USD (the document's 'currency'), 1 line(s) converted at fx_rates (CAP-01:EUR x 1.08)",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boms.py:foreign_quote (one line re-quoted in a currency the document holds no fx rate for — the vendor who sends the second quote on their own price list. The part, the quantity, the vendor and the number itself are unchanged; only the currency beside the number is, which is precisely the change a roll-up cannot see and must refuse): 1 of 10 line(s) priced in a currency this document cannot convert (limit 0): HSG-01 priced in JPY with no fx_rates['JPY'] to reach USD",
+  "measured": 1.0,
+  "limit": 0.0,
+  "units": "lines",
+  "digest": "0f625815f253abb6fa32ddf8a80c902d98a7001a577f3fcaa9919f4fcb3b676e"
+}

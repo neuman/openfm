@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "gate": "pcb.land_pattern",
+  "rho": "f6cdeaaff946f20d78654324f8bdd655c08fe59e76e9e9d44a847ab378047664",
+  "code": {
+    "digest": "331dffc2369bdb296e8106a43400403e2427debfe87408a121a563f63caffa68",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_land_drawings"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_land_drawings"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_land_drawings"
+        ],
+        "5695397aca9e31e22c8c7d26296fbfa6de0149c264cbe3bf6384b3567703db3b"
+      ],
+      [
+        [
+          "pcb_schematic"
+        ],
+        "3ffa8fa82facf7912b9ee7fb8a83bb01487d2e85fac97321c264cf969bdcc88a",
+        "build/pcb/openfm1.kicad_sch"
+      ]
+    ],
+    "files": {
+      "build/pcb/ac7911ba_qfn48_land.json": "4467941e48262eac286821931d56a19f54f9977ddcf580d92d65fa9e3edca39d",
+      "build/pcb/cs4344_msop10_land.json": "ede3be01880c53d080824f1fe24658676b362f9b3f0c4277b1a7df31ee2945ae",
+      "build/pcb/openfm1.kicad_pcb": "6ff5534854f69adb53895eab59109620343dbc6095316e84623c5daefd8dbe95",
+      "build/pcb/openfm1.kicad_sch": "b1af4c20396efc31d30122d0ca46cce3724481840879c23cb1424de1450849a9"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.175,
+    "units": "mm",
+    "comparator": "<=",
+    "settles": "footprint land agrees with the vendor drawing",
+    "detail": "U_DAC pad 7 (AOUTL) sits 0 mm from the drawing's pad 7 after the best rigid fit (no mirror) vs 0.175 mm (half its smaller pad's smaller side); RMS 0 mm over 10 pad(s) paired by function, rotation 0 deg; 2 footprint(s) fitted: U_DAC 0/0.175 mm, U_SOC 0/0.1 mm; U_SOC: 9 unnumbered pad(s) (smd, smd, smd, smd, smd, smd, smd, smd, smd) not judged",
+    "evidence": [
+      "<out>/pcb-kicad/land_pattern.json"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "land-pattern"
+    ],
+    "tier": 0,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "331dffc2369bdb296e8106a43400403e2427debfe87408a121a563f63caffa68"
+  },
+  "digest": "a46c65e4329ef1fb32fdd5cee3ba5a2a49df26723d653e0d5acd63ecd31fa434"
+}

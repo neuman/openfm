@@ -1,0 +1,22 @@
+{
+  "title": "True binary-compatible JieLi AC7911BA JLCPCB PCBA over Amazon dev board",
+  "when": "2026-12-15T09:45:05Z",
+  "summary": "Use JieLi AC7911BA QFN-48 (LCSC C42389637, 1 MiB internal SiP flash) pre-assembled via JLCPCB SMT PCBA with exact FM-1 GPIO, 2x74HC595 matrix, CS4344 I2S DAC, and ST7789 SPI1 wiring so unmodified .fwsc community firmwares (m-vave/fm1_open, Felucca, Fune, m-bootloader) flash directly over USB-C.",
+  "rejected": [
+    {
+      "value": "ESP32-S3 or RP2350 Amazon dev board",
+      "why": "Cannot execute pi32v2 FM-1 binaries or fm1_open closed SDK engine; requires perpetual source ports of every community firmware",
+      "type": "infeasible",
+      "returns_if": {
+        "text": "Community firmwares publish an official portable HAL targeting ESP32-S3/RP2350 or AC7911BA goes permanently out of stock at LCSC"
+      },
+      "input": "hardware-overview"
+    }
+  ],
+  "params_changed": [
+    "soc_part"
+  ],
+  "claims_changed": [
+    "C14"
+  ]
+}

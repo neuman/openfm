@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "bom.complete",
+  "rho": "b67ee63d6e7d512c736794f9898a0f1d3c7a44c3c8e8d3926cfe1033e7d10779",
+  "static": "c884c97f5414c4ff9b41bf9c2aaaba79f52987babf1948bd2a1f0e466a97c8ae",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "9486fd9b9b2b8f05f0e4499faabaa4ffcbb26f773dab614b079bba1337aa8c60",
+      "files": [
+        "<pack:sourcing>/bomlib.py",
+        "<pack:sourcing>/gates/sourcing.py"
+      ]
+    },
+    "selftest": {
+      "digest": "c32dfb60d83d9cba66db3b67512250e342746e17c676133b9767cf616838a59b",
+      "files": {
+        "selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+        "selftest/baseline.json": "02cd94b1c6894e474b395bddc33b540b24321aa132d795d0eb002617a06a6ab9",
+        "selftest/example_bom.json": "b90823efb39a143fc5ef8117c27c784d8f34c23400d649791546f197fac7befc",
+        "selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boms.py:unpriced_line",
+      "expect": "fail",
+      "note": "one line's unit_price blanked out — the single most common real BOM defect. Nothing else about the part changes, and the roll-up that silently treats it as free is exactly what this gate refuses",
+      "good": "selftest/good_boms.py:baseline_bom",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "5d82d00337566908aa65a00c2edb5ea5c7d6dccd3f297dfa4ce946c6f7d24277",
+    "files": {
+      "<pack:sourcing>/bomlib.py": "d8a43399a09178b12f0fc13ba2125ada8bd63c386abadc308f44f864cb1aa96e",
+      "<pack:sourcing>/selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+      "<pack:sourcing>/selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+    }
+  },
+  "reads": {
+    "params": [],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "bom"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [],
+      "files": {
+        "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "bom"
+    ],
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "lines",
+    "detail": "0 of 10 lines not orderable (limit 0) — every line has a part number, a quantity and a usable price",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boms.py:unpriced_line (one line's unit_price blanked out — the single most common real BOM defect. Nothing else about the part changes, and the roll-up that silently treats it as free is exactly what this gate refuses): 1 of 10 lines not orderable (limit 0): HSG-01",
+  "measured": 1.0,
+  "limit": 0.0,
+  "units": "lines",
+  "digest": "77cee361f798b303ca4eb2d1cfc5c7b8579c413a5d673fa63084b3468b267b10"
+}

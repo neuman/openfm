@@ -1,0 +1,19 @@
+{
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ],
+  "chargers": [
+    {
+      "battery": "main_lipo",
+      "charger": "charger",
+      "ratio": 0.995764705882353,
+      "said": "main_lipo: U_CHG MCP73833-AMI/UN holds 4.232 V of the cell's 4.25 V (0.9958) and 0.463 A of its 2 A (0.2315); current set by R_PROG 2.4k"
+    }
+  ],
+  "faults": [],
+  "firmware": [],
+  "notes": [
+    "main_lipo's overcharge under a single fault: pack_pcm (in-pack) at 4.3 V, U_PROT AP9101CK at 4.35 V (thresholds printed, not judged)"
+  ],
+  "unstated": []
+}

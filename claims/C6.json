@@ -1,0 +1,18 @@
+{
+  "statement": "All internal and external parts form a single mechanically retained assembly with no floating parts.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "disconnected parts",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "PCB, TFT module, LiPo pouch, speaker, TPU keymat, knobs, and top/bottom PETG shells must all mate and stay captured without glue.",
+  "tags": ["connectivity"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Assembly contact-graph connectivity check across all placed meshes",
+    "evaluators": ["cad.assembly_connected"]
+  },
+  "requirements": ["R4", "R9"]
+}

@@ -1,0 +1,604 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "cad.assembly_connected",
+  "rho": "5a919690efad4edcb6bd6fad969241b31500ce253978e24e4ff068fc98c28025",
+  "static": "f052caf7b8d0708c0af3f1084f6c80db29bc0522c4dbd8fc4bdedfef21d20fe2",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "c1503e83e386f12513730022287de3f9827a2cd7eac2ba50d07fbe0cce867cf7",
+      "files": [
+        "<pack:cad-solid>/cad_solid_parts.py",
+        "<pack:cad-solid>/gates/_visuals.py",
+        "<pack:cad-solid>/gates/solid.py"
+      ]
+    },
+    "selftest": {
+      "digest": "5318f09c97c33f578df89d2944cc5e9db24c45a7a3bcdee930fb35d8989037b8",
+      "files": {
+        "selftest/bad_bounds.py": "b80b184faa418dd5b987c112228ccaa295c42f2a0b753fdeb0584d8e3a0bd145",
+        "selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+        "selftest/baseline.json": "34a84e8b4514b863f1722b13f33904af7c121037fe9a3c1f36402b8f3805b753",
+        "selftest/check_clash_contact.py": "ca6c5409e4ca52cafbd32cf0c459263d1bb1a634a67ca83004c108a587bf47a0",
+        "selftest/check_connectivity.py": "3cd1b9d2e3620413705f587101c3f08876bf1e32708101398e8daf80064a78ce",
+        "selftest/check_ray_cast.py": "3afe1bc7728fd60066d76ad9b88ba0c031a8ace10fde30e0a6c1b1e65cbee953",
+        "selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582",
+        "selftest/make_baseline_meshes.py": "36a53ea409bbf837d58a6105a58258fd56fba848ea965abbf20a99a660965361",
+        "selftest/meshes/carriage.stl": "14ec580b55c6762d0fb6d6db3e9122d1c9f94e7d6d9bbf23b07a4b5fbc2f2037",
+        "selftest/meshes/cover.stl": "11d95d6a98f7b5ea0db1479cca55a5195b294f7fee2a3b761ba262f57d6e94f3",
+        "selftest/meshes/guide_roller.stl": "f3788ef30bb461e84af67a8386d4233b4fad510621c1b441626fd74069abd341",
+        "selftest/meshes/housing.stl": "8beb118b1373461189ef8fcb0ab35db786e0b5a41d0cab4fb6b5c219297320c3"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_meshes.py:broken_chain",
+      "expect": "fail",
+      "note": "the baseline assembly with the cover lifted 3 mm off the housing rim it is declared to seat on — a lid that is not on the box. One member of one declared chain moved, in the direction this gate measures, and nothing else: the cover is still a valid watertight solid, still inside the envelope, still the right thickness, and now interferes with even less than before. Every other gate in this pack passes it, which is the whole reason this gate exists. The cover is also then attached to nothing at all, so the fixture fires the coverage check and the declared-contact check at once — which is the relationship between the two: the declaration says WHICH contact, coverage says there has to be one",
+      "good": "selftest/good_meshes.py:baseline_meshes",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "a6d9658419ca3f5071bcdef40b264afa9d698f472305c55273e7e25a1725cd2d",
+    "files": {
+      "<pack:cad-solid>/selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+      "<pack:cad-solid>/selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "chain"
+        ],
+        "0fe9b6442da567e597f4d6823e41c4a0fd77ec520489f7e42f430efb18bf596d"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "gap_tol_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "max_gap_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "members"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "reason"
+        ],
+        "6d54bda583d7272677c314571f73e5f15e6ab0ed828a864c89c9b61b75b5a79d"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path",
+          "tol_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "assembly_chains",
+          "clamp_path"
+        ],
+        "e46f74e2cead69ec9d4a652fb56ea4258856aa44abeaa92e9b822d910701838b"
+      ],
+      [
+        [
+          "assembly_chains"
+        ],
+        "a998c795147153b192b34a0dc79d49f145afe824cf0794b8aa93b99d383617db"
+      ],
+      [
+        [
+          "cad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.assembly_chains"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.assembly_joints"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_allow"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.context_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.free_standing_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.linkages"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.mating_chains"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.mating_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.mating_samples"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.mating_tolerance_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.max_mating_gap_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.unattached_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.assembly_chains"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.assembly_joints"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_allow"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.context_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.free_standing_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.linkages"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.mating_chains"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.mating_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.mating_samples"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.mating_tolerance_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.max_mating_gap_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.unattached_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_allow"
+        ],
+        "fbffe8ebbe158bd33d57b461aa5df729faf354050433d639c8f02a10e2b5d599"
+      ],
+      [
+        [
+          "free_standing_parts"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "mating_pairs"
+        ],
+        "c90a42de0bc474568b9b18b90c64ea26ef59a23c0483d2d97269929533b268d0"
+      ],
+      [
+        [
+          "mating_samples"
+        ],
+        "b887e6e12c04feeff4e34731c9c8bb15f174f648fc51c031b6fcd7fc9c22b847",
+        2000
+      ],
+      [
+        [
+          "max_mating_gap_mm"
+        ],
+        "127909532a5e24f347add2b67044be692cea62932cbdb08ebb1ef9f0d2a0cfbe",
+        0.2
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "meshes"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "chain"
+          ],
+          "0fe9b6442da567e597f4d6823e41c4a0fd77ec520489f7e42f430efb18bf596d"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "gap_tol_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "max_gap_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "members"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "reason"
+          ],
+          "6d54bda583d7272677c314571f73e5f15e6ab0ed828a864c89c9b61b75b5a79d"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path",
+            "tol_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "assembly_chains",
+            "clamp_path"
+          ],
+          "e46f74e2cead69ec9d4a652fb56ea4258856aa44abeaa92e9b822d910701838b"
+        ],
+        [
+          [
+            "assembly_chains"
+          ],
+          "a998c795147153b192b34a0dc79d49f145afe824cf0794b8aa93b99d383617db"
+        ],
+        [
+          [
+            "cad"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.assembly_chains"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.assembly_joints"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.clash_allow"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.context_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.free_standing_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.linkages"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.mating_chains"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.mating_pairs"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.mating_samples"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.mating_tolerance_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.max_mating_gap_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.unattached_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.assembly_chains"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.assembly_joints"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.clash_allow"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.context_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.free_standing_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.linkages"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.mating_chains"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.mating_pairs"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.mating_samples"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.mating_tolerance_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.max_mating_gap_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.unattached_parts"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "clash_allow"
+          ],
+          "fbffe8ebbe158bd33d57b461aa5df729faf354050433d639c8f02a10e2b5d599"
+        ],
+        [
+          [
+            "free_standing_parts"
+          ],
+          "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+        ],
+        [
+          [
+            "mating_pairs"
+          ],
+          "c90a42de0bc474568b9b18b90c64ea26ef59a23c0483d2d97269929533b268d0"
+        ],
+        [
+          [
+            "mating_samples"
+          ],
+          "b887e6e12c04feeff4e34731c9c8bb15f174f648fc51c031b6fcd7fc9c22b847",
+          2000
+        ],
+        [
+          [
+            "max_mating_gap_mm"
+          ],
+          "127909532a5e24f347add2b67044be692cea62932cbdb08ebb1ef9f0d2a0cfbe",
+          0.2
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "meshes"
+    ],
+    "measured": 0.0,
+    "limit": 0.2,
+    "units": "mm",
+    "detail": "every one of 4 part(s) is held: one connected assembly, 3 contact(s), loosest carriage/housing at 0.00 mm vs 0.2 mm; 3 declared contact(s) all closed (0 interpenetrating by design), worst carriage/housing 0.00 mm vs 0.2 mm allowed; chain 'clamp_path' continuous over 2 step(s); 4 of 4 parts examined; 6 part pair(s), 3 within contact reach, 3 measured in all at 0.2 mm (max_mating_gap_mm=0.2 mm); 4 part(s) welded at 0.0001 mm on load (carriage, cover, guide_roller...) — a soup format has no vert...",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_meshes.py:broken_chain (the baseline assembly with the cover lifted 3 mm off the housing rim it is declared to seat on — a lid that is not on the box. One member of one declared chain moved, in the direction this gate measures, and nothing else: the cover is still a valid watertight solid, still inside the envelope, still the right thickness, and now interferes with even less than before. Every other gate in this pack passes it, which is the whole reason this gate exists. The cover is also then attached to nothing at all, so the fixture fires the coverage check and the declared-contact check at once — which is the relationship between the two: the declaration says WHICH contact, coverage says there has to be one): 1 part(s) HELD BY NOTHING — worst cover 3.00 mm from housing, the nearest part in the assembly, vs 0.2 mm contact; 1 of 3 declared contact(s) open; chain 'clamp_path' breaks at step 1, cover -> housing (3.0 mm apart); 4 of 4 parts examined; 6 part pair(s), 2 within contact reach, 3 measured in all at 0.2 mm (max_mating_gap_mm=0.2 mm)",
+  "measured": 3.0,
+  "limit": 0.2,
+  "units": "mm",
+  "digest": "5457c00a6e707a478a0a9adec17e4d2048997731f80e6020a4dadf1d0a854182"
+}

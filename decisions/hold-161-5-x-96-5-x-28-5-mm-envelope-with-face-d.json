@@ -1,0 +1,23 @@
+{
+  "title": "Hold 161.5 x 96.5 x 28.5 mm envelope with face-down support-free PETG top shell",
+  "when": "2026-12-15T09:45:06Z",
+  "summary": "Match stock M-VAVE FM-1 outer silhouette (161.5 x 96.5 x 28.5 mm, R10 corners, 6 mm knob shafts) so MakerWorld FM-1 stands, travel covers, and knob caps fit directly; orient top shell face-down at Z=0 with open U-slot top-edge I/O cutouts for zero-support printing.",
+  "rejected": [
+    {
+      "value": "Oversized desktop synth shell (~200 x 120 mm)",
+      "why": "Breaks pocket portability and loses compatibility with the existing MakerWorld FM-1 stand and travel-cover ecosystem",
+      "type": "dominated",
+      "returns_if": {
+        "text": "Physical prototype testing shows 8.8 mm mini key pitch is too cramped for target builders"
+      },
+      "input": "front"
+    }
+  ],
+  "params_changed": [
+    "enclosure_dims"
+  ],
+  "claims_changed": [
+    "C1",
+    "C7"
+  ]
+}

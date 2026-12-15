@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "gate": "bom.process_rules",
+  "rho": "4a62b81dfd5917e589b62d1d9bfbca53b2f426822e0bfe15acb74d3abcfd436a",
+  "code": {
+    "digest": "bf62b9a8b1073a3fc01e85ff9632c74a36bdb648a7eef4f91fd78944c52851af",
+    "files": [
+      "<pack:sourcing>/bomlib.py",
+      "<pack:sourcing>/gates/sourcing.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "currency"
+        ],
+        "80d78a1fa9b71501a051a47776aa3278e6e0fa97b83a72e02141ddfe0d4b486c",
+        "USD"
+      ],
+      [
+        [
+          "bom",
+          "design",
+          "assembly_tier"
+        ],
+        "960dd6dd9f8e30e103448a7b8d3eed2e9138d75613777496d33f3f89fed21095",
+        "fine-pitch"
+      ],
+      [
+        [
+          "bom",
+          "design",
+          "layers"
+        ],
+        "0c8af53f03a602f4527855fceeacacb71355f284d121d5615dc7df5f933a1b13",
+        4
+      ],
+      [
+        [
+          "bom",
+          "design",
+          "min_track_width_mm"
+        ],
+        "127909532a5e24f347add2b67044be692cea62932cbdb08ebb1ef9f0d2a0cfbe",
+        0.2
+      ],
+      [
+        [
+          "bom",
+          "design",
+          "min_via_drill_mm"
+        ],
+        "aa47085259c8f63f2e052875b021e4682affd586c0be916e051a9612334dcc16",
+        0.3
+      ],
+      [
+        [
+          "bom",
+          "design",
+          "surface_finish"
+        ],
+        "faff450494790ef8f8038484645cd4d5688bad701be73b440d6f99ff439a5c14",
+        "ENIG"
+      ],
+      [
+        [
+          "bom",
+          "design"
+        ],
+        "19c4c60a909627098c94d2db5bb59c0e0a92717c605644fc2105aec73767c88a"
+      ],
+      [
+        [
+          "bom",
+          "lines"
+        ],
+        "66498f2b72ee500a9e91493c888e2245e5b545b93871eb8aa76a10eac2ef7122"
+      ],
+      [
+        [
+          "bom",
+          "nre"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "bom",
+          "process_rules"
+        ],
+        "6487a591280e51337cd8c87dc2f609a7c89160abbffa611e47350ec89161d502"
+      ],
+      [
+        [
+          "bom",
+          "product"
+        ],
+        "4a857b332eff1cfd5bc336d4b695359892c740312cc0380691c0193636767755",
+        "OpenFM-1 Open-Source M-VAVE FM-1 Hardware Clone"
+      ],
+      [
+        [
+          "bom",
+          "schema"
+        ],
+        "ec05e2e7609cd37cc85a36007a2adfeb4a5c9daabccdd9a40d8e63996acd2dc4",
+        "nopekit.bom/1"
+      ],
+      [
+        [
+          "bom"
+        ],
+        "054b648d16ba08a7e7f33f4c6714da744f8c7c00a3de044ad4d999bf4b08051f"
+      ],
+      [
+        [
+          "bom.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "violations",
+    "comparator": "<=",
+    "settles": "vendor process capability",
+    "detail": "0 violation(s) of 4 project-supplied rule(s) (limit 0) — design is inside every stated capability",
+    "evidence": [
+      "<out>/bom_process_rules.json",
+      "<out>/bom_process_rules.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "process-rules",
+      "vendor-capability",
+      "manufacturability",
+      "dfm"
+    ],
+    "tier": 0,
+    "pack": "sourcing"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "bf62b9a8b1073a3fc01e85ff9632c74a36bdb648a7eef4f91fd78944c52851af"
+  },
+  "digest": "fef52d827762bb9c901f554890f1a598b0669256421668347ebe5ba92c967b3d"
+}

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "gate": "pcb.parity",
+  "rho": "b628a7f5e9837936ea68b05a0c57268086c5853a19e2f185041c31c34b444099",
+  "code": {
+    "digest": "64515d381f82c0efd5fb7d89b38ae1f7664e455983e9bd1fbe7728ecfebf1768",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ]
+    ],
+    "files": {
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5",
+      "build/pcb/fp-lib-table": null,
+      "build/pcb/openfm1.kicad_dru": null,
+      "build/pcb/openfm1.kicad_pcb": "6e280c67f9f91a143002b591aa73e21d11155e701adcebc82ec1d79729327a4c",
+      "build/pcb/openfm1.kicad_pro": "ed69fe24577028656606ae14ac68d9c543e1e0bf1ac537c47f8d3d0f1e80eaf2",
+      "build/pcb/openfm1.kicad_sch": "4a776424b8a38bf13a678ec34ac8b2e61d92910a5801feefcfce28a1dde24611",
+      "build/pcb/sym-lib-table": null
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+    },
+    "ledger": {},
+    "model": null,
+    "opaque": [
+      "out:pcb-kicad/pcb_parity/drc.json (not written by this gate)",
+      "subprocess:kicad-cli"
+    ]
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "differences",
+    "comparator": "<=",
+    "settles": "schematic to board parity",
+    "detail": "the board matches its schematic: every part, value, footprint and pad net; 24 open pin(s) sit on pads with no net; kicad-cli 9.0.9",
+    "evidence": [
+      "<out>/pcb-kicad/pcb_parity/drc.json",
+      "<out>/pcb-kicad/pcb_parity/kicad-cli.log"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "schematic-parity",
+      "netlist",
+      "net-connectivity"
+    ],
+    "tier": 1,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "64515d381f82c0efd5fb7d89b38ae1f7664e455983e9bd1fbe7728ecfebf1768"
+  },
+  "digest": "1a75fd9b59c90207687543a11af21fc4976ef4824bb3baac31d4025ff2ec8e41"
+}

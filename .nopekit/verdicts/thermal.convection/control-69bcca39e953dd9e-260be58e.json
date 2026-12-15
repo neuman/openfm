@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "thermal.convection",
+  "rho": "69bcca39e953dd9e65be8b10798a344f7da07441bd63fc15edf8ee1c487dc6c7",
+  "static": "1681f835770a2094b0cf46417ef2bff69049e2bf9ab5dd2b2e75b490f150dcff",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "438de784e9f428831646db8bc1939fddd214f05451bd6d97cac6bb3afb149936",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:fan_stopped",
+      "expect": "fail",
+      "note": "the agency driving the convection collapses — forced: the velocity falls to a tenth of design or lower, h going as sqrt(V); natural: the surface-to-fluid difference collapses by the same factor and Rayleigh falls out of the correlation's band. Either way h lands clear below the h the design declared it needs",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "ambient_c"
+        ],
+        "db3abfa7b684a367573ce1b11fc05ae7ef2dd5d599b27f3c12bf6f443c9eee7e",
+        45.0
+      ],
+      [
+        [
+          "char_length_m"
+        ],
+        "58b5b27c8cdc80de8eb95feaa5dc14929b8d1ff17f8b67ae718e2e71325a0a2d",
+        0.12
+      ],
+      [
+        [
+          "convection_geometry"
+        ],
+        "0a180f32b04564dd6b4bf8ccd5f6e2f3ed214e77a94a1c6f2336f3d283c3a808",
+        "flat_plate"
+      ],
+      [
+        [
+          "convection_mode"
+        ],
+        "4e3fffd7b6b73cd8119c9528ee2228de9d443a800c4ae0fe8860db12e9fa3d6f",
+        "forced"
+      ],
+      [
+        [
+          "fluid"
+        ],
+        "e867a51135841af8de9a55de9c9846d308216f6631e1be37c41b4a58a9ef0680",
+        "air"
+      ],
+      [
+        [
+          "h_required_w_m2k"
+        ],
+        "dc7763b01e941c8c84a7bb269e62458200667c85e9fb2c590163f6b4c86d7ab6",
+        12.0
+      ],
+      [
+        [
+          "surface_c"
+        ],
+        "a86c4ef07a368716da0d749fafb3dd5af7bbf3a42fc09b4bbba898ad119d74de",
+        68.0
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.char_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.convection_geometry"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.convection_mode"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fluid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.h_required_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.surface_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.velocity_m_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.char_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.convection_geometry"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.convection_mode"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fluid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.h_required_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.surface_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.velocity_m_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "velocity_m_s"
+        ],
+        "0c321c0856baf0d53a5544f6f49960b6368344ab21ab85a2fd355e5ea14ce94f",
+        0.25
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "ambient_c"
+          ],
+          "db3abfa7b684a367573ce1b11fc05ae7ef2dd5d599b27f3c12bf6f443c9eee7e",
+          45.0
+        ],
+        [
+          [
+            "char_length_m"
+          ],
+          "58b5b27c8cdc80de8eb95feaa5dc14929b8d1ff17f8b67ae718e2e71325a0a2d",
+          0.12
+        ],
+        [
+          [
+            "convection_geometry"
+          ],
+          "0a180f32b04564dd6b4bf8ccd5f6e2f3ed214e77a94a1c6f2336f3d283c3a808",
+          "flat_plate"
+        ],
+        [
+          [
+            "convection_mode"
+          ],
+          "4e3fffd7b6b73cd8119c9528ee2228de9d443a800c4ae0fe8860db12e9fa3d6f",
+          "forced"
+        ],
+        [
+          [
+            "fluid"
+          ],
+          "e867a51135841af8de9a55de9c9846d308216f6631e1be37c41b4a58a9ef0680",
+          "air"
+        ],
+        [
+          [
+            "h_required_w_m2k"
+          ],
+          "dc7763b01e941c8c84a7bb269e62458200667c85e9fb2c590163f6b4c86d7ab6",
+          12.0
+        ],
+        [
+          [
+            "surface_c"
+          ],
+          "a86c4ef07a368716da0d749fafb3dd5af7bbf3a42fc09b4bbba898ad119d74de",
+          68.0
+        ],
+        [
+          [
+            "thermal"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.char_length_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.convection_geometry"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.convection_mode"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fluid"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.h_required_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.surface_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.velocity_m_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.char_length_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.convection_geometry"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.convection_mode"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fluid"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.h_required_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.surface_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.velocity_m_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "velocity_m_s"
+          ],
+          "2034a44889655f1ed1c1c26dff15e350610e006a093e39a0ab8e421505845012",
+          2.5
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 17.67,
+    "limit": 12.0,
+    "units": "W/m2K",
+    "detail": "h=17.7 W/m2K vs 12.0 required (forced flat_plate; Nu=74.4; Blasius/Pohlhausen laminar flat plate, Re=1.59e+04 (laminar), Pr=0.703, Tfilm=329.6 K, L=0.120 m = streamwise length along the flow)",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:fan_stopped (the agency driving the convection collapses — forced: the velocity falls to a tenth of design or lower, h going as sqrt(V); natural: the surface-to-fluid difference collapses by the same factor and Rayleigh falls out of the correlation's band. Either way h lands clear below the h the design declared it needs): h=5.6 W/m2K vs 12.0 required (forced flat_plate; Nu=23.5; Blasius/Pohlhausen laminar flat plate, Re=1.59e+03 (laminar), Pr=0.703, Tfilm=329.6 K, L=0.120 m = streamwise length along the flow)",
+  "measured": 5.588,
+  "limit": 12.0,
+  "units": "W/m2K",
+  "digest": "737d32436a7d8f2d0bc7b45667b7e0d4787080e840253d0db318046bae1698d4"
+}

@@ -1,0 +1,44 @@
+{
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ],
+  "fault_elements_not_counted": [],
+  "hazards": [],
+  "matings": [
+    {
+      "a": "J_BATT",
+      "kind": "battery",
+      "mating": "batt_pack",
+      "modes": [],
+      "source": "Keyed 3-pin JST-PH (B3B-PH-K) battery header mates only with the keyed 3-pin JST-PH pigtail of the DTP704060 2000 mAh cell; 2-pin JST-PH speaker header (J_SPK, B2B-PH-K) has a physically incompatible housing width and cannot mate",
+      "ways": []
+    },
+    {
+      "a": "J_LCD",
+      "kind": "external",
+      "mating": "lcd_fpc",
+      "modes": [],
+      "source": "Hirose FH12-10S-0.5SH 10-pin 0.5 mm bottom-contact ZIF FPC connector with 10-way stiffener slot; single-sided bottom contacts prevent reverse-orientation electrical contact and housing width prevents partial-pin shift",
+      "ways": []
+    },
+    {
+      "a": "J_USB",
+      "kind": "external",
+      "mating": "usb_cable",
+      "modes": [],
+      "source": "USB Type-C 16-pin sink receptacle is symmetric and reversible by specification; cannot be mis-mated or inserted reversed",
+      "ways": []
+    }
+  ],
+  "protected": [],
+  "reversed_batteries": [],
+  "source_meets_signal": [],
+  "sources": [
+    "J_USB's VBUS",
+    "VSYS (beyond F_BAT)",
+    "main_lipo's +",
+    "rail 3V3",
+    "rail VBUS",
+    "rail VSYS"
+  ]
+}

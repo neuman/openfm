@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" width="520" height="150" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">
+  <rect width="520" height="150" fill="#ffffff"/>
+  <text x="24" y="24" fill="#111827" font-size="12" font-weight="600">cad.watertight — Watertightness audit</text>
+  <text x="24" y="40" fill="#4b5563" font-size="10">11 part(s), 0 bad edge(s)</text>
+  <line x1="24" y1="47" x2="496" y2="47" stroke="#111827" stroke-width="1.2"/>
+  <line x1="24" y1="69.0" x2="496" y2="69.0" stroke="#d1d5db" stroke-width="0.7"/>
+  <text x="28" y="62.0" fill="#111827" font-size="10.5">Parts inspected</text>
+  <text x="410" y="62.0" fill="#111827" font-size="10.5" font-weight="600" text-anchor="end">11</text>
+  <text x="490" y="62.0" fill="#15803d" font-size="10" font-weight="700" text-anchor="end">OK</text>
+  <line x1="24" y1="93.0" x2="496" y2="93.0" stroke="#d1d5db" stroke-width="0.7"/>
+  <text x="28" y="86.0" fill="#111827" font-size="10.5">Open edges</text>
+  <text x="410" y="86.0" fill="#111827" font-size="10.5" font-weight="600" text-anchor="end">0</text>
+  <text x="490" y="86.0" fill="#15803d" font-size="10" font-weight="700" text-anchor="end">OK</text>
+  <line x1="24" y1="117.0" x2="496" y2="117.0" stroke="#d1d5db" stroke-width="0.7"/>
+  <text x="28" y="110.0" fill="#111827" font-size="10.5">Non-manifold edges</text>
+  <text x="410" y="110.0" fill="#111827" font-size="10.5" font-weight="600" text-anchor="end">0</text>
+  <text x="490" y="110.0" fill="#15803d" font-size="10" font-weight="700" text-anchor="end">OK</text>
+</svg>

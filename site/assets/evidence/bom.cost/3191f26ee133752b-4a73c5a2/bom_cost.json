@@ -1,0 +1,164 @@
+{
+  "build_quantity": 5,
+  "currency": "USD",
+  "lines": [
+    {
+      "ref": "PCB-6L",
+      "vendor": "JLCPCB",
+      "vendor_pn": "JLC-6L-153x88-ENIG",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 11.8,
+      "extended": 59.0
+    },
+    {
+      "ref": "IC-AC7911BA",
+      "vendor": "LCSC / JLCPCB PCBA",
+      "vendor_pn": "C42389637",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 2.45,
+      "extended": 12.25
+    },
+    {
+      "ref": "IC-CS4344",
+      "vendor": "LCSC / DigiKey",
+      "vendor_pn": "CS4344-CZZR",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 2.1,
+      "extended": 10.5
+    },
+    {
+      "ref": "IC-LOGIC-AUDIO",
+      "vendor": "LCSC / JLCPCB PCBA",
+      "vendor_pn": "OPENFM1-IC-KIT",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 3.6,
+      "extended": 18.0
+    },
+    {
+      "ref": "IC-PWR-RF",
+      "vendor": "LCSC / DigiKey",
+      "vendor_pn": "OPENFM1-PWR-RF-KIT",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 4.2,
+      "extended": 21.0
+    },
+    {
+      "ref": "SW-EVQP2",
+      "vendor": "LCSC / JLCPCB PCBA",
+      "vendor_pn": "EVQP2A02B",
+      "qty_per_unit": 41,
+      "needed": 205.0,
+      "purchased": 210.0,
+      "unit_price": 0.14,
+      "extended": 29.4
+    },
+    {
+      "ref": "PASSIVES-LEDS",
+      "vendor": "JLCPCB PCBA",
+      "vendor_pn": "OPENFM1-PASSIVES",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 3.2,
+      "extended": 16.0
+    },
+    {
+      "ref": "CONN-SMD",
+      "vendor": "LCSC / DigiKey",
+      "vendor_pn": "OPENFM1-CONN-KIT",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 4.15,
+      "extended": 20.75
+    },
+    {
+      "ref": "PCBA-SVC",
+      "vendor": "JLCPCB",
+      "vendor_pn": "JLC-PCBA-STD-5",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 14.5,
+      "extended": 72.5
+    },
+    {
+      "ref": "DISP-TFT",
+      "vendor": "Amazon",
+      "vendor_pn": "AMZ-ST7789-154-240",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 6.95,
+      "extended": 34.75
+    },
+    {
+      "ref": "BAT-LIPO",
+      "vendor": "Amazon",
+      "vendor_pn": "AMZ-LIPO-704060-3P",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 9.5,
+      "extended": 47.5
+    },
+    {
+      "ref": "SPK-28MM",
+      "vendor": "Amazon",
+      "vendor_pn": "AMZ-SPK-28MM-JST2",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 6.0,
+      "unit_price": 2.8,
+      "extended": 16.8
+    },
+    {
+      "ref": "CTRL-ENCPOT",
+      "vendor": "Amazon / DigiKey",
+      "vendor_pn": "AMZ-EC11E-7-RK09K-1",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 9.8,
+      "extended": 49.0
+    },
+    {
+      "ref": "HW-FASTENERS",
+      "vendor": "Amazon",
+      "vendor_pn": "AMZ-M2X14-BH-INS-KIT",
+      "qty_per_unit": 1,
+      "needed": 5.0,
+      "purchased": 5.0,
+      "unit_price": 1.6,
+      "extended": 8.0
+    }
+  ],
+  "unpriced": [],
+  "parts_total": 415.45,
+  "vendor_subtotals": {
+    "Amazon": 107.05,
+    "Amazon / DigiKey": 49.0,
+    "JLCPCB": 131.5,
+    "JLCPCB PCBA": 16.0,
+    "LCSC / DigiKey": 52.25,
+    "LCSC / JLCPCB PCBA": 59.65
+  },
+  "order_minimum_shortfalls": [],
+  "order_minimum_unmatched": [],
+  "order_minimum_total": 0,
+  "charges": [],
+  "charge_total": 0,
+  "nre_per_unit": 0.0,
+  "run_total": 415.45,
+  "per_unit": 83.09
+}

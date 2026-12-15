@@ -1,0 +1,18 @@
+{
+  "statement": "OpenFM-1 KiCad 9 schematic and routed PCB pass KiCad DRC, ERC, schematic-to-PCB parity, zero unconnected nets, JLCPCB standard fab limits, pin-name checks, land-pattern checks, 2.4 GHz antenna keep-out, and IPC-2221 trace heating <= 10 C.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "PCB/schematic rule violations",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "JLCPCB SMT PCBA requires a DRC/ERC-clean, fully routed board matching the schematic with valid land patterns, trace widths, and clear RF keep-out.",
+  "tags": ["pcb-model-validity", "pin-map", "land-pattern", "trace-width", "design-rules", "copper-connectivity", "electrical-rules", "schematic-parity", "fab-limits", "antenna-keepout"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Run KiCad 9.0.9 CLI DRC/ERC/parity/fab-rules/antenna-keepout plus IPC-2221 trace heating and land-pattern checks",
+    "evaluators": ["pcb.board_readable", "pcb.pin_names", "pcb.land_pattern", "pcb.net_width", "pcb.drc", "pcb.unconnected", "pcb.erc", "pcb.parity", "pcb.fab_rules", "pcb.antenna_keepout"]
+  },
+  "requirements": ["R1", "R2", "R6"]
+}

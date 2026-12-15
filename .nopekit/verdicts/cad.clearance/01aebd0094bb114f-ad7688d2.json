@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "gate": "cad.clearance",
+  "rho": "01aebd0094bb114fd1c1dbd8b0b1c1ae12db85b68d1d3bee78d31a2aeb276365",
+  "code": {
+    "digest": "494e32f3451a29b3ed81f4a6205967ca9764354e0db3634442d5cf5699abb03e",
+    "files": [
+      "<pack:cad-solid>/cad_solid_parts.py",
+      "<pack:cad-solid>/gates/_visuals.py",
+      "<pack:cad-solid>/gates/solid.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "cad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clearance_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clearance_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clearance_pairs"
+        ],
+        "70bdffb508bfa5cf4827c4f21f0174462189e9cef2d4543e4a13956e43a305ba"
+      ],
+      [
+        [
+          "meshes",
+          "bottom_shell"
+        ],
+        "ccc4d52327800355400f0b710beddd43c13b1363518537cd459eb05d90e6adf5",
+        "build/cad/bottom_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "inserts_set"
+        ],
+        "75317796ce9cce6de8fc5a407e75f3684bc0435d8effe71b155459da5ff9a17d",
+        "build/cad/inserts_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "knobs_set"
+        ],
+        "4809b033f583d01236a2723b88a2de9aad338b5220e7839c531f42dc170517bf",
+        "build/cad/knobs_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "lipo_battery"
+        ],
+        "2f16a6efcbfcd35354ad8987f69a000f962e8892261b8e3b87bdd5d8ad0f021d",
+        "build/cad/lipo_battery.stl"
+      ],
+      [
+        [
+          "meshes",
+          "main_pcb"
+        ],
+        "9e3342cec662e72bf61b19e34053ca4c88ff212c817707177c35e9cc7c610c9b",
+        "build/cad/main_pcb.stl"
+      ],
+      [
+        [
+          "meshes",
+          "screws_set"
+        ],
+        "fead09def9309a643811ce42bb5a68c78e363df2ea81d5ad372f16628b185af2",
+        "build/cad/screws_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "speaker_28mm"
+        ],
+        "5e4b2c1876168283531f05e153ffd1d5144bb58cec8ae56a0cfaeb3751e593c4",
+        "build/cad/speaker_28mm.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tft_module"
+        ],
+        "d0d084808b9e388a61642e6aa0db4f693a0458688c327a39b949131539350d0c",
+        "build/cad/tft_module.stl"
+      ],
+      [
+        [
+          "meshes",
+          "top_shell"
+        ],
+        "8699ac5cd13dfbc645fb6be0c8b3afd789bb242d9fcd2d51becd539358c55984",
+        "build/cad/top_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_feet"
+        ],
+        "7e2c714a9438feeabc673a505b9aa4fdfe42203ffa231767362f572ccda77f6f",
+        "build/cad/tpu_feet.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_keymat"
+        ],
+        "63d12e9e3ac1e63001e64a55c7c2a2dc2bd6a39bed01401b812b528447b0a35b",
+        "build/cad/tpu_keymat.stl"
+      ],
+      [
+        [
+          "meshes"
+        ],
+        "d416b54a3564b294413342c90f2c9e76271a8755e4e214a479b8f5c5e31038cf"
+      ]
+    ],
+    "files": {
+      "build/cad": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/cad/bottom_shell.stl": "1bb98ce54f71dd7dcdad2fcb6cc9d94961c1a41180a1c4675c864363748ec553",
+      "build/cad/inserts_set.stl": "fac894e818d79667e3fb55870b4c10016e8cb5fb7607a75b7f373f0230524093",
+      "build/cad/knobs_set.stl": "ef640eafe451351ce72af354af3377fd525efe9fb15fc3572c3a0a4abf913f14",
+      "build/cad/lipo_battery.stl": "8035399e496ebdca5603a78e6c0930b230a8f0449f7fd3658998a554816caf0e",
+      "build/cad/main_pcb.stl": "b582e34f89c455cf2b1f4733596f92c75a05556fbda52e16636099d7b71a4a3a",
+      "build/cad/screws_set.stl": "a4bdc4142cac5d85337198f58361101b087123822ff3fb2a27a327c53e7575ae",
+      "build/cad/speaker_28mm.stl": "8dda29dc9ec25c3bd5f304d892c964c409e12293961d5cfe8e248d44541e0524",
+      "build/cad/tft_module.stl": "78c93dacbada13db2caf42a034a0d1c29178236261a143e560ec2eab8062f39a",
+      "build/cad/top_shell.stl": "aab61600dec6f04a3eae0c21da7100bc97fc51eef022f8f5713d4a438621982a",
+      "build/cad/tpu_feet.stl": "3b9e224b6a3f628a0e2b281cccd561d58e2a2b694783304de3489aa5e1c6dc87",
+      "build/cad/tpu_keymat.stl": "eb24dc5a3a09eb491d1285fd42025c48dd47aae877b3a8f07a3a9f84ad9d8d67"
+    },
+    "dirs": {},
+    "ledger": {
+      "acceptance-shape:clearance": "5d17480100a865c3b5f5abefc939ad872e28ce77252ce32c386e3d37c7fe0915",
+      "acceptance:clearance": "b480a0dc5d1bdd25e190c2e2e8a0c6e59f7928752ddfd4db2979caf0bf1c4866"
+    },
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {
+    "manifold3d": "unknown",
+    "numpy": "2.0.0",
+    "trimesh": "5.1.1"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0.5,
+    "limit": 0.35,
+    "units": "mm",
+    "comparator": ">=",
+    "settles": "minimum clearance",
+    "detail": "least clearance 0.5000 mm between knobs_set and top_shell vs >= 0.35 mm, over 4 declared pair(s); 11 part(s) welded at 0.0001 mm on load (bottom_shell, inserts_set, knobs_set...) — a soup format has no vertex identity of its own",
+    "evidence": [
+      "<out>/cad-solid/clearance.json"
+    ],
+    "locators": [],
+    "claims": [
+      "clearance"
+    ],
+    "tier": 1,
+    "pack": "cad-solid"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "494e32f3451a29b3ed81f4a6205967ca9764354e0db3634442d5cf5699abb03e"
+  },
+  "digest": "c6099ff7d35b2db009c51387ac1c1be077af46c35709802f0210572076d521c6"
+}

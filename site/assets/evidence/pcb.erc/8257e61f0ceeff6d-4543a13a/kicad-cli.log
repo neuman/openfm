@@ -1,0 +1,5 @@
+kicad-cli sch erc --severity-all --exit-code-violations --format json --units mm -o /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_erc/erc.json /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_erc/openfm1.kicad_sch
+exit 0
+Found 0 violations
+Saved ERC Report to /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_erc/erc.json
+

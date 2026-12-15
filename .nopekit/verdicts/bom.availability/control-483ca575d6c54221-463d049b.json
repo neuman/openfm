@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "bom.availability",
+  "rho": "483ca575d6c54221c8cc6971858acc86a936354f81e762429da761b629361456",
+  "static": "717e8afff0d5e332d44aa3cc349f47558435665b77976a630fe89727f6af6424",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "c2f5aae7c31fa07c400bf74e07fcbf1666485cf9f2e19084d65acef7f127796e",
+      "files": [
+        "<pack:sourcing>/bomlib.py",
+        "<pack:sourcing>/gates/sourcing.py"
+      ]
+    },
+    "selftest": {
+      "digest": "c32dfb60d83d9cba66db3b67512250e342746e17c676133b9767cf616838a59b",
+      "files": {
+        "selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+        "selftest/baseline.json": "02cd94b1c6894e474b395bddc33b540b24321aa132d795d0eb002617a06a6ab9",
+        "selftest/example_bom.json": "b90823efb39a143fc5ef8117c27c784d8f34c23400d649791546f197fac7befc",
+        "selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boms.py:end_of_life",
+      "expect": "fail",
+      "note": "one line's lifecycle moved to 'eol' — the notice that arrives by email and gets filed. Price, quantity and vendor are unchanged; only the part's future is",
+      "good": "selftest/good_boms.py:baseline_bom",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "5d82d00337566908aa65a00c2edb5ea5c7d6dccd3f297dfa4ce946c6f7d24277",
+    "files": {
+      "<pack:sourcing>/bomlib.py": "d8a43399a09178b12f0fc13ba2125ada8bd63c386abadc308f44f864cb1aa96e",
+      "<pack:sourcing>/selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+      "<pack:sourcing>/selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "build_quantity"
+        ],
+        "7a6698962fc4b131bf6064df3022900624747890255755d87eb3defae4fff2ee",
+        500
+      ],
+      [
+        [
+          "lead_time_budget_weeks"
+        ],
+        "528065cdf04781e96a91aa60ec8a4358b8be7dfedc02c1118e1e54a14d92d03b",
+        16
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "bom"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "bom",
+            "build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom",
+            "lead_time_budget_weeks"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.lead_time_budget_weeks"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "build_quantity"
+          ],
+          "7a6698962fc4b131bf6064df3022900624747890255755d87eb3defae4fff2ee",
+          500
+        ],
+        [
+          [
+            "lead_time_budget_weeks"
+          ],
+          "528065cdf04781e96a91aa60ec8a4358b8be7dfedc02c1118e1e54a14d92d03b",
+          16
+        ],
+        [
+          [
+            "sourcing"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.lead_time_budget_weeks"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {
+        "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "bom"
+    ],
+    "measured": 12.0,
+    "limit": 16.0,
+    "units": "weeks",
+    "detail": "longest lead 12 wk (U2); vs 16 wk budget; 0 unknown, 0 EOL, 1 flagged; watch: REG-01:nrnd",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boms.py:end_of_life (one line's lifecycle moved to 'eol' — the notice that arrives by email and gets filed. Price, quantity and vendor are unchanged; only the part's future is): longest lead 12 wk (U2); vs 16 wk budget; 0 unknown, 1 EOL, 1 flagged; EOL: HSG-01; watch: REG-01:nrnd",
+  "measured": 12.0,
+  "limit": 16.0,
+  "units": "weeks",
+  "digest": "63602f9f4e424121f5613695e44cb21080bfcbd093bfd7fba527ff1f0fd218da"
+}

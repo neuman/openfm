@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/MIDI-and-USB.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "50965beea7c7a778c46138ff453b4ea44000bc523d14ea703248c081d83689a1",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "USB 1.1 full-speed composite MIDI+UAC1 on USB0 D+/D-; TRS MIDI-in Type-A optocoupled to PH8 UART1 RX at 31250 baud",
+      "grounds": [
+        "usb_midi",
+        "trs_midi_in"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

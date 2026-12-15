@@ -1,0 +1,23 @@
+{
+  "title": "95A TPU compliant keymat over JLCPCB-assembled EVQP0 soft-touch SMD switches",
+  "when": "2026-12-15T09:45:05Z",
+  "summary": "Use 95A TPU (1.0 mm living-hinge membrane, 0.45 mm radial bezel clearance) over 41 JLCPCB-assembled Panasonic EVQP0 soft-touch silicone-dome SMD switches, eliminating 82+ manual solder joints and printing cleanly on any 0.4 mm modern multimaterial FDM printer.",
+  "rejected": [
+    {
+      "value": "85A TPU or carbon-pill elastomer pad",
+      "why": "85A TPU jams frequently on AMS/Bowden-adjacent setups; custom carbon-pill silicone molding costs thousands in NRE tooling",
+      "type": "dominated",
+      "returns_if": {
+        "text": "Low-cost open-source 27-key carbon-pill silicone mats become commercially stocked on Amazon/LCSC"
+      },
+      "input": "teardown"
+    }
+  ],
+  "params_changed": [
+    "switch_count"
+  ],
+  "claims_changed": [
+    "C4",
+    "C5"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "fm1.netlist_parity",
+  "rho": "d25406079343b7278687988bddd9d112ba3970601484b1776409f87523496691",
+  "static": "caf616c29506dbd1ec7a885e46ff16c47fa98df43f1d8891329916509ad07bea",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "49440c6cef23c10af666e6e49061c4691decd8fa3a4f2248990e00c763152fdd",
+      "files": [
+        "gates/fm1_parity.py",
+        "model/openfm1_spec.py"
+      ]
+    },
+    "selftest": {
+      "digest": "14730ea68e1df01d4de06f04d8f9636d43ba2c7e107a514861f14efa3975f714",
+      "files": {
+        "selftest/assets/fm1_reference.kicad_pcb": "6e280c67f9f91a143002b591aa73e21d11155e701adcebc82ec1d79729327a4c",
+        "selftest/bad_openfm1.py": "af46c6d38414e4f51d63f36252352792b6f11e0cd11b99b0110d1686bda1bb6d",
+        "selftest/known_good.py": "725e1d914059937ccd395718337997938be742b562413d5d63d3ce5d3c573077"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_openfm1.py:broken_pa2_and_matrix",
+      "expect": "fail",
+      "note": "Disconnects PA2 from 74HC595 /OE and swaps matrix column on key F3; gate must fail.",
+      "good": "selftest/known_good.py:known_good_parity",
+      "mutation": true
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "db215cf31a87266fee34718de1dfb49823e83f18173e6027f57cc189efd3e292",
+    "files": {
+      "selftest/bad_openfm1.py": "af46c6d38414e4f51d63f36252352792b6f11e0cd11b99b0110d1686bda1bb6d",
+      "selftest/known_good.py": "725e1d914059937ccd395718337997938be742b562413d5d63d3ce5d3c573077"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "fm1"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "fm1.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "7bf59e7ee28b7b641a0ff134f6355f04865f90a7e4953431368010094d142138",
+        "<out:controls>/fm1.netlist_parity/openfm1_broken_parity.kicad_pcb"
+      ]
+    ],
+    "files": {
+      ".": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": [
+      "out:controls/fm1.netlist_parity/openfm1_broken_parity.kicad_pcb (not written by this gate)"
+    ]
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "fm1"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "fm1.pcb_board"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb_board"
+          ],
+          "a0be5a572881d9b812b80db576a15f4cb13e3fd09acd25a123849691cea82923",
+          "<root>/selftest/assets/fm1_reference.kicad_pcb"
+        ]
+      ],
+      "files": {
+        ".": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "count",
+    "detail": "All 41 keys/buttons, 42 LEDs, 7 encoders, 2x74HC595 (PA2 /OE+BL), ST7789 SPI1, CS4344 I2S, MIDI-In, ADC, and USB0 match felucca-bsp pin-for-pin",
+    "goalpost": []
+  },
+  "mutation": {
+    "runs": 0,
+    "boundary": "at-limit",
+    "results": [],
+    "inconclusive": [],
+    "not_mutated": []
+  },
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_openfm1.py:broken_pa2_and_matrix (Disconnects PA2 from 74HC595 /OE and swaps matrix column on key F3; gate must fail.): 2 FM-1 pin-parity mismatch(es): 74HC595 chain: U_SR1.13 expected LCD_BL_OE, got GND; Diode K0 col: D_K0.1 expected COL3, got COL0",
+  "measured": 2.0,
+  "limit": 0.0,
+  "units": "count",
+  "digest": "ecc48406b9551599c702762adc46ad13e356b017cc50e11040ace0a754754493"
+}

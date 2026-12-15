@@ -1,0 +1,458 @@
+{
+  "fits": [
+    {
+      "drawing": "build/pcb/cs4344_msop10_land.json",
+      "paired_by": "function",
+      "pairs": [
+        {
+          "board_pad": "7",
+          "drawing_pad": "7",
+          "function": "AOUTL",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "10",
+          "drawing_pad": "10",
+          "function": "AOUTR",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "6",
+          "drawing_pad": "6",
+          "function": "FILT+",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "8",
+          "drawing_pad": "8",
+          "function": "GND",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "3",
+          "drawing_pad": "3",
+          "function": "LRCK",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "4",
+          "drawing_pad": "4",
+          "function": "MCLK",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "1",
+          "drawing_pad": "1",
+          "function": "SDIN",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "9",
+          "drawing_pad": "9",
+          "function": "VA",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "5",
+          "drawing_pad": "5",
+          "function": "VQ",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "2",
+          "drawing_pad": "2",
+          "function": "~{DEM}/SCLK",
+          "limit_mm": 0.175,
+          "residual_mm": 0.0
+        }
+      ],
+      "ref": "U_DAC",
+      "rms_mm": 0.0,
+      "rotation_deg": 0.0,
+      "search": "every assignment (1)",
+      "source": "Cirrus Logic CS4344 datasheet DS613F5 10-pin MSOP land pattern",
+      "worst": {
+        "board_pad": "7",
+        "drawing_pad": "7",
+        "function": "AOUTL",
+        "limit_mm": 0.175,
+        "of_limit": 0.0,
+        "residual_mm": 0.0
+      }
+    },
+    {
+      "drawing": "build/pcb/ac7911ba_qfn48_land.json",
+      "paired_by": "function",
+      "pairs": [
+        {
+          "board_pad": "1",
+          "drawing_pad": "1",
+          "function": "Pin_1",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "10",
+          "drawing_pad": "10",
+          "function": "Pin_10",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "11",
+          "drawing_pad": "11",
+          "function": "Pin_11",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "12",
+          "drawing_pad": "12",
+          "function": "Pin_12",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "13",
+          "drawing_pad": "13",
+          "function": "Pin_13",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "14",
+          "drawing_pad": "14",
+          "function": "Pin_14",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "15",
+          "drawing_pad": "15",
+          "function": "Pin_15",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "16",
+          "drawing_pad": "16",
+          "function": "Pin_16",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "17",
+          "drawing_pad": "17",
+          "function": "Pin_17",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "18",
+          "drawing_pad": "18",
+          "function": "Pin_18",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "19",
+          "drawing_pad": "19",
+          "function": "Pin_19",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "2",
+          "drawing_pad": "2",
+          "function": "Pin_2",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "20",
+          "drawing_pad": "20",
+          "function": "Pin_20",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "21",
+          "drawing_pad": "21",
+          "function": "Pin_21",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "22",
+          "drawing_pad": "22",
+          "function": "Pin_22",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "23",
+          "drawing_pad": "23",
+          "function": "Pin_23",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "24",
+          "drawing_pad": "24",
+          "function": "Pin_24",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "25",
+          "drawing_pad": "25",
+          "function": "Pin_25",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "26",
+          "drawing_pad": "26",
+          "function": "Pin_26",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "27",
+          "drawing_pad": "27",
+          "function": "Pin_27",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "28",
+          "drawing_pad": "28",
+          "function": "Pin_28",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "29",
+          "drawing_pad": "29",
+          "function": "Pin_29",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "3",
+          "drawing_pad": "3",
+          "function": "Pin_3",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "30",
+          "drawing_pad": "30",
+          "function": "Pin_30",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "31",
+          "drawing_pad": "31",
+          "function": "Pin_31",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "32",
+          "drawing_pad": "32",
+          "function": "Pin_32",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "33",
+          "drawing_pad": "33",
+          "function": "Pin_33",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "34",
+          "drawing_pad": "34",
+          "function": "Pin_34",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "35",
+          "drawing_pad": "35",
+          "function": "Pin_35",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "36",
+          "drawing_pad": "36",
+          "function": "Pin_36",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "37",
+          "drawing_pad": "37",
+          "function": "Pin_37",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "38",
+          "drawing_pad": "38",
+          "function": "Pin_38",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "39",
+          "drawing_pad": "39",
+          "function": "Pin_39",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "4",
+          "drawing_pad": "4",
+          "function": "Pin_4",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "40",
+          "drawing_pad": "40",
+          "function": "Pin_40",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "41",
+          "drawing_pad": "41",
+          "function": "Pin_41",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "42",
+          "drawing_pad": "42",
+          "function": "Pin_42",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "43",
+          "drawing_pad": "43",
+          "function": "Pin_43",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "44",
+          "drawing_pad": "44",
+          "function": "Pin_44",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "45",
+          "drawing_pad": "45",
+          "function": "Pin_45",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "46",
+          "drawing_pad": "46",
+          "function": "Pin_46",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "47",
+          "drawing_pad": "47",
+          "function": "Pin_47",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "48",
+          "drawing_pad": "48",
+          "function": "Pin_48",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "49",
+          "drawing_pad": "49",
+          "function": "Pin_49",
+          "limit_mm": 2.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "5",
+          "drawing_pad": "5",
+          "function": "Pin_5",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "6",
+          "drawing_pad": "6",
+          "function": "Pin_6",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "7",
+          "drawing_pad": "7",
+          "function": "Pin_7",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "8",
+          "drawing_pad": "8",
+          "function": "Pin_8",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        },
+        {
+          "board_pad": "9",
+          "drawing_pad": "9",
+          "function": "Pin_9",
+          "limit_mm": 0.1,
+          "residual_mm": 0.0
+        }
+      ],
+      "ref": "U_SOC",
+      "rms_mm": 0.0,
+      "rotation_deg": 0.0,
+      "search": "every assignment (1)",
+      "source": "JEDEC MO-220 / JieLi AC7911B QFN-48 6x6mm 0.4mm pitch land pattern (LCSC C42389637)",
+      "worst": {
+        "board_pad": "1",
+        "drawing_pad": "1",
+        "function": "Pin_1",
+        "limit_mm": 0.1,
+        "of_limit": 0.0,
+        "residual_mm": 0.0
+      }
+    }
+  ],
+  "notes": [
+    "U_SOC: 9 unnumbered pad(s) (smd, smd, smd, smd, smd, smd, smd, smd, smd) not judged"
+  ]
+}

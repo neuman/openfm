@@ -1,0 +1,18 @@
+{
+  "statement": "Zero unintended solid interference between the PETG top/bottom shells, 95A TPU keymat/buttons, mainboard PCB, 1.54-inch TFT, LiPo pouch, speaker, and encoders.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "clashing solid pairs",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "Interfering parts cannot assemble without filing or cracking the printed PETG shell or stressing the PCB.",
+  "tags": ["interference"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Exact 3D boolean intersection check across all placed assembly solids via manifold3d",
+    "evaluators": ["cad.clash"]
+  },
+  "requirements": ["R3", "R4", "R9"]
+}

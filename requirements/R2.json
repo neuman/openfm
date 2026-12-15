@@ -1,0 +1,4 @@
+{
+  "statement": "Hardware must be binary-compatible with existing M-VAVE FM-1 open-source firmwares (m-vave/fm1_open, Felucca, Fune, felucca-bsp, m-bootloader) using the JieLi AC7911BA QFN-48 SoC and exact FM-1 GPIO, matrix, ST7789 SPI display, CS4344 I2S audio, USB-C, and TRS MIDI-in wiring.",
+  "source": "interview"
+}

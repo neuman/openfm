@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "gate": "fm1.netlist_parity",
+  "rho": "100aeb03e46e529f99fb35e2bdd07a9e6858e7534efc0e926da8dc791446422c",
+  "code": {
+    "digest": "2c83325e0c61d16c7c9e9421b5ef770bbf300462b3ff98519274005788ea7bef",
+    "files": [
+      "gates/fm1_parity.py",
+      "model/openfm1_spec.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "fm1"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "fm1.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ]
+    ],
+    "files": {
+      ".": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/pcb/openfm1.kicad_pcb": "68d1b5757364afc6df8b23a46c777d4e0b821167d17ce98ed18409c862c8182e"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.0.0",
+    "pcbnew": "unknown"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "count",
+    "comparator": "",
+    "settles": "",
+    "detail": "All 41 keys/buttons, 42 LEDs, 7 encoders, 2x74HC595 (PA2 /OE+BL), ST7789 SPI1, CS4344 I2S, MIDI-In, ADC, and USB0 match felucca-bsp pin-for-pin",
+    "evidence": [
+      "<out>/fm1_matrix_parity.png"
+    ],
+    "locators": [],
+    "claims": [
+      "fm1-binary-parity"
+    ],
+    "tier": 0,
+    "pack": ""
+  },
+  "score": {
+    "score": 50,
+    "prior": 50,
+    "source": "solver-project",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "2c83325e0c61d16c7c9e9421b5ef770bbf300462b3ff98519274005788ea7bef"
+  },
+  "digest": "f624cc10af4013273a7c76e959b6be789a56061f430de9c297e5aaf7bdd6df14"
+}

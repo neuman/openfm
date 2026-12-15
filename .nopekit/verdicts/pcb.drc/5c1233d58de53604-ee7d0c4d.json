@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "gate": "pcb.drc",
+  "rho": "5c1233d58de5360489ab3988fec02f7d9615f34dbf9c1f4eb975c5da43b183b4",
+  "code": {
+    "digest": "091cf7e313f65e52f2d9a63a7a494ca2fd84ebaab5a851689c15743f06ee153e",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_severity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_severity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_drc_severity"
+        ],
+        "8fc08e8caf705fb6c49a97e8d3fd53b84c9fc1eab17e02c83def06e4ce4841df",
+        "all"
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ]
+    ],
+    "files": {
+      "<pack:pcb-kicad>/gates/_keepout_fill.py": "58c9b4566529798ea3d9a0eeb425db14cd534b21913b66f087635040a03b9e05",
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5",
+      "build/pcb/fp-lib-table": null,
+      "build/pcb/openfm1.kicad_dru": null,
+      "build/pcb/openfm1.kicad_pcb": "6ff5534854f69adb53895eab59109620343dbc6095316e84623c5daefd8dbe95",
+      "build/pcb/openfm1.kicad_pro": "ed69fe24577028656606ae14ac68d9c543e1e0bf1ac537c47f8d3d0f1e80eaf2",
+      "build/pcb/sym-lib-table": null,
+      "refilled": null
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+    },
+    "ledger": {},
+    "model": null,
+    "opaque": [
+      "out:pcb-kicad/pcb_drc/drc.json (not written by this gate)",
+      "out:pcb-kicad/pcb_drc/drc_refilled.json (not written by this gate)",
+      "out:pcb-kicad/pcb_drc/nopekit-refill/refilled/openfm1.kicad_pcb (not written by this gate)",
+      "subprocess:kicad-cli",
+      "subprocess:python3"
+    ]
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": false,
+    "measured": 2,
+    "limit": 0,
+    "units": "findings",
+    "comparator": "<=",
+    "settles": "design rule violations",
+    "detail": "KiCad DRC at all severities: 2 finding(s), 1 error, 1 warning: 1x unconnected_items (error), 1x track_dangling (warning); the zones judged as stored and as refilled (pcbnew 9.0.9); kicad-cli 9.0.9",
+    "evidence": [
+      "<out>/pcb-kicad/pcb_drc/drc.json",
+      "<out>/pcb-kicad/pcb_drc/kicad-cli.log",
+      "<out>/pcb-kicad/pcb_drc/drc_refilled.json",
+      "<out>/pcb-kicad/pcb_drc/kicad-cli-refilled.log"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "design-rules",
+      "pcb-manufacturability",
+      "copper-clearance"
+    ],
+    "tier": 1,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "091cf7e313f65e52f2d9a63a7a494ca2fd84ebaab5a851689c15743f06ee153e"
+  },
+  "digest": "f2d4d32f6583eda2aaf1cc19dfd25b68d04a74a82f2fda784e2e69580aff8544"
+}

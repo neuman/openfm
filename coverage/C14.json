@@ -1,0 +1,39 @@
+{
+  "bundled": [
+    {
+      "pack": "pcb-kicad",
+      "reason": "checks generic KiCad DRC/ERC/parity/pin_names but has no knowledge of JieLi AC7911BA FM-1 11x6 matrix, PA2 backlight+/OE tie, or felucca-bsp pin assignments",
+      "used": false
+    }
+  ],
+  "claim": "C14",
+  "gates": [
+    "fm1.netlist_parity"
+  ],
+  "github": {
+    "chosen": "",
+    "hits": [],
+    "offline": false,
+    "query": "gh search repos --topic nopekit-pack fm1",
+    "reason": "No unofficial nopekit-pack exists for M-VAVE FM-1 / JieLi AC7911BA pin parity"
+  },
+  "justification": "No bundled pack, GitHub pack, OSS tool, or generic EDA solver validates a KiCad PCB against the specific M-VAVE FM-1 / felucca-bsp GPIO, 2x74HC595 11x6 key/encoder/LED matrix, SPI1 LCD, and ALNK0 CS4344 pin map; project-local gate parses the generated KiCad PCB directly against ingested felucca-bsp tables and emits a matrix heatmap PNG.",
+  "oss": {
+    "candidates": [
+      "hugelton/felucca-bsp"
+    ],
+    "chosen": "",
+    "query": "felucca-bsp FM-1 netlist parity checker",
+    "reason": "felucca-bsp provides C driver headers (ingested in inputs/specs/) rather than a KiCad PCB netlist checker"
+  },
+  "schema": 1,
+  "solver": {
+    "chosen": "",
+    "domain": "kicad-netlist-verification",
+    "reason": "kicad-cli verifies schematic-to-PCB parity (C9) but cannot verify adherence to M-VAVE FM-1 firmware GPIO tables",
+    "solvers": [
+      "kicad-cli"
+    ]
+  },
+  "tier": "from-scratch"
+}

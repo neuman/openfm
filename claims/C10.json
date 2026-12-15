@@ -1,0 +1,18 @@
+{
+  "statement": "USB-C sink receptacle terminates CC1/CC2 with 5.1 kOhm 1% pull-downs and routes USB 2.0 D+/D- on both rows, and internal connectors (3-pin JST-PH battery, 2-pin JST-PH speaker, 10-pin LCD FPC) cannot be hazardously mis-mated.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "USB-C or mis-mating hazards",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "Proper CC1/CC2 termination ensures charging and USB-MIDI/recovery work from USB-C-to-C cables; distinct pin counts/keying prevent builders from plugging the battery into the speaker header.",
+  "tags": ["usb-c", "mismate"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Audit USB-C receptacle termination and enumerate connector mis-mating modes directly from the KiCad PCB netlist",
+    "evaluators": ["pcb.usbc_receptacle", "pcb.mismate"]
+  },
+  "requirements": ["R2", "R6", "R9"]
+}

@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "gate": "pcb.erc",
+  "rho": "a4bee758a1638ef6b3cb2d559f5ded5384aaf9378e0dbfe43d2b287a47146e3a",
+  "code": {
+    "digest": "bcc53cc830144a913d197fb5e8992089c54c792429abdec886b3672b976e8ae7",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_erc_severity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_erc_severity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ],
+      [
+        [
+          "pcb_erc_severity"
+        ],
+        "8fc08e8caf705fb6c49a97e8d3fd53b84c9fc1eab17e02c83def06e4ce4841df",
+        "all"
+      ],
+      [
+        [
+          "pcb_schematic"
+        ],
+        "3ffa8fa82facf7912b9ee7fb8a83bb01487d2e85fac97321c264cf969bdcc88a",
+        "build/pcb/openfm1.kicad_sch"
+      ]
+    ],
+    "files": {
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5",
+      "build/pcb/fp-lib-table": null,
+      "build/pcb/openfm1.kicad_dru": null,
+      "build/pcb/openfm1.kicad_pro": "ed69fe24577028656606ae14ac68d9c543e1e0bf1ac537c47f8d3d0f1e80eaf2",
+      "build/pcb/openfm1.kicad_sch": "4a776424b8a38bf13a678ec34ac8b2e61d92910a5801feefcfce28a1dde24611",
+      "build/pcb/sym-lib-table": null
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+    },
+    "ledger": {},
+    "model": null,
+    "opaque": [
+      "out:pcb-kicad/pcb_erc/erc.json (not written by this gate)",
+      "subprocess:kicad-cli"
+    ]
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "findings",
+    "comparator": "<=",
+    "settles": "electrical rule violations",
+    "detail": "KiCad ERC at all severities over 1 sheet(s): nothing found; kicad-cli 9.0.9",
+    "evidence": [
+      "<out>/pcb-kicad/pcb_erc/erc.json",
+      "<out>/pcb-kicad/pcb_erc/kicad-cli.log"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "schematic",
+      "electrical-rules",
+      "netlist"
+    ],
+    "tier": 1,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "bcc53cc830144a913d197fb5e8992089c54c792429abdec886b3672b976e8ae7"
+  },
+  "digest": "17eeeaa655140211974a4b001160b3bbfd8bfe6888aa8747184137d75d49aa6e"
+}

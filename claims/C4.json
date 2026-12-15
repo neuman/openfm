@@ -1,0 +1,18 @@
+{
+  "statement": "Declared moving-key, display-bezel, and LiPo pouch swelling clearance pairs maintain at least 0.35 mm minimum separation.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "minimum clearance",
+    "comparator": ">=",
+    "limit": 0.35,
+    "units": "mm"
+  },
+  "rationale": "0.35 mm lateral gap prevents 95A TPU keys from rubbing on PETG bezel cutouts on a 0.4 mm nozzle and ensures clearance around the LiPo cell and TFT.",
+  "tags": ["clearance"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Nearest-approach 3D mesh distance across declared non-mating pairs via manifold3d",
+    "evaluators": ["cad.clearance"]
+  },
+  "requirements": ["R4", "R5", "R9"]
+}

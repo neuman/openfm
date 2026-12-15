@@ -1,0 +1,16 @@
+{
+  "path": "inputs/specs/fm1_led_anim.h",
+  "kind": "spec",
+  "description": "felucca-bsp boards/fm1 working hardware drivers defining exact GPIO, matrix, encoder, LED, LCD, ADC, and I2S pin assignments",
+  "sha256": "03ac75345dcb2470b755eb0f10bfa72a1519300ec1c222abd412de84ce844db8",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "41-LED matrix animation mapping sharing columns 0..10 and rows PA9/PA10/PH6/PH9 plus PLAY green LED at col 8 PA9",
+      "grounds": [
+        "led_matrix_parity"
+      ]
+    }
+  ],
+  "licence": "MPL-2.0"
+}

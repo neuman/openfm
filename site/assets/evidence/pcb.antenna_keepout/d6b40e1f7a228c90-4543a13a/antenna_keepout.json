@@ -1,0 +1,49 @@
+{
+  "copper_layers": {
+    "openfm1.kicad_pcb": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "B.Cu"
+    ]
+  },
+  "findings": [],
+  "holes_no_copper_left_out": [],
+  "judged": [
+    {
+      "board": "openfm1.kicad_pcb",
+      "holes_board_mm": [
+        []
+      ],
+      "keepout": "the board's rule area 'RF_ANT_KEEPOUT'",
+      "polygons_board_mm": [
+        [
+          [
+            0.5,
+            45.0
+          ],
+          [
+            3.5,
+            45.0
+          ],
+          [
+            3.5,
+            54.0
+          ],
+          [
+            0.5,
+            54.0
+          ]
+        ]
+      ],
+      "ref": "AE1",
+      "short": "rule area 'RF_ANT_KEEPOUT'",
+      "value": "2450AT18A100"
+    }
+  ],
+  "listed": [],
+  "not_judged": [],
+  "own_items_left_out": []
+}

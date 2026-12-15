@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "thermal.time_constant",
+  "rho": "6784f07429e3efb7c6b21c97906e951932ce1c7aface7769200b5c7f25b02764",
+  "static": "871c22fd83cdf76d41de2e2ec628b86e6086d091670838ecb379d069706fbbd8",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "2c73823175265183dd419b31ca96fa314cbc316b632504e1c4c19ee09d0a0ad8",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:moulded_housing",
+      "expect": "fail",
+      "note": "the same body, same size, same h, moulded in a polymer instead of metal: the conductivity drop carries Biot clear past the lumped-model licence and the body stops having one temperature at all",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "biot_limit"
+        ],
+        "9212a53b25e6a71b66e427835e76682e360f738fc43c0a71bc1e3976e5593ad4",
+        0.1
+      ],
+      [
+        [
+          "body_area_m2"
+        ],
+        "ff5969bb58dc27a4699d8a7f0deafbe2559329ad4c2b0b41e97f6bd3de5621bc",
+        0.068
+      ],
+      [
+        [
+          "body_cp_j_kgk"
+        ],
+        "ae7ed6c2f6a89b330ff2be313bb5527d0c82f9d31ba86f42c6bc083f64b91518",
+        900.0
+      ],
+      [
+        [
+          "body_density_kg_m3"
+        ],
+        "88f13dc4a2ad152449b44658e97d83c2cf5915df85cfe772599323366c1fefea",
+        2700.0
+      ],
+      [
+        [
+          "body_h_w_m2k"
+        ],
+        "410215c40299cec27f9cf0f4475acd76aa3d2be1d4bd25e3fb3234feec3d3005",
+        17.7
+      ],
+      [
+        [
+          "body_k_w_mk"
+        ],
+        "0c321c0856baf0d53a5544f6f49960b6368344ab21ab85a2fd355e5ea14ce94f",
+        0.25
+      ],
+      [
+        [
+          "body_volume_m3"
+        ],
+        "7028e68aed678612b58567ec5f292501e0fb46c1971fc8fdb278e9318534ce68",
+        0.0001218
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.biot_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_cp_j_kgk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_density_kg_m3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_h_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_k_w_mk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.body_volume_m3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.time_constant_limit_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.biot_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_cp_j_kgk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_density_kg_m3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_h_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_k_w_mk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.body_volume_m3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.time_constant_limit_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "time_constant_limit_s"
+        ],
+        "4fce57009fdd63ca4800f7265f6966e3d7c6142a803e8736a3e41a880a066ce5",
+        600.0
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "biot_limit"
+          ],
+          "9212a53b25e6a71b66e427835e76682e360f738fc43c0a71bc1e3976e5593ad4",
+          0.1
+        ],
+        [
+          [
+            "body_area_m2"
+          ],
+          "ff5969bb58dc27a4699d8a7f0deafbe2559329ad4c2b0b41e97f6bd3de5621bc",
+          0.068
+        ],
+        [
+          [
+            "body_cp_j_kgk"
+          ],
+          "ae7ed6c2f6a89b330ff2be313bb5527d0c82f9d31ba86f42c6bc083f64b91518",
+          900.0
+        ],
+        [
+          [
+            "body_density_kg_m3"
+          ],
+          "88f13dc4a2ad152449b44658e97d83c2cf5915df85cfe772599323366c1fefea",
+          2700.0
+        ],
+        [
+          [
+            "body_h_w_m2k"
+          ],
+          "410215c40299cec27f9cf0f4475acd76aa3d2be1d4bd25e3fb3234feec3d3005",
+          17.7
+        ],
+        [
+          [
+            "body_k_w_mk"
+          ],
+          "b52fbaba62fd23c750f1fba401c7002ef6edd09b52d731ebea47c8cc997666ad",
+          167.0
+        ],
+        [
+          [
+            "body_volume_m3"
+          ],
+          "7028e68aed678612b58567ec5f292501e0fb46c1971fc8fdb278e9318534ce68",
+          0.0001218
+        ],
+        [
+          [
+            "thermal"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.biot_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_area_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_cp_j_kgk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_density_kg_m3"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_h_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_k_w_mk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.body_volume_m3"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.time_constant_limit_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.biot_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_area_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_cp_j_kgk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_density_kg_m3"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_h_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_k_w_mk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.body_volume_m3"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.time_constant_limit_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "time_constant_limit_s"
+          ],
+          "4fce57009fdd63ca4800f7265f6966e3d7c6142a803e8736a3e41a880a066ce5",
+          600.0
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 0.00019,
+    "limit": 0.1,
+    "units": "Biot",
+    "detail": "Bi=0.0002 <= 0.1, lumped model valid; tau=246 s (63% in 246 s, 95% in 738 s, C=296 J/K, Lc=1.8 mm); tau <= 600 s limit",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:moulded_housing (the same body, same size, same h, moulded in a polymer instead of metal: the conductivity drop carries Biot clear past the lumped-model licence and the body stops having one temperature at all): Bi=0.127 > 0.1: lumped capacitance does NOT apply — the surface and the core are not the same temperature, so tau=246 s under-predicts and any single-node temperature for this body is fiction",
+  "measured": 0.12682,
+  "limit": 0.1,
+  "units": "Biot",
+  "digest": "d65e06aae2071d8fc7fbdebfc3fc34a47ff4e3f2a602161c4da79eb372737b98"
+}

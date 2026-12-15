@@ -1,0 +1,20 @@
+{
+  "path": "inputs/references/Hardware-Overview.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "0c24fefc796069457e7fa1cb72c2b5a67d46d5aaf9ecf57814564ac00ce5ee8c",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "SoC is JieLi AC7911B/AC791N (WL82, pi32v2, QFN-48) with 1 MiB internal SiP SPI NOR flash, 24 MHz crystal, 578 KB SRAM, WiFi+BLE 5.0; board has 27 keys (F3-G5), 14 buttons, 7 encoders, MASTER pot, ST7789 240x240 TFT, CS4344 I2S DAC, SL5316D speaker amp, 2000 mAh 3-pin LiPo",
+      "grounds": [
+        "soc_part",
+        "key_count",
+        "button_count",
+        "encoder_count",
+        "display_res"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

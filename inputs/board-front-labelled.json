@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/board-front-labelled.jpg",
+  "kind": "reference",
+  "description": "M-VAVE FM-1 front panel and labelled mainboard teardown photographs from fm1-dev/wiki",
+  "sha256": "b4b11a13526315254732b00c9de5f8a6a9d29c8295cf923ff4d6474a159a9a6f",
+  "added": "2026-12-15T09:07:11Z",
+  "extractions": [
+    {
+      "what": "Component placement on DX7 MB V07: left vertical pot+3 encoders, top-right 4 encoders, 2x6 SMD tact buttons + 2 OCT SMD tact buttons, bottom 27 key positions with adjacent SMD LEDs and MELF/SOD diodes, top-edge power switch/USB-C/3.5mm jacks, central QFN-48 SoC + 24 MHz xtal + 2x 74HC595 + CS4344 + audio amp",
+      "grounds": [
+        "pcb_layout",
+        "component_placement"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

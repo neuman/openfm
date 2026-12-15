@@ -1,0 +1,30 @@
+[
+  {
+    "a": "lipo_battery",
+    "b": "main_pcb",
+    "capped": false,
+    "gap_mm": 1.3,
+    "reason": "1.3 mm LiPo pouch swelling allowance below mainboard PCB"
+  },
+  {
+    "a": "main_pcb",
+    "b": "speaker_28mm",
+    "capped": false,
+    "gap_mm": 3.0,
+    "reason": "3.0 mm clearance between 28 mm speaker magnet and PCB underside"
+  },
+  {
+    "a": "main_pcb",
+    "b": "tft_module",
+    "capped": false,
+    "gap_mm": 0.599999,
+    "reason": "0.6 mm clearance between 1.54-inch TFT backplate and PCB top SMD components"
+  },
+  {
+    "a": "knobs_set",
+    "b": "top_shell",
+    "capped": false,
+    "gap_mm": 0.5,
+    "reason": "0.5 mm vertical skirt clearance so rotary knobs turn freely without rubbing PETG shell"
+  }
+]

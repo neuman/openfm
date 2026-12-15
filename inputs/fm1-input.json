@@ -1,0 +1,17 @@
+{
+  "path": "inputs/specs/fm1_input.h",
+  "kind": "spec",
+  "description": "felucca-bsp boards/fm1 working hardware drivers defining exact GPIO, matrix, encoder, LED, LCD, ADC, and I2S pin assignments",
+  "sha256": "c1d26f1f37767c7dc1cb1d7a6ec8e589d258cc948b97054f298d943af4af6ee7",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "Exact FM1_KEYMAP[6][11] switch matrix IDs (0..13 buttons, 14..40 note keys F3..G5) and FM1_ENC[7][4] encoder col/row wiring table",
+      "grounds": [
+        "keymap_parity",
+        "encoder_wiring"
+      ]
+    }
+  ],
+  "licence": "MPL-2.0"
+}

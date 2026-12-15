@@ -1,0 +1,16 @@
+{
+  "path": "inputs/specs/fm1_jack.h",
+  "kind": "spec",
+  "description": "felucca-bsp boards/fm1 working hardware drivers defining exact GPIO, matrix, encoder, LED, LCD, ADC, and I2S pin assignments",
+  "sha256": "8004ab12abdbfdc2e64831ac33f1052b130fda6312c1811e51d5b31f4b8c5ed5",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "PB5 headphone detect switch input, active low with headphones inserted",
+      "grounds": [
+        "jack_detect_pin"
+      ]
+    }
+  ],
+  "licence": "MPL-2.0"
+}

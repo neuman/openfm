@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" width="520" height="180" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">
+  <rect width="520" height="180" fill="#ffffff"/>
+  <text x="260.0" y="24" fill="#111827" font-size="11.5" font-weight="600" text-anchor="middle">bom.moq — MOQ idle capital audit</text>
+  <text x="260.0" y="40" fill="#4b5563" font-size="9.5" text-anchor="middle">Idle capital 0.00 vs budget 62.32</text>
+  <line x1="36" y1="54" x2="484" y2="54" stroke="#111827" stroke-width="1.5"/>
+  <text x="44" y="72" fill="#111827" font-size="10" font-weight="600">Metric</text>
+  <text x="330" y="72" fill="#111827" font-size="10" font-weight="600" text-anchor="end">Value</text>
+  <text x="476" y="72" fill="#111827" font-size="10" font-weight="600" text-anchor="end">Assessment</text>
+  <line x1="36" y1="80" x2="484" y2="80" stroke="#111827" stroke-width="0.9"/>
+  <text x="44" y="102.0" fill="#111827" font-size="10">Total MOQ idle capital</text>
+  <text x="330" y="102.0" fill="#111827" font-size="10" font-family="DejaVu Sans Mono, monospace" text-anchor="end">0.00</text>
+  <text x="476" y="102.0" fill="#15803d" font-size="9.5" font-weight="600" text-anchor="end">within spec</text>
+  <line x1="36" y1="112.0" x2="484" y2="112.0" stroke="#d1d5db" stroke-width="0.6"/>
+  <text x="44" y="128.0" fill="#111827" font-size="10">Allowed idle capital limit</text>
+  <text x="330" y="128.0" fill="#111827" font-size="10" font-family="DejaVu Sans Mono, monospace" text-anchor="end">62.32</text>
+  <text x="476" y="128.0" fill="#15803d" font-size="9.5" font-weight="600" text-anchor="end">within spec</text>
+  <line x1="36" y1="142.0" x2="484" y2="142.0" stroke="#111827" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "statement": "KiCad PCB netlist matches felucca-bsp/boards/fm1/ pin-for-pin: AC7911BA QFN-48 GPIO assignments (2x74HC595 PA1-PA4, PA2 shared BL+/OE, 6 matrix rows, 4 LED lines, 41 switches + 7 encoders in FM1_KEYMAP/FM1_ENC, SPI1 LCD PC7-PC10, ALNK0 CS4344 PC0/PC1/PC2/PC6, PB1 batt, PB5 HP detect, PB6 MASTER pot, PH8 MIDI-in, USB0 D+/D-).",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "FM-1 binary pin-parity mismatches",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "Any swapped matrix column, row, SPI pin, I2S pin, or missing PA2-/OE tie breaks binary compatibility with unmodified m-vave/fm1_open, Felucca, Fune, and m-bootloader images.",
+  "tags": ["fm1-binary-parity"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Parse generated KiCad PCB netlist directly and verify every AC7911BA GPIO, 74HC595 chain, 41-switch/7-encoder matrix crosspoint, LED line, display, I2S, ADC, and MIDI connection against ingested felucca-bsp/boards/fm1/ tables",
+    "evaluators": ["fm1.netlist_parity"]
+  },
+  "requirements": ["R2"]
+}

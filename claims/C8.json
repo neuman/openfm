@@ -1,0 +1,18 @@
+{
+  "statement": "Every declared control (27 keys, 14 buttons, 7 encoders, MASTER pot, power switch) matches its physical 3D mesh location in the exported scene under a slab-grip layout.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "control layout mismatches",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "The FM-1 is a flat pocket slab held at its short edges; verifying exact agreement between declared ergonomic coordinates and 3D CAD caps prevents misaligned keybeds and knobs.",
+  "tags": ["control-layout"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Cross-check declared control positions against ctl-* meshes in the exported 3D scene via hand-ergonomics",
+    "evaluators": ["ergo.layout_agrees"]
+  },
+  "requirements": ["R3"]
+}

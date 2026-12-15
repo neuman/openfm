@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "gate": "bom.single_source",
+  "rho": "da9c88bfeb72e8ddb008bd3d4fc2d79685e3cd598c11224064cc1380891e25f9",
+  "code": {
+    "digest": "0e94dc3f1b1459cba77cbb68b0487b1ea24cc69e65e7594507791296f4e2e984",
+    "files": [
+      "<pack:sourcing>/bomlib.py",
+      "<pack:sourcing>/gates/sourcing.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "currency"
+        ],
+        "80d78a1fa9b71501a051a47776aa3278e6e0fa97b83a72e02141ddfe0d4b486c",
+        "USD"
+      ],
+      [
+        [
+          "bom",
+          "lines"
+        ],
+        "72af388a17a922b6f2c39de03131aafb67b9e5c0cceb8c957bc1ad78d321fb7a"
+      ],
+      [
+        [
+          "bom",
+          "nre"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "bom",
+          "process_rules"
+        ],
+        "6487a591280e51337cd8c87dc2f609a7c89160abbffa611e47350ec89161d502"
+      ],
+      [
+        [
+          "bom",
+          "product"
+        ],
+        "4a857b332eff1cfd5bc336d4b695359892c740312cc0380691c0193636767755",
+        "OpenFM-1 Open-Source M-VAVE FM-1 Hardware Clone"
+      ],
+      [
+        [
+          "bom",
+          "schema"
+        ],
+        "ec05e2e7609cd37cc85a36007a2adfeb4a5c9daabccdd9a40d8e63996acd2dc4",
+        "nopekit.bom/1"
+      ],
+      [
+        [
+          "bom",
+          "single_source_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom"
+        ],
+        "13dae0ca6df0439b4d9de830f34588bdc8c57b3fda66d737a7a44e43b0cb4c6d"
+      ],
+      [
+        [
+          "bom.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.single_source_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "single_source_limit"
+        ],
+        "4bcd3657d0c29f255a305bffd762d00dbc16c2b6e76f8a3a3a4e9b476a1cdfac",
+        1
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.single_source_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 1.0,
+    "units": "lines",
+    "comparator": "<=",
+    "settles": "single source count",
+    "detail": "0 unrecorded single-source line(s) vs limit 1 (0 behind one source in total, 0 with a qualified alternate, 0 accepted in writing); 14 line(s) record no manufacturer, so their sources are counted by supplier — two distributors of one factory's part would read as two there",
+    "evidence": [
+      "<out>/bom_single_source.json",
+      "<out>/bom_single_source.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "single-source",
+      "supply-risk",
+      "second-source",
+      "supply-chain-risk"
+    ],
+    "tier": 0,
+    "pack": "sourcing"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "0e94dc3f1b1459cba77cbb68b0487b1ea24cc69e65e7594507791296f4e2e984"
+  },
+  "digest": "2b402ad87f3e373fa6854dc45243ff4f4e07d8ac99e6362b1beaebb471673f57"
+}

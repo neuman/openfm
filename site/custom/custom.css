@@ -1,0 +1,229 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* custom/custom.css — Gripster-inspired studio viewer controls & color picker
+   shared across both the Engineering (/engineering/) and Marketing (/marketing/)
+   pages. Uses page.css light/dark tokens so theme switching stays seamless. */
+
+/* Engineering viewer frame: taller studio stage, rounded inner canvas, unclipped popover */
+.hero-rep .viewer.ofm-viewer {
+  height: 540px;
+  overflow: visible;
+}
+.hero-rep .viewer.ofm-viewer .viewer-host {
+  overflow: hidden;
+  border-radius: 16px;
+}
+.hero-rep .viewer.ofm-viewer .control-bar {
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 7px 12px;
+}
+
+/* Compact icon+label buttons inside Engineering control bar */
+.ofm-ctl-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 8px;
+  border-left: 1px solid var(--border);
+}
+.ofm-ctl {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  font: 600 12.5px/1 var(--sans);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+.ofm-ctl:hover {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+.ofm-ctl[aria-pressed="true"],
+.ofm-ctl[aria-expanded="true"] {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  color: var(--accent);
+}
+.ofm-ctl:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.ofm-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+/* Popover anchor & Gripster-style color picker panel */
+.ofm-pop-anchor {
+  position: relative;
+  display: inline-flex;
+}
+
+.ofm-color-panel {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  right: 0;
+  z-index: 30;
+  width: min(364px, calc(100vw - 28px));
+  max-height: min(520px, 78vh);
+  overflow-y: auto;
+  padding: 12px 14px 10px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.ofm-color-panel[hidden] {
+  display: none !important;
+}
+
+.ofm-color-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.ofm-color-title {
+  font: 700 0.7rem/1 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.ofm-color-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.ofm-color-reset {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--muted);
+  font: 600 0.76rem/1 var(--sans);
+}
+.ofm-color-reset:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.ofm-pop-close {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--ink);
+  display: inline-grid;
+  place-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0;
+}
+.ofm-pop-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ofm-color-body {
+  display: grid;
+  gap: 8px;
+}
+.ofm-color-row-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.ofm-color-label {
+  font-weight: 650;
+  font-size: 0.82rem;
+  color: var(--ink);
+}
+.ofm-color-value {
+  font: 500 0.71rem/1 var(--mono);
+  color: var(--muted);
+}
+
+.ofm-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.ofm-swatch {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  cursor: pointer;
+  background: var(--surface-2);
+  border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.ofm-swatch:hover {
+  transform: scale(1.1);
+}
+/* Translucent chips sit on a crisp checkerboard so Atomic Purple / Clear read as translucent */
+.ofm-swatch--clear {
+  background-image: repeating-conic-gradient(#ffffff 0 25%, #b5bcc4 0 50%);
+  background-size: 8px 8px;
+}
+.ofm-swatch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--sw);
+  opacity: var(--sw-a, 1);
+}
+.ofm-swatch[aria-checked="true"] {
+  box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent);
+}
+.ofm-swatch:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.ofm-color-note {
+  margin: 11px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+/* Marketing page popover placement alignment */
+.mk-pop-anchor .ofm-color-panel {
+  right: 0;
+  bottom: calc(100% + 12px);
+}
+
+@media (max-width: 720px) {
+  .hero-rep .viewer.ofm-viewer {
+    height: 440px;
+  }
+  .ofm-ctl-label {
+    display: none;
+  }
+  .ofm-color-panel {
+    right: -24px;
+  }
+}

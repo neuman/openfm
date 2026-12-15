@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "thermal.fin_efficiency",
+  "rho": "3fe20ba66e637b935d04f108c3439ea265d5ce7879a3d43d25f52d082095adf7",
+  "static": "65b3c6e79da26ef339c4c23659e433c643d4660a05942aacc6a94e31dcf35a97",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "a6da5a022608f44c6ade527f631afb3a50f35576d730c72ef4714c88a8d4ca1f",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:plastic_fin",
+      "expect": "fail",
+      "note": "the same fin geometry moulded in a polymer instead of metal: conductivity collapses at unchanged section, length, span and h, so the effectiveness CEILING sqrt(kP/(hA_c)) drops below the project's own floor and no length of fin can recover it",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "fin_effectiveness_min"
+        ],
+        "c596bc7c65879c16313fb54e64847c05c5d7f0d5db5291b99b7f555c120e10e2",
+        2.0
+      ],
+      [
+        [
+          "fin_h_w_m2k"
+        ],
+        "152cc6f23920bb2aba624f1e02aff7367c864c7ca5f2eca5f57d9128390e4cae",
+        1100.0
+      ],
+      [
+        [
+          "fin_k_w_mk"
+        ],
+        "0c321c0856baf0d53a5544f6f49960b6368344ab21ab85a2fd355e5ea14ce94f",
+        0.25
+      ],
+      [
+        [
+          "fin_length_m"
+        ],
+        "ca9fdea4d921a42027f6ac95c4812a97790f76792259eba5d7b38b3ddd0b05ef",
+        0.008
+      ],
+      [
+        [
+          "fin_thickness_m"
+        ],
+        "d54a3ff39de74c73fd77e4d802b0d540f3075f1a72038743db8f61a307351297",
+        0.0006
+      ],
+      [
+        [
+          "fin_width_m"
+        ],
+        "aa47085259c8f63f2e052875b021e4682affd586c0be916e051a9612334dcc16",
+        0.3
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_effectiveness_min"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_h_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_k_w_mk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_thickness_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.fin_width_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_effectiveness_min"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_h_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_k_w_mk"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_thickness_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.fin_width_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "fin_effectiveness_min"
+          ],
+          "c596bc7c65879c16313fb54e64847c05c5d7f0d5db5291b99b7f555c120e10e2",
+          2.0
+        ],
+        [
+          [
+            "fin_h_w_m2k"
+          ],
+          "152cc6f23920bb2aba624f1e02aff7367c864c7ca5f2eca5f57d9128390e4cae",
+          1100.0
+        ],
+        [
+          [
+            "fin_k_w_mk"
+          ],
+          "32de92a5d59541fb9c55f1f077daabcc49270d28ae040fe5d2566568b6d68462",
+          222.0
+        ],
+        [
+          [
+            "fin_length_m"
+          ],
+          "ca9fdea4d921a42027f6ac95c4812a97790f76792259eba5d7b38b3ddd0b05ef",
+          0.008
+        ],
+        [
+          [
+            "fin_thickness_m"
+          ],
+          "d54a3ff39de74c73fd77e4d802b0d540f3075f1a72038743db8f61a307351297",
+          0.0006
+        ],
+        [
+          [
+            "fin_width_m"
+          ],
+          "aa47085259c8f63f2e052875b021e4682affd586c0be916e051a9612334dcc16",
+          0.3
+        ],
+        [
+          [
+            "thermal"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_effectiveness_min"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_h_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_k_w_mk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_length_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_thickness_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.fin_width_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_effectiveness_min"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_h_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_k_w_mk"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_length_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_thickness_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.fin_width_m"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 20.475,
+    "limit": 2.0,
+    "units": "effectiveness",
+    "detail": "effectiveness 20.47 vs 2 minimum (ceiling 25.96); eta=74%, mL=1.07; q=4.054 W/K per fin",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:plastic_fin (the same fin geometry moulded in a polymer instead of metal: conductivity collapses at unchanged section, length, span and h, so the effectiveness CEILING sqrt(kP/(hA_c)) drops below the project's own floor and no length of fin can recover it): effectiveness 0.87 vs 2 minimum (ceiling 0.87); BELOW 1: this fin removes less heat than the bare base it covers — delete it; q=0.173 W/K per fin",
+  "measured": 0.871,
+  "limit": 2.0,
+  "units": "effectiveness",
+  "digest": "49d71b23b908148b3b3a3b63578ed5b74342ffd10ebef056f688c31b74ab98f2"
+}

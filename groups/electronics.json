@@ -1,0 +1,5 @@
+{
+  "kind": "board",
+  "title": "KiCad 9 Mainboard & FM-1 Binary Compatibility",
+  "members": ["C9", "C10", "C14"]
+}

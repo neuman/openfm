@@ -1,0 +1,16 @@
+{
+  "path": "inputs/specs/fm1_lcd_hw.h",
+  "kind": "spec",
+  "description": "felucca-bsp boards/fm1 working hardware drivers defining exact GPIO, matrix, encoder, LED, LCD, ADC, and I2S pin assignments",
+  "sha256": "83f5b1b27c4f4e534eb9ce017aae9e2ea63a397bb9c78a78f1b8911822543b35",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "SPI1 LCD wiring PC7 CS, PC8 DC, PC9 CLK, PC10 MOSI, PA2 active-low backlight",
+      "grounds": [
+        "lcd_pin_parity"
+      ]
+    }
+  ],
+  "licence": "MPL-2.0"
+}

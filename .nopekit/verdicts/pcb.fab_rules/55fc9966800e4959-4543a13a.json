@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "gate": "pcb.fab_rules",
+  "rho": "55fc9966800e49593113971f70a8efc762bd030b44e8ea008e84acc6f695a04a",
+  "code": {
+    "digest": "9d9a3428d0dcd28421cd7030450513ab07894dcb4e642d96f2f76c5c9acb307e",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_copper_oz_outer"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_fab"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_fab_service"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_copper_oz_outer"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_fab"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_fab_service"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_copper_oz_outer"
+        ],
+        "59a62a0c0dcb65be580d30c47169c84f4b74ae5ec925a86a2c7a3fde111a4515",
+        1.0
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ],
+      [
+        [
+          "pcb_fab"
+        ],
+        "a0152ce7815e53f7fb3e8661f9f0d9880679edd0e0590472716cab76714f8828",
+        "jlcpcb"
+      ],
+      [
+        [
+          "pcb_fab_service"
+        ],
+        "db020a4ad0747b06b04257219c12d4d2908e4a2cb0843b462ffde6e5930faaa8",
+        "standard"
+      ]
+    ],
+    "files": {
+      "<pack:pcb-kicad>/gates/_keepout_fill.py": "58c9b4566529798ea3d9a0eeb425db14cd534b21913b66f087635040a03b9e05",
+      "<pack:pcb-kicad>/gates/fab/jlcpcb.json": "2fd5c3615865cdd5675a462dab9e1e3bc6c0f1ce4728f8b05fc065e6916dcb5c",
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5",
+      "build/pcb/fp-lib-table": null,
+      "build/pcb/openfm1.kicad_dru": null,
+      "build/pcb/openfm1.kicad_pcb": "68d1b5757364afc6df8b23a46c777d4e0b821167d17ce98ed18409c862c8182e",
+      "build/pcb/openfm1.kicad_pro": "ed69fe24577028656606ae14ac68d9c543e1e0bf1ac537c47f8d3d0f1e80eaf2",
+      "build/pcb/sym-lib-table": null,
+      "refilled": null
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+    },
+    "ledger": {},
+    "model": null,
+    "opaque": [
+      "out:pcb-kicad/pcb_fab_rules/drc.json (not written by this gate)",
+      "out:pcb-kicad/pcb_fab_rules/drc_refilled.json (not written by this gate)",
+      "out:pcb-kicad/pcb_fab_rules/nopekit-refill/refilled/openfm1.kicad_pcb (not written by this gate)",
+      "subprocess:kicad-cli",
+      "subprocess:python3"
+    ]
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "findings",
+    "comparator": "<=",
+    "settles": "fab capability limits",
+    "detail": "JLCPCB standard (multilayer, 1 oz, read 2026-10-17): inside every limit of 13 rule(s); the zones judged as stored and as refilled (pcbnew 9.0.9); kicad-cli 9.0.9; the board: dielectric FR4 (KiCad's default: the board states no stackup), 560 through via(s)",
+    "evidence": [
+      "<out>/pcb-kicad/pcb_fab_rules/drc.json",
+      "<out>/pcb-kicad/pcb_fab_rules/kicad-cli.log",
+      "<out>/pcb-kicad/pcb_fab_rules/drc_refilled.json",
+      "<out>/pcb-kicad/pcb_fab_rules/kicad-cli-refilled.log"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "pcb-manufacturability",
+      "fab-limits"
+    ],
+    "tier": 1,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "9d9a3428d0dcd28421cd7030450513ab07894dcb4e642d96f2f76c5c9acb307e"
+  },
+  "digest": "b93ae76fc3a05fdca9a2f36e4acd7b0a246ad261866bc3fcbef0676c98970f0c"
+}

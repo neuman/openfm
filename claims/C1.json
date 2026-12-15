@@ -1,0 +1,18 @@
+{
+  "statement": "Assembled OpenFM-1 outer envelope stays within stock FM-1 pocket dimensions (<= 163.0 x 98.0 x 30.0 mm) so MakerWorld FM-1 stands and travel covers fit.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "assembled bounding envelope utilization",
+    "comparator": "<=",
+    "limit": 100.0,
+    "units": "%"
+  },
+  "rationale": "Stock M-VAVE FM-1 measures 161.5 x 96.5 x 28.6 mm; holding within 163 x 98 x 30 mm preserves pocket portability and MakerWorld accessory fit.",
+  "tags": ["packaging"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Compare assembled 3D mesh bounding box against the 163 x 98 x 30 mm envelope",
+    "evaluators": ["cad.bounding"]
+  },
+  "requirements": ["R3"]
+}

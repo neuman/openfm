@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "ergo.layout_agrees",
+  "rho": "26ccf20af7eda4218bec7f00597de8574b22b503e9734662a0ef95821650ac0e",
+  "static": "5e9c2bc59f67a77f1557e077ddf3ecf478fd0465b3e1af1760de1fc8d57ce897",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "d368cffb220ec6ae97aba65029279715288f841813f7e2793534bf9abe6608a0",
+      "files": [
+        "<pack:hand-ergonomics>/gates/_anthro.py",
+        "<pack:hand-ergonomics>/gates/_names.py",
+        "<pack:hand-ergonomics>/gates/layout.py"
+      ]
+    },
+    "selftest": {
+      "digest": "2429f6fd2b3c69e742125a8e3e260cae4304f28118737720b05e6b8f57ee1a4f",
+      "files": {
+        "selftest/bad_layouts.py": "b6b4b6f47ea467016c711c3cf17911065f4534056907ddd26f90a53c9fc5abd5",
+        "selftest/baseline.json": "0cb8d200dfeb8af1f3fb777dc3e5cfc735464033d124805f9f2f2656a255a0b9",
+        "selftest/make_handheld_glb.py": "4024c6f816956a094d657e9b0f8db2c722377100051794fab21f871a8b77813f",
+        "selftest/meshes/handheld.glb": "9d5a0b944c0bf55d2771551433c05a4032f564b96d594275cd9465c5e1cf6dc2",
+        "selftest/meshes/handheld_stale.glb": "b79f2b173a14d72c8fdcd85bf9152c6a1d7ea7e54315a06218242614d137ea1b"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_layouts.py:stale_scene",
+      "expect": "fail",
+      "note": "the baseline layout against selftest/meshes/handheld_stale.glb, the baseline scene with btn_y's cap drawn 3 mm farther up the face than declared: 3.00 mm against 0.5 mm",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "1a9544d4a5bbe1389c51d8a59897129b45fdd26d6efce074529e951b83d040df",
+    "files": {
+      "<pack:hand-ergonomics>/gates/_anthro.py": "ce40fbe855788e5e81bd55acb796795db282ec13e4245034ba1302a3a1a9efb5",
+      "<pack:hand-ergonomics>/selftest/bad_layouts.py": "b6b4b6f47ea467016c711c3cf17911065f4534056907ddd26f90a53c9fc5abd5"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "ergo"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_layout_scene"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_layout_scene"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand_controls"
+        ],
+        "4b59dcb22e65aead03e689221f40d04bc38c1f2e731015f3698f6de6f7c328de"
+      ],
+      [
+        [
+          "hand_grip_diameter_mm"
+        ],
+        "9624267e41aeee8a391ab9eb29e6bfe71b73872d9c3c59eb24e901d5ead49255",
+        36
+      ],
+      [
+        [
+          "hand_grips"
+        ],
+        "a0b9ae287bcf866a6e998b2d0a9b13cd4f85e0d74abb25a87f31c631d0beb25b"
+      ],
+      [
+        [
+          "hand_layout_scene"
+        ],
+        "1c0ca97a5d9f256d06877e132741f460d400eda3a79e874e3641b3f621c6f7dc",
+        "<pack:hand-ergonomics>/selftest/meshes/handheld_stale.glb"
+      ]
+    ],
+    "files": {
+      "<pack:hand-ergonomics>/gates/_visuals.py": "399ffbeeef9d0fd249856a723d3483d5fa6de6b6ac957a2542fe0081c5b6e625"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "ergo"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_controls"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_grip_diameter_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_grips"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_layout_scene"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_controls"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_grip_diameter_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_grips"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_layout_scene"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand_controls"
+          ],
+          "4b59dcb22e65aead03e689221f40d04bc38c1f2e731015f3698f6de6f7c328de"
+        ],
+        [
+          [
+            "hand_grip_diameter_mm"
+          ],
+          "9624267e41aeee8a391ab9eb29e6bfe71b73872d9c3c59eb24e901d5ead49255",
+          36
+        ],
+        [
+          [
+            "hand_grips"
+          ],
+          "a0b9ae287bcf866a6e998b2d0a9b13cd4f85e0d74abb25a87f31c631d0beb25b"
+        ],
+        [
+          [
+            "hand_layout_scene"
+          ],
+          "a124561733806c31e73210b7c1da1134abc5fb33d6050b4a677cdee085e461cc",
+          "selftest/meshes/handheld.glb"
+        ]
+      ],
+      "files": {
+        "<pack:hand-ergonomics>/gates/_visuals.py": "399ffbeeef9d0fd249856a723d3483d5fa6de6b6ac957a2542fe0081c5b6e625"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 0.0,
+    "limit": 0.5,
+    "units": "mm",
+    "detail": "worst cap 0.00 mm off (stick_l, node ctl-stick_l__0) vs <= 0.5 mm; 12 of 12 controls drawn, 0 drawn and not declared; left 36.00 mm, right 36.00 mm across vs declared 36 mm + 1.0; worst grip centre 0.00 mm off its handle's axis (left) vs <= 0.5 mm; hand_layout_scene selftest/meshes/handheld.glb, 15 nodes",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_layouts.py:stale_scene (the baseline layout against selftest/meshes/handheld_stale.glb, the baseline scene with btn_y's cap drawn 3 mm farther up the face than declared: 3.00 mm against 0.5 mm): worst cap 3.00 mm off (btn_y, node ctl-btn_y__0) vs <= 0.5 mm; 12 of 12 controls drawn, 0 drawn and not declared; left 36.00 mm, right 36.00 mm across vs declared 36 mm + 1.0; worst grip centre 0.00 mm off its handle's axis (left) vs <= 0.5 mm; hand_layout_scene handheld_stale.glb, 15 nodes",
+  "measured": 3.0,
+  "limit": 0.5,
+  "units": "mm",
+  "digest": "b5ff5550c9904c0c833575d51a80323a104557202587fc0296ab98c8c0cf417f"
+}

@@ -1,0 +1,9 @@
+# fdm.bridge_span — 4 part(s) from `mesh_paths`
+# build axis (0.0, 0.0, 1.0), ceiling >= 80 deg, bridges judged at 15 mm, cantilevers at 2 mm, unanchored ceilings at 0 mm; a region under 0.176 mm^2 (one bead at the 0.42 mm line width) or carried by a stated support is not judged
+# score is span / the limit that applies to that region, so a bridge and a cantilever are comparable
+# 0 past the limit, 0 not measured
+part	status	score	worst_span_mm	its_limit_mm	regions	anchoring	mesh
+keymat_tpu95a	measured	0.1058	1.59	15.00	41	BRIDGE, 44 anchored edge(s) around it	/home/neuman/Documents/work/openfm/build/print/keymat_tpu95a.stl
+bottom_shell_petg	measured	0.0000	0.00	15.00	144	no ceiling region judged	/home/neuman/Documents/work/openfm/build/print/bottom_shell_petg.stl
+knobs_petg	measured	0.0000	0.00	15.00	0	no ceiling region judged	/home/neuman/Documents/work/openfm/build/print/knobs_petg.stl
+top_shell_petg	measured	0.0000	0.00	15.00	0	no ceiling region judged	/home/neuman/Documents/work/openfm/build/print/top_shell_petg.stl

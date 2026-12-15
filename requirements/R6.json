@@ -1,0 +1,4 @@
+{
+  "statement": "Minimize builder soldering by designing the mainboard for JLCPCB SMT PCBA pre-assembly (SoC, SMD soft-touch switches, LEDs, diodes, 74HC595s, DAC/amps, USB-C, charger, JST headers) so builders primarily plug in off-the-shelf modules and assemble the printed enclosure.",
+  "source": "interview"
+}

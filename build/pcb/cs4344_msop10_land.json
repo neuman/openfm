@@ -1,0 +1,88 @@
+{
+  "part": "Cirrus Logic CS4344 MSOP-10 3x3mm P0.5mm",
+  "source": "Cirrus Logic CS4344 datasheet DS613F5 10-pin MSOP land pattern",
+  "view": "top",
+  "y_axis": "down",
+  "pads": [
+    {
+      "number": "1",
+      "function": "SDIN",
+      "x": -2.1125,
+      "y": -1.0,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "2",
+      "function": "~{DEM}/SCLK",
+      "x": -2.1125,
+      "y": -0.5,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "3",
+      "function": "LRCK",
+      "x": -2.1125,
+      "y": 0.0,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "4",
+      "function": "MCLK",
+      "x": -2.1125,
+      "y": 0.5,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "5",
+      "function": "VQ",
+      "x": -2.1125,
+      "y": 1.0,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "6",
+      "function": "FILT+",
+      "x": 2.1125,
+      "y": 1.0,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "7",
+      "function": "AOUTL",
+      "x": 2.1125,
+      "y": 0.5,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "8",
+      "function": "GND",
+      "x": 2.1125,
+      "y": 0.0,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "9",
+      "function": "VA",
+      "x": 2.1125,
+      "y": -0.5,
+      "w": 1.625,
+      "h": 0.35
+    },
+    {
+      "number": "10",
+      "function": "AOUTR",
+      "x": 2.1125,
+      "y": -1.0,
+      "w": 1.625,
+      "h": 0.35
+    }
+  ]
+}

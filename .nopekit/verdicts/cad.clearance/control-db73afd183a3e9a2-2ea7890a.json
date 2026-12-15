@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "cad.clearance",
+  "rho": "db73afd183a3e9a2c3c940d5fa09c740890bf8bdc968c39c0fda4b3053756cab",
+  "static": "091b2088f0360c49b2c1f2cb5c9aac71acfaf27795eb656b7b3eca5d8f8944d6",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "494e32f3451a29b3ed81f4a6205967ca9764354e0db3634442d5cf5699abb03e",
+      "files": [
+        "<pack:cad-solid>/cad_solid_parts.py",
+        "<pack:cad-solid>/gates/_visuals.py",
+        "<pack:cad-solid>/gates/solid.py"
+      ]
+    },
+    "selftest": {
+      "digest": "5318f09c97c33f578df89d2944cc5e9db24c45a7a3bcdee930fb35d8989037b8",
+      "files": {
+        "selftest/bad_bounds.py": "b80b184faa418dd5b987c112228ccaa295c42f2a0b753fdeb0584d8e3a0bd145",
+        "selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+        "selftest/baseline.json": "34a84e8b4514b863f1722b13f33904af7c121037fe9a3c1f36402b8f3805b753",
+        "selftest/check_clash_contact.py": "ca6c5409e4ca52cafbd32cf0c459263d1bb1a634a67ca83004c108a587bf47a0",
+        "selftest/check_connectivity.py": "3cd1b9d2e3620413705f587101c3f08876bf1e32708101398e8daf80064a78ce",
+        "selftest/check_ray_cast.py": "3afe1bc7728fd60066d76ad9b88ba0c031a8ace10fde30e0a6c1b1e65cbee953",
+        "selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582",
+        "selftest/make_baseline_meshes.py": "36a53ea409bbf837d58a6105a58258fd56fba848ea965abbf20a99a660965361",
+        "selftest/meshes/carriage.stl": "14ec580b55c6762d0fb6d6db3e9122d1c9f94e7d6d9bbf23b07a4b5fbc2f2037",
+        "selftest/meshes/cover.stl": "11d95d6a98f7b5ea0db1479cca55a5195b294f7fee2a3b761ba262f57d6e94f3",
+        "selftest/meshes/guide_roller.stl": "f3788ef30bb461e84af67a8386d4233b4fad510621c1b441626fd74069abd341",
+        "selftest/meshes/housing.stl": "8beb118b1373461189ef8fcb0ab35db786e0b5a41d0cab4fb6b5c219297320c3"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_meshes.py:carriage_under_cover",
+      "expect": "fail",
+      "note": "the baseline carriage made taller, its bottom on the cavity floor, so its top is 0.01 mm under the cover: no shared material, so cad.clash passes it, and 0.01 mm against the claim's 1.0 mm",
+      "good": "selftest/good_meshes.py:baseline_meshes",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "a6d9658419ca3f5071bcdef40b264afa9d698f472305c55273e7e25a1725cd2d",
+    "files": {
+      "<pack:cad-solid>/selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+      "<pack:cad-solid>/selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "cad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clearance_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clearance_pairs"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clearance_pairs"
+        ],
+        "4d1930cf84b4e60b5975c01adb8a7ce681220ac1b13a50609fa03042d6ab3995"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {
+      "acceptance-shape:clearance": "7108006b50323794f450dd6e5487eb5f41aaf1be52e26ee9f41445631b3d99f6",
+      "acceptance:clearance": "4ec4b5a9ad9fbd95c7eca217bf810ba75d14fcfbc3b2b4c8af9d10b6b4a0001d"
+    },
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "meshes"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "cad"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad-solid.clearance_pairs"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "cad.clearance_pairs"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "clearance_pairs"
+          ],
+          "4d1930cf84b4e60b5975c01adb8a7ce681220ac1b13a50609fa03042d6ab3995"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {
+        "acceptance-shape:clearance": "7108006b50323794f450dd6e5487eb5f41aaf1be52e26ee9f41445631b3d99f6",
+        "acceptance:clearance": "4ec4b5a9ad9fbd95c7eca217bf810ba75d14fcfbc3b2b4c8af9d10b6b4a0001d"
+      },
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "meshes"
+    ],
+    "measured": 7.0,
+    "limit": 1.0,
+    "units": "mm",
+    "detail": "least clearance 7.0000 mm between carriage and guide_roller vs >= 1 mm, over 2 declared pair(s); 4 part(s) welded at 0.0001 mm on load (carriage, cover, guide_roller...) — a soup format has no vertex identity of its own",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_meshes.py:carriage_under_cover (the baseline carriage made taller, its bottom on the cavity floor, so its top is 0.01 mm under the cover: no shared material, so cad.clash passes it, and 0.01 mm against the claim's 1.0 mm): least clearance 0.0100 mm between carriage and cover vs >= 1 mm, over 2 declared pair(s)",
+  "measured": 0.009998,
+  "limit": 1.0,
+  "units": "mm",
+  "digest": "9ce04952e1bf54f6443b4e46bed86afa3e5ceb181724969167557b34fd1a9e5c"
+}

@@ -1,0 +1,16 @@
+{
+  "path": "inputs/references/Recovery.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "007840fedc4a002a1685da9acc6c0e64b76214f46fbc1469a12db2557665f649",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "ROM download mode (WL82 UBOOT 4C4A:8057) entered via USB_KEY 0x16EF on D+/D- or firmware REC/OCT-+ keys; m-bootloader enables safe recovery over USB-MIDI",
+      "grounds": [
+        "recovery_access"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

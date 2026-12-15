@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "solar.stagnation",
+  "rho": "b6e440ad8dd454bba3fdd6128bf9ae0e289cc79a1b73afb12a0aa7595cf0cbd7",
+  "static": "cee1c59e2fd09766220e86d26dafc9b98bd233927916dd88257227c42cccf13a",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "1ab4cd12facb66e2e158c8704754be04e4fb4c4f6955f569ee551efa977ee245",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:better_insulated_collector",
+      "expect": "fail",
+      "note": "the same collector with its loss coefficient U_L cut — the back insulation doubled, the glazing gap sealed — at identical optics, area and flow: a BETTER collector, and it stagnates clear past what the seals and the heat transfer fluid survive",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "collector_ambient_c"
+        ],
+        "10e8131000054fd6b7de7f511693dadb1ab21da68de5963418eff77c59ba5b49",
+        35.0
+      ],
+      [
+        [
+          "collector_tau_alpha"
+        ],
+        "1a7f3a1a6979aa5f8dd032913e888a2f4498d4c0602ebe0ff91ca729352dabab",
+        0.76
+      ],
+      [
+        [
+          "collector_ul_w_m2k"
+        ],
+        "1cc1ca58833d6d16a4b696062bfa427e9aa2cadb9f6e4a266cfddf5a9b8871ff",
+        2.25
+      ],
+      [
+        [
+          "irradiance_w_m2"
+        ],
+        "ee44fcc3c2d6d3b37535dd6999dc7cdde278b931508afb1f9b9c808bbee9043f",
+        932.0
+      ],
+      [
+        [
+          "poa_irradiance_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.collector_ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.collector_tau_alpha"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.collector_ul_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.irradiance_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.poa_irradiance_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.stagnation_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "stagnation_limit_c"
+        ],
+        "fba87cd00405e57709d0c0add43b6452b4d20d4cd087c640f9c6a6b4233ef3f6",
+        210.0
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.collector_ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.collector_tau_alpha"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.collector_ul_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.irradiance_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.poa_irradiance_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.stagnation_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "collector_ambient_c"
+          ],
+          "10e8131000054fd6b7de7f511693dadb1ab21da68de5963418eff77c59ba5b49",
+          35.0
+        ],
+        [
+          [
+            "collector_tau_alpha"
+          ],
+          "1a7f3a1a6979aa5f8dd032913e888a2f4498d4c0602ebe0ff91ca729352dabab",
+          0.76
+        ],
+        [
+          [
+            "collector_ul_w_m2k"
+          ],
+          "8fc222e687e9795d50343dba65f58cf224bcefee09ffb3ff1b1fd5da4570d8a2",
+          4.5
+        ],
+        [
+          [
+            "irradiance_w_m2"
+          ],
+          "ee44fcc3c2d6d3b37535dd6999dc7cdde278b931508afb1f9b9c808bbee9043f",
+          932.0
+        ],
+        [
+          [
+            "poa_irradiance_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.collector_ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.collector_tau_alpha"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.collector_ul_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.irradiance_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.poa_irradiance_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.stagnation_limit_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "stagnation_limit_c"
+          ],
+          "fba87cd00405e57709d0c0add43b6452b4d20d4cd087c640f9c6a6b4233ef3f6",
+          210.0
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.collector_ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.collector_tau_alpha"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.collector_ul_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.irradiance_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.poa_irradiance_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.stagnation_limit_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 192.4,
+    "limit": 210.0,
+    "units": "degC",
+    "detail": "stagnation 192 C vs 210 C survivable (+18 K headroom) = 35 C air + 0.76*932/4.5; independent of area and of F_R, and U_L is held constant, so this is a CONSERVATIVE bound — real U_L climbs with absorber temperature",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:better_insulated_collector (the same collector with its loss coefficient U_L cut — the back insulation doubled, the glazing gap sealed — at identical optics, area and flow: a BETTER collector, and it stagnates clear past what the seals and the heat transfer fluid survive): stagnation 350 C vs 210 C survivable (-140 K headroom) = 35 C air + 0.76*932/2.25; independent of area and of F_R, and U_L is held constant, so this is a CONSERVATIVE bound — real U_L climbs with absorber temperature",
+  "measured": 349.8,
+  "limit": 210.0,
+  "units": "degC",
+  "digest": "9e602cd0f0e4d1116668b718bab2533c69d9f64c892430e18f03773a814f84e7"
+}

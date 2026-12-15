@@ -1,0 +1,6 @@
+kicad-cli pcb drc --severity-error --exit-code-violations --format json --units mm -o /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_unconnected/drc.json /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_unconnected/openfm1.kicad_pcb
+exit 0
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to /home/neuman/Documents/work/openfm/.nopekit/out/pcb-kicad/pcb_unconnected/drc.json
+

@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "thermal.conduction",
+  "rho": "dbe4b502805cec7e534049a7f3db594acfdc8d82e7c16077b08f1bb0be78c64c",
+  "static": "5ff318a78c6abb6863f7015ce6a2daaf53fea768820e41c2a4e6b5db06620eff",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "ec49f5dbe8319e53f3018ada9ff41549b56f8aa4b0cbf0d1d989c3b0edd292e1",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:insulation_omitted",
+      "expect": "fail",
+      "note": "the insulation is left out of the layer carrying the most resistance: its conductivity rises to that of an unsealed air cavity, and further if that alone would not clear the wall's own declared U-limit. Thicknesses, framing fractions, films and area are untouched",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "surface_film_r_m2k_w"
+        ],
+        "d09a9843f565842c6604fa8b866529ac72b41fad02aa4676a1259c9210182686",
+        0.17
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.surface_film_r_m2k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.wall_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.wall_layers"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.wall_u_limit_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.surface_film_r_m2k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.wall_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.wall_layers"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.wall_u_limit_w_m2k"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "wall_area_m2"
+        ],
+        "84a76536270ddf22979ba2075ebb53a095ce238055f16565d8b57563711938e8",
+        8.3
+      ],
+      [
+        [
+          "wall_layers"
+        ],
+        "4cd21a3ebe0b41939711772dfca241220fc0f9b0afbdbec604231dbf83c0197b"
+      ],
+      [
+        [
+          "wall_u_limit_w_m2k"
+        ],
+        "8e29c97e40473267183acc8265cb574b1fb4dfcd9c281f368e487cf0a285a865",
+        0.5
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "surface_film_r_m2k_w"
+          ],
+          "d09a9843f565842c6604fa8b866529ac72b41fad02aa4676a1259c9210182686",
+          0.17
+        ],
+        [
+          [
+            "thermal"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.surface_film_r_m2k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.wall_area_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.wall_layers"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.wall_u_limit_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.surface_film_r_m2k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.wall_area_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.wall_layers"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.wall_u_limit_w_m2k"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "wall_area_m2"
+          ],
+          "84a76536270ddf22979ba2075ebb53a095ce238055f16565d8b57563711938e8",
+          8.3
+        ],
+        [
+          [
+            "wall_layers"
+          ],
+          "9030d08a952779813714bd9ba0be7a593458066dd6f670f3f399c86d8ab76591"
+        ],
+        [
+          [
+            "wall_u_limit_w_m2k"
+          ],
+          "8e29c97e40473267183acc8265cb574b1fb4dfcd9c281f368e487cf0a285a865",
+          0.5
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 0.4189,
+    "limit": 0.5,
+    "units": "W/m2K",
+    "detail": "U=0.419 W/m2K vs 0.500 limit (R=2.39 m2K/W, 3 layers, films included; 3.48 W/K over 8.30 m2)",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:insulation_omitted (the insulation is left out of the layer carrying the most resistance: its conductivity rises to that of an unsealed air cavity, and further if that alone would not clear the wall's own declared U-limit. Thicknesses, framing fractions, films and area are untouched): U=1.961 W/m2K vs 0.500 limit (R=0.51 m2K/W, 3 layers, films included; 16.28 W/K over 8.30 m2)",
+  "measured": 1.9612,
+  "limit": 0.5,
+  "units": "W/m2K",
+  "digest": "d0f1f1e4e5ffc7f56e1a10daa1d7b32009d7df3e1eace51be70c4a028c21cb0c"
+}

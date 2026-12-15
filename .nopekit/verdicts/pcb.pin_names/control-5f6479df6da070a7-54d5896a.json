@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "pcb.pin_names",
+  "rho": "5f6479df6da070a774a7c74eddf222864b8ee630695fe41826a980efca959073",
+  "static": "e170c08997401083cb68a66af95757b916b9ca19a6d22359310873d012c7ffed",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "f7fae4485eb1137a17de464014799d766d9208bbb7ae6eb9ea7d79f833295c43",
+      "files": [
+        "<pack:pcb-kicad>/gates/_kicad.py",
+        "<pack:pcb-kicad>/gates/_power.py",
+        "<pack:pcb-kicad>/gates/pcb.py"
+      ]
+    },
+    "selftest": {
+      "digest": "e85a5911f5c0c4719ef94e4038a5bb1c28d5017c6b72801469b72892b159dd0c",
+      "files": {
+        "selftest/assets/3d/PinHeader_1x04_P2.54mm_Vertical.step": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
+        "selftest/assets/3d/README.md": "ac5d64d95623b3339b798a0a53e21af1fd3a83c3bed9629016fcd58fd7a1fc30",
+        "selftest/assets/3d/SOT-23-6.step": "9491de18305b16fe125ee3d603109a29edd837d50d22305b6f929886492ce755",
+        "selftest/assets/enclosure.step": "bef7e0637b4ea7a4c03acc94e5b11292926aa9e0bfc7515c91def459ba8b6a7d",
+        "selftest/assets/esd_guard.kicad_dru": "c9e80ca78562a04a3fc924b2f79927cde86bd71b8f98d4e4921101b8009429ca",
+        "selftest/assets/esd_guard.kicad_pcb": "c44f8a2eacf8142e26486e5a5133abe1c9801f5559fabd28d4673b17cc927bb8",
+        "selftest/assets/esd_guard.kicad_pro": "f4951c9fdf4005c9e5fbb0dbbc3c97e705697be71fdc61ca078c7ca81cfcd6a7",
+        "selftest/assets/esd_guard.kicad_sch": "dcfa0684ced6cfe67226234371b7f5d6c87feed1514b39c45d06eea689b82b8a",
+        "selftest/assets/esd_guard.symbols.json": "6282b217c2b3cad0baa66d87174ef39b3c464aed64695609bedae76e9472e4c8",
+        "selftest/assets/esda6v1bc6_land.json": "ecc59d0146d116e28b7e1c9ca6ea3937ba62d43a79daa2626b38180eeed90e2b",
+        "selftest/assets/fp-lib-table": "9929320917423f3e6475020862121b71715aa264a4ce38dd83b5c26e62f58a13",
+        "selftest/assets/kicad10/esd_guard.kicad_dru": "c9e80ca78562a04a3fc924b2f79927cde86bd71b8f98d4e4921101b8009429ca",
+        "selftest/assets/kicad10/esd_guard.kicad_pcb": "187486c9235c1fbac7445221cfd146819a571d797627050ca572b770213425f5",
+        "selftest/assets/kicad10/esd_guard.kicad_pro": "f4951c9fdf4005c9e5fbb0dbbc3c97e705697be71fdc61ca078c7ca81cfcd6a7",
+        "selftest/assets/kicad10/esd_guard.kicad_sch": "c7440c8de206cbf394bda155a37ac597d06216cd2dea0dd7e158586c8b2d065b",
+        "selftest/assets/kicad10/fp-lib-table": "572a17b8eb33a8f619da1915f3a7d2e75f727791569e1489d6cd319616be4b6a",
+        "selftest/assets/kicad10/reader.kicad_pcb": "c8b6f2181d2bcbcd87bc4144c8803d3ac01fa88fde83a1de91f0f170b4ded6ac",
+        "selftest/assets/kicad10/sym-lib-table": "b23179499ccc414e0f7054140d7cf56ec8f7813530fe9299beebd622518c7db8",
+        "selftest/assets/lib/Connector_Generic.kicad_sym": "e67a7b010d2bef6240b44f30792003ff56b3d6543957d8a5d8fc50e8b5ea80eb",
+        "selftest/assets/lib/Connector_PinHeader_2.54mm.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod": "c8a8c6c1c6b56a03d9c97cee74e7ff8f3f8bcfeca01d4b3f8b9bdfce8e891441",
+        "selftest/assets/lib/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod": "b3aa6ca7610c1f0b1859074deea26ad0b3c0df69a700e1e96b01956edbcd756e",
+        "selftest/assets/lib/Power_Protection.kicad_sym": "02bd3e808568b2d9db8a0c985a3207f54d6566f81fc58ca9ab887d4c74a2312e",
+        "selftest/assets/lib/README.md": "f2a668623df09451dafecacb15b92f22e22cac846b119c9afabdcdfc520c3b0d",
+        "selftest/assets/lib/power.kicad_sym": "f053cc70499509b45c54c895deec19bc29d5dfee3f5f4083a45e74356d9951bc",
+        "selftest/assets/make_baseline.py": "87cccb08773382f5bf7d7e4e53ba2099c8410cf314555f33e761ac0f6c40ac00",
+        "selftest/assets/make_enclosure.py": "2adef9dd6b9f4787d959773b0d7f33b9345f0de418e5a1bcb3a5dfb8a0eabe9b",
+        "selftest/assets/make_kicad10.py": "e6d9dca415fef0369206d74f4c967f25f0ab7b4067664286b1eaba765c502b33",
+        "selftest/assets/make_libraries.py": "158d5a55a3b2b1f498b27c3a5cd84b769ed58b75567639fafa4145efaec72a8f",
+        "selftest/assets/make_power_board.py": "3ef1200937f6e110b7c6b1da6fa39689525839c7d84c6f68b741e75b901434f0",
+        "selftest/assets/make_power_schematic.py": "d08587cf4dadb5decd5438da7e8e455f8560dde9184fc138d25286cff2b0c965",
+        "selftest/assets/make_radio_board.py": "08924745a35ad5eab96f3e0c937797cd99dcb35a547e557306be8372f39896ff",
+        "selftest/assets/make_schematic.py": "24c41217b7db32d95018f12303aa8c99c3cdfb01bc6d2ad8a6dda946f432dd06",
+        "selftest/assets/power_board.kicad_pcb": "47aa5c5a48d727bb6351de4676b2bfab22fdf33d35743e6f118a65f0d759836f",
+        "selftest/assets/power_board.kicad_sch": "c27c20fb660d5cd940e3560212910e6cbe33fb06ace8fe689454acdbc5bd9d3f",
+        "selftest/assets/radio_board.kicad_pcb": "04d0162173681bace0f1747d44d494aa64a6ed9954edf34ef49fe9344c498a21",
+        "selftest/assets/sym-lib-table": "522e4d71a84de4e912cf91eb4d11d7b9b1d7c1ab83ea46fdc4d746ede155c890",
+        "selftest/assets/vbus_droop.cir": "f64229db5531bd58e9895a4baff576e4aef316d55fc1d4f1a83f52da4fd33677",
+        "selftest/bad_boards.py": "95a7a7d0786778933a7195a569b61b3ecf9982b792ee74827a8ebdda7da1b3c3",
+        "selftest/baseline.json": "a0c05de02f084a578a140d971988d4967a52fe83dcc988c5b591172cfad6318e"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boards.py:split_pin_pair",
+      "expect": "fail",
+      "note": "the baseline board with U1 pin 5 moved from GND to VBUS: the ESD array's two COM pins now carry the supply and ground, which the part joins inside",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "8a15d2d8e1e0e0068426297944888a19ecb670c961ccfea22dafe8c9be875b92",
+    "files": {
+      "<pack:pcb-kicad>/gates/_kicad.py": "aaa0af456c65dc16c22b6a6c3be81e58a9f1ce7c6dcab16f2765d1c51d102fa6",
+      "<pack:pcb-kicad>/selftest/bad_boards.py": "95a7a7d0786778933a7195a569b61b3ecf9982b792ee74827a8ebdda7da1b3c3"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_pin_names_ignore"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_pin_names_series"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_pin_names_ignore"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_pin_names_series"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "15c9eca868142639f8d0e43675d859add26a1af0c19ff2a943caafe8b7e351bf"
+      ],
+      [
+        [
+          "pcb_pin_names_ignore"
+        ],
+        "e3d07c64a5399e25c3f6a630d1adfe56328af7d31f837b1aa2b39a7b4f862b25"
+      ],
+      [
+        [
+          "pcb_pin_names_series"
+        ],
+        "f2bc1e957042813c8df26ef1e0a0443fa2e1b6107d7977374466fba16c2f934e"
+      ],
+      [
+        [
+          "pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "pcb"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_board"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_pin_names_ignore"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_pin_names_series"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_schematic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_board"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_pin_names_ignore"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_pin_names_series"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_schematic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb_board"
+          ],
+          "b81af94547f7e3fe504e916bbc900cd4c9cfc13814ca421511cba7308273aad2",
+          "selftest/assets/esd_guard.kicad_pcb"
+        ],
+        [
+          [
+            "pcb_pin_names_ignore"
+          ],
+          "e3d07c64a5399e25c3f6a630d1adfe56328af7d31f837b1aa2b39a7b4f862b25"
+        ],
+        [
+          [
+            "pcb_pin_names_series"
+          ],
+          "f2bc1e957042813c8df26ef1e0a0443fa2e1b6107d7977374466fba16c2f934e"
+        ],
+        [
+          [
+            "pcb_schematic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 0,
+    "limit": 0,
+    "units": "pin names",
+    "detail": "every repeated pin name carries one net (14 named pad(s) on 3 of 3 footprint(s))",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boards.py:split_pin_pair (the baseline board with U1 pin 5 moved from GND to VBUS: the ESD array's two COM pins now carry the supply and ground, which the part joins inside): 1 pin name(s) carry more than one net, a short through the part: U1 COM: GND on 2, VBUS on 5",
+  "measured": 1,
+  "limit": 0,
+  "units": "pin names",
+  "digest": "8bfaad79af313eb25f37283b45ae6ca7881d200ad75fa6b2f24cc9c974ac88d4"
+}

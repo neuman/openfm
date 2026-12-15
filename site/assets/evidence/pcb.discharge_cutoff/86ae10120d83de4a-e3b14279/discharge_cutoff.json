@@ -1,0 +1,28 @@
+{
+  "batteries": [
+    {
+      "battery": "main_lipo",
+      "cell_side": [
+        "C_PVDD"
+      ],
+      "counted": [
+        [
+          2.5,
+          "pack_pcm (in the pack, on its datasheet's word)"
+        ],
+        [
+          2.85,
+          "U_PROT AP9101CK"
+        ]
+      ],
+      "firmware": [],
+      "min_v": 2.5,
+      "not_counted": [],
+      "unstated": ""
+    }
+  ],
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ],
+  "notes": []
+}

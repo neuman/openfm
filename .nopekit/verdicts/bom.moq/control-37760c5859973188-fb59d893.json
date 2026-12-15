@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "bom.moq",
+  "rho": "37760c5859973188074c4c838582d4dd4633994777428c3fe4bb4d4fe2f22504",
+  "static": "6981e98025bf308223d963f1ccd724b8d90a7ca81e825a0325ec9fbfd123e94a",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "554c7e92d2eefe3f050fabf293927297c610d5c7d58cf97e7e85001763bef34c",
+      "files": [
+        "<pack:sourcing>/bomlib.py",
+        "<pack:sourcing>/gates/sourcing.py"
+      ]
+    },
+    "selftest": {
+      "digest": "c32dfb60d83d9cba66db3b67512250e342746e17c676133b9767cf616838a59b",
+      "files": {
+        "selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+        "selftest/baseline.json": "02cd94b1c6894e474b395bddc33b540b24321aa132d795d0eb002617a06a6ab9",
+        "selftest/example_bom.json": "b90823efb39a143fc5ef8117c27c784d8f34c23400d649791546f197fac7befc",
+        "selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boms.py:brutal_moq",
+      "expect": "fail",
+      "note": "one line's MOQ raised far past what the build needs, on the line whose price makes the overbuy real money. The part, the price, the order multiple and the design are unchanged — only the smallest quantity the vendor will sell. The raise is computed from the limits it has to beat, read out of the same document the gate reads them from, so it goes on tripping when a project moves a threshold",
+      "good": "selftest/good_boms.py:baseline_bom",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "5d82d00337566908aa65a00c2edb5ea5c7d6dccd3f297dfa4ce946c6f7d24277",
+    "files": {
+      "<pack:sourcing>/bomlib.py": "d8a43399a09178b12f0fc13ba2125ada8bd63c386abadc308f44f864cb1aa96e",
+      "<pack:sourcing>/selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+      "<pack:sourcing>/selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "moq_excess_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "moq_excess_total_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "moq_idle_limit_fraction"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "moq_ratio_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.moq_excess_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.moq_excess_total_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.moq_idle_limit_fraction"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.moq_ratio_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "build_quantity"
+        ],
+        "7a6698962fc4b131bf6064df3022900624747890255755d87eb3defae4fff2ee",
+        500
+      ],
+      [
+        [
+          "moq_excess_limit"
+        ],
+        "f18002a4ba3dab5f70ebb6fbf32fa95763d84bbf3a052b66c1ded0692e764876",
+        50.0
+      ],
+      [
+        [
+          "moq_excess_total_limit"
+        ],
+        "1843eb3dacd5684dc2cb1df8f40534f16af53ed8fbc6210fde1eda3c5a68bc42",
+        null
+      ],
+      [
+        [
+          "moq_idle_limit_fraction"
+        ],
+        "9212a53b25e6a71b66e427835e76682e360f738fc43c0a71bc1e3976e5593ad4",
+        0.1
+      ],
+      [
+        [
+          "moq_ratio_limit"
+        ],
+        "55da3374d16bff02ddd713a81a8663b51507102a3f0dec673f2946d98d64be93",
+        3.0
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.moq_excess_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.moq_excess_total_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.moq_idle_limit_fraction"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.moq_ratio_limit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "bom"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "bom",
+            "build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom",
+            "moq_excess_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom",
+            "moq_excess_total_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom",
+            "moq_idle_limit_fraction"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom",
+            "moq_ratio_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.moq_excess_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.moq_excess_total_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.moq_idle_limit_fraction"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "bom.moq_ratio_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "build_quantity"
+          ],
+          "7a6698962fc4b131bf6064df3022900624747890255755d87eb3defae4fff2ee",
+          500
+        ],
+        [
+          [
+            "moq_excess_limit"
+          ],
+          "f18002a4ba3dab5f70ebb6fbf32fa95763d84bbf3a052b66c1ded0692e764876",
+          50.0
+        ],
+        [
+          [
+            "moq_excess_total_limit"
+          ],
+          "1843eb3dacd5684dc2cb1df8f40534f16af53ed8fbc6210fde1eda3c5a68bc42",
+          null
+        ],
+        [
+          [
+            "moq_idle_limit_fraction"
+          ],
+          "9212a53b25e6a71b66e427835e76682e360f738fc43c0a71bc1e3976e5593ad4",
+          0.1
+        ],
+        [
+          [
+            "moq_ratio_limit"
+          ],
+          "55da3374d16bff02ddd713a81a8663b51507102a3f0dec673f2946d98d64be93",
+          3.0
+        ],
+        [
+          [
+            "sourcing"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.build_quantity"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.moq_excess_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.moq_excess_total_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.moq_idle_limit_fraction"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "sourcing.moq_ratio_limit"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {
+        "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "bom"
+    ],
+    "measured": 1800.5,
+    "limit": 2325.73,
+    "units": "USD",
+    "detail": "idle capital 1,800.50 USD vs 2,325.73 USD (10% of the 23,257.30 parts spend); worst U2: 1250 bought for 1020 needed (1.23x) = 1,460.50 USD; 1 line(s) past 3x; worst past the filter LBL-01 30.00 USD vs 50.00 USD per-line limit",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boms.py:brutal_moq (one line's MOQ raised far past what the build needs, on the line whose price makes the overbuy real money. The part, the price, the order multiple and the design are unchanged — only the smallest quantity the vendor will sell. The raise is computed from the limits it has to beat, read out of the same document the gate reads them from, so it goes on tripping when a project moves a threshold): idle capital 48,540.50 USD vs 6,999.73 USD (10% of the 69,997.30 parts spend); worst HSG-01: 4600 bought for 500 needed (9.2x) = 46,740.00 USD; 2 line(s) past 3x; worst past the filter HSG-01 46,740.00 USD vs 50.00 USD per-line limit — OVER",
+  "measured": 48540.5,
+  "limit": 6999.73,
+  "units": "USD",
+  "digest": "663fe46dc0d1af6a9623d655b0666be01982ca9186c245b49ff08e030473682a"
+}

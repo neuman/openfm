@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "gate": "pcb.net_width",
+  "rho": "b54c8f45b746d50dd8bcf30204c9ad20c18641defc427b564537be8a016299d9",
+  "code": {
+    "digest": "e8dabd24a357da3083f4fbd0829421c968fb3f9f8c1a5e0371920fc28ca5b185",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_copper_oz_inner"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_copper_oz_outer"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_net_currents_a"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_temp_rise_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_copper_oz_inner"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_copper_oz_outer"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_net_currents_a"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_temp_rise_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_copper_oz_inner"
+        ],
+        "8e29c97e40473267183acc8265cb574b1fb4dfcd9c281f368e487cf0a285a865",
+        0.5
+      ],
+      [
+        [
+          "pcb_copper_oz_outer"
+        ],
+        "59a62a0c0dcb65be580d30c47169c84f4b74ae5ec925a86a2c7a3fde111a4515",
+        1.0
+      ],
+      [
+        [
+          "pcb_net_currents_a"
+        ],
+        "315fa293ac924e2bf99994bdfc4dce1daf21a3ee6e1ca46a8242282cf327e9f9"
+      ],
+      [
+        [
+          "pcb_temp_rise_limit_c"
+        ],
+        "481854d4c5b4af6bfbb25114a0e59891081669882ad785c92ff7a39db974118a",
+        10.0
+      ]
+    ],
+    "files": {
+      "build/pcb/openfm1.kicad_pcb": "9c4fd5ff9ef5d9695685af0b0fdb0bd129f7aa87bc1a4c75ab48f1588b5913ca"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 7.3,
+    "limit": 10.0,
+    "units": "C",
+    "comparator": "<=",
+    "settles": "trace temperature rise",
+    "detail": "GND: hottest track 0.18 mm on F.Cu (19.4 mm) rises 7.3 C at 0.6 A (IPC-2221 external, 1 oz) vs 10 C",
+    "evidence": [
+      "<out>/pcb-kicad/net_width.json"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "trace-width",
+      "current-capacity",
+      "power-integrity"
+    ],
+    "tier": 0,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "e8dabd24a357da3083f4fbd0829421c968fb3f9f8c1a5e0371920fc28ca5b185"
+  },
+  "digest": "5e24dd89860526cc4ec59cf8e7262cf9ae5ace75eeef1ac0314b51cab5261ba7"
+}

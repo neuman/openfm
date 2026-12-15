@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "cad.is_volume",
+  "rho": "6f85f50801ed8e3c2c34329db2f9894f3399db302ee91bb4a04fc594afed1ee8",
+  "static": "7821b97487b338357dfa793a98210065dc84119240bdb113be64f0ed918db434",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "38e37f95d28f29e92d83b4933fa924cf64d1dfeeb4b6d3654474c88ef02caf64",
+      "files": [
+        "<pack:cad-solid>/cad_solid_parts.py",
+        "<pack:cad-solid>/gates/_visuals.py",
+        "<pack:cad-solid>/gates/solid.py"
+      ]
+    },
+    "selftest": {
+      "digest": "5318f09c97c33f578df89d2944cc5e9db24c45a7a3bcdee930fb35d8989037b8",
+      "files": {
+        "selftest/bad_bounds.py": "b80b184faa418dd5b987c112228ccaa295c42f2a0b753fdeb0584d8e3a0bd145",
+        "selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+        "selftest/baseline.json": "34a84e8b4514b863f1722b13f33904af7c121037fe9a3c1f36402b8f3805b753",
+        "selftest/check_clash_contact.py": "ca6c5409e4ca52cafbd32cf0c459263d1bb1a634a67ca83004c108a587bf47a0",
+        "selftest/check_connectivity.py": "3cd1b9d2e3620413705f587101c3f08876bf1e32708101398e8daf80064a78ce",
+        "selftest/check_ray_cast.py": "3afe1bc7728fd60066d76ad9b88ba0c031a8ace10fde30e0a6c1b1e65cbee953",
+        "selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582",
+        "selftest/make_baseline_meshes.py": "36a53ea409bbf837d58a6105a58258fd56fba848ea965abbf20a99a660965361",
+        "selftest/meshes/carriage.stl": "14ec580b55c6762d0fb6d6db3e9122d1c9f94e7d6d9bbf23b07a4b5fbc2f2037",
+        "selftest/meshes/cover.stl": "11d95d6a98f7b5ea0db1479cca55a5195b294f7fee2a3b761ba262f57d6e94f3",
+        "selftest/meshes/guide_roller.stl": "f3788ef30bb461e84af67a8386d4233b4fad510621c1b441626fd74069abd341",
+        "selftest/meshes/housing.stl": "8beb118b1373461189ef8fcb0ab35db786e0b5a41d0cab4fb6b5c219297320c3"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_meshes.py:flipped_facet",
+      "expect": "fail",
+      "note": "a closed box with one triangle's winding reversed: still watertight, no longer a volume — the case cad.watertight cannot see",
+      "good": "selftest/good_meshes.py:baseline_meshes",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "a6d9658419ca3f5071bcdef40b264afa9d698f472305c55273e7e25a1725cd2d",
+    "files": {
+      "<pack:cad-solid>/selftest/bad_meshes.py": "e33eb6443949f02ae22617b08f42092ebbbc2baf4456d431a2dab8c3ae35df10",
+      "<pack:cad-solid>/selftest/good_meshes.py": "72215e645c2cbe26035e04c87ba29615085237e85347047c11c8dcca5ce94582"
+    }
+  },
+  "reads": {
+    "params": [],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "meshes"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "meshes"
+    ],
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "parts",
+    "detail": "0 of 4 part(s) are not volumes, limit 0 (total 94467 mm^3 enclosed); 4 part(s) welded at 0.0001 mm on load (carriage, cover, guide_roller...) — a soup format has no vertex identity of its own",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_meshes.py:flipped_facet (a closed box with one triangle's winding reversed: still watertight, no longer a volume — the case cad.watertight cannot see): 1 of 1 part(s) are not volumes, limit 0 — flipped_box: winding inconsistent",
+  "measured": 1.0,
+  "limit": 0.0,
+  "units": "parts",
+  "digest": "c19542ef71a35d9b7468da61296c5d17e6c748e564b6d0b145cd548002ac0466"
+}

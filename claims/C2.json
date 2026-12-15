@@ -1,0 +1,18 @@
+{
+  "statement": "Every exported PETG shell, 95A TPU keymat/button, and internal component solid is a watertight, consistently wound, non-degenerate mesh.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "mesh validity failures",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "Non-manifold or inverted STL meshes slice unpredictably on FDM printers and break boolean clash checks.",
+  "tags": ["mesh-validity"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Verify watertightness, positive volume, and non-degenerate triangles on all exported STLs with trimesh",
+    "evaluators": ["cad.watertight", "cad.is_volume", "cad.degenerate_faces"]
+  },
+  "requirements": ["R1", "R4"]
+}

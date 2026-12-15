@@ -1,0 +1,9 @@
+# fdm.overhang — 4 part(s) from `mesh_paths`
+# build axis (0.0, 0.0, 1.0), limit 45.0 deg + 0.5 deg tessellation tolerance, allowance 0.50% of surface; faces at or past 80 deg are ceilings and belong to fdm.bridge_span
+# a part on stated support is judged only on the faces of a sealed void; faces_carried is what its support carries
+# 0 past the limit, 0 not measured
+part	status	score	area_frac	worst_deg	worst_downward_deg	faces_past	area_past_mm2	total_area_mm2	support	faces_carried	mesh
+bottom_shell_petg	measured	0.0000	0.00000	43.86	90.00	0	0.00	42755.9	none	0	/home/neuman/Documents/work/openfm/build/print/bottom_shell_petg.stl
+keymat_tpu95a	measured	0.0000	0.00000	0.00	90.00	0	0.00	22220.7	none	0	/home/neuman/Documents/work/openfm/build/print/keymat_tpu95a.stl
+knobs_petg	measured	0.0000	0.00000	42.80	42.80	0	0.00	7196.8	none	0	/home/neuman/Documents/work/openfm/build/print/knobs_petg.stl
+top_shell_petg	measured	0.0000	0.00000	0.00	0.00	0	0.00	30986.1	none	0	/home/neuman/Documents/work/openfm/build/print/top_shell_petg.stl

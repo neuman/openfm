@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "gate": "bom.cost",
+  "rho": "3191f26ee133752b123ac776faf4bf4d7d0099abfccb664b1ee0ed06ab371852",
+  "code": {
+    "digest": "fc09a9a3119ac5e432ed6d89d13d2afd2d6aa7b5a9a4fbde15ed61c9aa14c23e",
+    "files": [
+      "<pack:sourcing>/bomlib.py",
+      "<pack:sourcing>/gates/sourcing.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "budget_per_unit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "budget_total"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "currency"
+        ],
+        "80d78a1fa9b71501a051a47776aa3278e6e0fa97b83a72e02141ddfe0d4b486c",
+        "USD"
+      ],
+      [
+        [
+          "bom",
+          "lines"
+        ],
+        "66498f2b72ee500a9e91493c888e2245e5b545b93871eb8aa76a10eac2ef7122"
+      ],
+      [
+        [
+          "bom",
+          "nre"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "bom",
+          "process_rules"
+        ],
+        "6487a591280e51337cd8c87dc2f609a7c89160abbffa611e47350ec89161d502"
+      ],
+      [
+        [
+          "bom",
+          "product"
+        ],
+        "4a857b332eff1cfd5bc336d4b695359892c740312cc0380691c0193636767755",
+        "OpenFM-1 Open-Source M-VAVE FM-1 Hardware Clone"
+      ],
+      [
+        [
+          "bom",
+          "schema"
+        ],
+        "ec05e2e7609cd37cc85a36007a2adfeb4a5c9daabccdd9a40d8e63996acd2dc4",
+        "nopekit.bom/1"
+      ],
+      [
+        [
+          "bom"
+        ],
+        "054b648d16ba08a7e7f33f4c6714da744f8c7c00a3de044ad4d999bf4b08051f"
+      ],
+      [
+        [
+          "bom.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.budget_per_unit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.budget_total"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "budget_per_unit"
+        ],
+        "c54d32eb403a556c584b09d4b077ca34d62721bea253a55920fa4ae0f31bbcd0",
+        100.0
+      ],
+      [
+        [
+          "budget_total"
+        ],
+        "2291ab8294ad14f165bb851cda6e0b1b4fd61e46697b7e54429d84d8a8fcc692",
+        500.0
+      ],
+      [
+        [
+          "build_quantity"
+        ],
+        "af16d4638988c76cd82596ee3d48540a862853a1c04040855923c22753f27e85",
+        5
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.budget_per_unit"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.budget_total"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 83.09,
+    "limit": 100.0,
+    "units": "USD/unit",
+    "comparator": "<=",
+    "settles": "build cost per unit",
+    "detail": "83.09 USD/unit at qty 5 vs 100.00 USD budget; parts 415.45 USD + minimums 0.00 USD + one-time 0.00 USD (0.00 USD/unit amortised) = 415.45 USD run",
+    "evidence": [
+      "<out>/bom_cost.json",
+      "<out>/bom_cost.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "cost",
+      "build-cost",
+      "budget",
+      "unit-cost"
+    ],
+    "tier": 0,
+    "pack": "sourcing"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "fc09a9a3119ac5e432ed6d89d13d2afd2d6aa7b5a9a4fbde15ed61c9aa14c23e"
+  },
+  "digest": "b1e31e1e4c63388434f8941537af1d717c46fd959f91cea85ad44c528ef3b213"
+}

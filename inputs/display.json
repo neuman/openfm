@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/Display.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "c64989bc1a86a071ab0f41e552614a39f965065256685afa34e808279260081d",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "1.54-inch 240x240 IPS TFT (ST7789V-class) on SPI1 write-only, RGB565, no TE pin, active-low backlight on PA2",
+      "grounds": [
+        "display_res",
+        "display_driver"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "bom.process_rules",
+  "rho": "703689f731b44526aec82d12452ef8e72d19ffbe8e8eed54bd8091cc983ca683",
+  "static": "f717ea54366879dc48d7cebe565a2e061a0c53312bb7e32241dd5993df02a28f",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "bf62b9a8b1073a3fc01e85ff9632c74a36bdb648a7eef4f91fd78944c52851af",
+      "files": [
+        "<pack:sourcing>/bomlib.py",
+        "<pack:sourcing>/gates/sourcing.py"
+      ]
+    },
+    "selftest": {
+      "digest": "c32dfb60d83d9cba66db3b67512250e342746e17c676133b9767cf616838a59b",
+      "files": {
+        "selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+        "selftest/baseline.json": "02cd94b1c6894e474b395bddc33b540b24321aa132d795d0eb002617a06a6ab9",
+        "selftest/example_bom.json": "b90823efb39a143fc5ef8117c27c784d8f34c23400d649791546f197fac7befc",
+        "selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boms.py:outside_capability",
+      "expect": "fail",
+      "note": "one declared process attribute moved outside the vendor's stated set — a finish the quoted line does not offer, or a tolerance ten times tighter than the process holds — written everywhere the document records that one fact, so a design-scoped rule and a line-scoped rule both trip from the single change and neither half of the rule engine goes unexercised. The BOM is otherwise untouched",
+      "good": "selftest/good_boms.py:baseline_bom",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "5d82d00337566908aa65a00c2edb5ea5c7d6dccd3f297dfa4ce946c6f7d24277",
+    "files": {
+      "<pack:sourcing>/bomlib.py": "d8a43399a09178b12f0fc13ba2125ada8bd63c386abadc308f44f864cb1aa96e",
+      "<pack:sourcing>/selftest/bad_boms.py": "c487c7922882e34825eeeff3ce5148bcaab107d8cdbf3cf0ecad7be4136eebf9",
+      "<pack:sourcing>/selftest/good_boms.py": "ab21450dc315a4ceb7e4c04209eaad96da00eae189da13bda236c3cfd3a2f488"
+    }
+  },
+  "reads": {
+    "params": [],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [
+    "bom"
+  ],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [],
+      "files": {
+        "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+      },
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [
+      "bom"
+    ],
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "violations",
+    "detail": "0 violation(s) of 7 project-supplied rule(s) (limit 0) — design is inside every stated capability",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boms.py:outside_capability (one declared process attribute moved outside the vendor's stated set — a finish the quoted line does not offer, or a tolerance ten times tighter than the process holds — written everywhere the document records that one fact, so a design-scoped rule and a line-scoped rule both trip from the single change and neither half of the rule engine goes unexercised. The BOM is otherwise untouched): 2 violation(s) of 7 project-supplied rule(s) (limit 0): board-finish-for-press-fit@design.surface_finish 'levelled-solder' is not one of ['ENIG', 'hard-gold']; fab-class-capability@PCB-01.surface_finish 'levelled-solder' is not one of ['ENIG', 'immersion-tin']",
+  "measured": 2.0,
+  "limit": 0.0,
+  "units": "violations",
+  "digest": "91f67019edda70fe4aefcbf3c640b1ce4bd49d7b71dad653d79742d32cf6a151"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "gate": "pcb.pin_names",
+  "rho": "37ea4e6371caec81f7e293ffad7efe16b23f34e58b2d5a218addb3d29d285a61",
+  "code": {
+    "digest": "f7fae4485eb1137a17de464014799d766d9208bbb7ae6eb9ea7d79f833295c43",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_pin_names_ignore"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_pin_names_series"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_pin_names_ignore"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_pin_names_series"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_schematic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_pin_names_ignore"
+        ],
+        "e3d07c64a5399e25c3f6a630d1adfe56328af7d31f837b1aa2b39a7b4f862b25"
+      ],
+      [
+        [
+          "pcb_pin_names_series"
+        ],
+        "f2bc1e957042813c8df26ef1e0a0443fa2e1b6107d7977374466fba16c2f934e"
+      ],
+      [
+        [
+          "pcb_schematic"
+        ],
+        "3ffa8fa82facf7912b9ee7fb8a83bb01487d2e85fac97321c264cf969bdcc88a",
+        "build/pcb/openfm1.kicad_sch"
+      ]
+    ],
+    "files": {
+      "build/pcb/openfm1.kicad_pcb": "68d1b5757364afc6df8b23a46c777d4e0b821167d17ce98ed18409c862c8182e",
+      "build/pcb/openfm1.kicad_sch": "b1af4c20396efc31d30122d0ca46cce3724481840879c23cb1424de1450849a9"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "pin names",
+    "comparator": "<=",
+    "settles": "library pin-name agreement",
+    "detail": "every repeated pin name carries one net (655 named pad(s) on 203 of 203 footprint(s))",
+    "evidence": [
+      "<out>/pcb-kicad/pin_names.json"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "pin-map",
+      "netlist",
+      "short-circuit"
+    ],
+    "tier": 0,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "f7fae4485eb1137a17de464014799d766d9208bbb7ae6eb9ea7d79f833295c43"
+  },
+  "digest": "08c37d8a960979f444c3e216aca441e45342fca34bfafeaa201807a24422ef9b"
+}

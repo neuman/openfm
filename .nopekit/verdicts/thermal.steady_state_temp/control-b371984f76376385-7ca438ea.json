@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "thermal.steady_state_temp",
+  "rho": "b371984f76376385e45bba54d293bca04cb1cd7ef877d6d3a305d18bfc97d9e7",
+  "static": "ab25c459b0cf812b4ec2c43af6dc2e8a74270ca9b780a175231a25ec4ee6dd82",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "d8e6f580863dca553136b76b24df8f0b499d6672f31250cd69253436f99f747f",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:dry_joint",
+      "expect": "fail",
+      "note": "the thermal interface material is omitted and the part is bolted dry: the named interface node rises 9x, or — when the path names no interface — a new 'dry interface, no TIM' node is INSERTED rather than an innocent node relabelled. Power, ambient, the limit and every other node are unchanged",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "ambient_c"
+        ],
+        "db3abfa7b684a367573ce1b11fc05ae7ef2dd5d599b27f3c12bf6f443c9eee7e",
+        45.0
+      ],
+      [
+        [
+          "power_w"
+        ],
+        "20ff0340ca64f3e6d6490970d6a47c7a765b5b6dcf23a117bcc98c456d64de2a",
+        25.0
+      ],
+      [
+        [
+          "resistance_path_k_w"
+        ],
+        "e29d081cfadad60d2a993cfadd547dcbabe682fe4e4e30d2997b7b5e8921fc0f"
+      ],
+      [
+        [
+          "temp_limit_c"
+        ],
+        "4c24d9390d2ff3c3771ccf6d5d3d33f19cb8b43249c0562824d21830abd5e523",
+        110.0
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.power_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.resistance_path_k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.temp_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.total_resistance_k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.power_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.resistance_path_k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.temp_limit_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.total_resistance_k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "total_resistance_k_w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "ambient_c"
+          ],
+          "db3abfa7b684a367573ce1b11fc05ae7ef2dd5d599b27f3c12bf6f443c9eee7e",
+          45.0
+        ],
+        [
+          [
+            "power_w"
+          ],
+          "20ff0340ca64f3e6d6490970d6a47c7a765b5b6dcf23a117bcc98c456d64de2a",
+          25.0
+        ],
+        [
+          [
+            "resistance_path_k_w"
+          ],
+          "c4fb4c974650ada340ca58607b18b36853cc2a9b7d6b794ecd8ac8a75a4e3ed7"
+        ],
+        [
+          [
+            "temp_limit_c"
+          ],
+          "4c24d9390d2ff3c3771ccf6d5d3d33f19cb8b43249c0562824d21830abd5e523",
+          110.0
+        ],
+        [
+          [
+            "thermal"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.power_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.resistance_path_k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.temp_limit_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.total_resistance_k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.ambient_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.power_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.resistance_path_k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.temp_limit_c"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal.total_resistance_k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "total_resistance_k_w"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 87.0,
+    "limit": 110.0,
+    "units": "degC",
+    "detail": "87.0 C vs 110.0 C limit (25.00 W x 1.68 K/W = 42.0 K rise over 45.0 C ambient; largest node 'heatsink-to-cabinet-air' 0.93 K/W (55%))",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:dry_joint (the thermal interface material is omitted and the part is bolted dry: the named interface node rises 9x, or — when the path names no interface — a new 'dry interface, no TIM' node is INSERTED rather than an innocent node relabelled. Power, ambient, the limit and every other node are unchanged): 147.0 C vs 110.0 C limit (25.00 W x 4.08 K/W = 102.0 K rise over 45.0 C ambient; largest node 'case-to-heatsink interface pad (dry, no TIM)' 2.70 K/W (66%))",
+  "measured": 147.0,
+  "limit": 110.0,
+  "units": "degC",
+  "digest": "3d956d41c390936ca2379da68aebea9fdb782045101923d081035e1a29eabd1e"
+}

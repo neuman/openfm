@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "gate": "ergo.layout_agrees",
+  "rho": "4afcaff0c772ca955ac32fde1edcdc079979b80395d48639624e93df0e07c431",
+  "code": {
+    "digest": "d368cffb220ec6ae97aba65029279715288f841813f7e2793534bf9abe6608a0",
+    "files": [
+      "<pack:hand-ergonomics>/gates/_anthro.py",
+      "<pack:hand-ergonomics>/gates/_names.py",
+      "<pack:hand-ergonomics>/gates/layout.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "ergo"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_layout_scene"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_layout_scene"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand_controls"
+        ],
+        "15599397ad6dc3ac1198c200c257706182aa97c894f0b2f65b3545665e0ad42a"
+      ],
+      [
+        [
+          "hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand_grips"
+        ],
+        "fa9f5d70b4d9331bb99d32bd6fb207ccb05d5374c60aadedb75244c669d406f6"
+      ],
+      [
+        [
+          "hand_layout_scene"
+        ],
+        "8b86eb08b2f32afbbe2963c8282e20aa49f707722af013e5c885d2b3055689c6",
+        "build/cad/openfm1_ergo.glb"
+      ]
+    ],
+    "files": {
+      "<pack:hand-ergonomics>/gates/_visuals.py": "399ffbeeef9d0fd249856a723d3483d5fa6de6b6ac957a2542fe0081c5b6e625",
+      "build/cad": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/cad/openfm1_ergo.glb": "3b651ed65bb6710f0facedf63430dbc150652ca9c8a9b724bde49ad885b8c0fb"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {
+    "manifold3d": "unknown",
+    "numpy": "2.0.0",
+    "trimesh": "5.1.1"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.5,
+    "units": "mm",
+    "comparator": "<=",
+    "settles": "declared layout agreement",
+    "detail": "worst cap 0.00 mm off (pot_master, node ctl-pot_master__0) vs <= 0.5 mm; 49 of 49 controls drawn, 0 drawn and not declared; no handle grip declared, no section checked; slab grips left, right: no handle measured; hand_layout_scene build/cad/openfm1_ergo.glb, 51 nodes",
+    "evidence": [
+      "<out>/hand-ergonomics/layout_agreement.json",
+      "<out>/hand-ergonomics/ergo-layout-agrees.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "digit-reach",
+      "control-layout"
+    ],
+    "tier": 1,
+    "pack": "hand-ergonomics"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "d368cffb220ec6ae97aba65029279715288f841813f7e2793534bf9abe6608a0"
+  },
+  "digest": "e9b4448cd203d2b0d5aee9a83c853fcb88ff47d1ec6cc6302439c88f5f7d5036"
+}

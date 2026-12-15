@@ -1,0 +1,18 @@
+{
+  "path": "inputs/references/Teardown.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "ff733e39de68ea76004cc1faf4f9033ae9cb4fdabe53f8b3e265fb192616b383",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "Stock board DX7 MB V07: QFN-48 SoC, 24 MHz xtal, TLP2362 MIDI-in optocoupler, CS4344 DAC, SL5316D speaker amp, 2x 74HC595, 28 mm round speaker on 2-pin plug, DTP704060 2000 mAh 3-pin LiPo; power switch lever is notoriously fragile",
+      "grounds": [
+        "speaker_dia_mm",
+        "battery_dim_mm",
+        "power_switch_guard"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

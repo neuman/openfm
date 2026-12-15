@@ -1,0 +1,11 @@
+sealed shell: 0.03968 m2, 35% covered -> 0.02579 m2 sheds; L 0.162 m; eps 0.9; ambient 25 C
+state                         P W    T_s C         Ra    h_c    h_r  film
+use                        0.9650    29.34   1.67e+06   3.09   5.53  ok
+charge-in-use              2.1335    33.81   3.26e+06   3.73   5.65  ok
+charge                     1.3335    30.81    2.2e+06   3.34   5.57  ok
+sources:
+  ac7911ba_tft_audio: 0.9500 W in use, charge-in-use
+  mcp73833_linear_charger: 1.1575 W = (5.5 - 3) V x 0.463 A in charge, charge-in-use
+  lipo_i2r_charge: 0.0260 W in charge, charge-in-use
+  lipo_i2r_discharge: 0.0150 W in use
+  standby_while_charging: 0.1500 W in charge

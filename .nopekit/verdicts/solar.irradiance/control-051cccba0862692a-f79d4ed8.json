@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "solar.irradiance",
+  "rho": "051cccba0862692a2aec22d025ea6e5bbaa387394ace02f219eb1573a1b31b15",
+  "static": "7e63d4da66503df2f837ec48528737ddbf13be7867506c6dd1e997355f0d54e4",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "a1ed4c40f0cbdb66783e43ad9a370b9d93863cb4c877a8f8211a4310ddffa6b2",
+      "files": [
+        "<pack:thermal-analytic>/gates/_thermal_physics.py",
+        "<pack:thermal-analytic>/gates/_visuals.py",
+        "<pack:thermal-analytic>/gates/thermal.py"
+      ]
+    },
+    "selftest": {
+      "digest": "912f53825f23f3867682c06b49ecefa88a5ff8a37c6161a64e6927cfa1c93f2c",
+      "files": {
+        "selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6",
+        "selftest/baseline.json": "71b2cfbd68a5a098daa60f8f4660e8df31ae58b99c5a17c114cc7e3e29de9abf"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_thermal.py:north_facing",
+      "expect": "fail",
+      "note": "the array is mounted facing away from the sun: the surface azimuth swings 180 deg at the same site, day, hour and albedo, and the plane is tipped further over if a near-horizontal tilt leaves the azimuth unable to move POA at all. The beam term collapses — to exactly zero once the incidence angle passes 90 deg — and POA lands clear below the design minimum",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "ad8674dd37351d002e82c8d16f9e75b5aa07d8c913a1daf7dde0f5fd79dc4406",
+    "files": {
+      "<pack:thermal-analytic>/gates/_thermal_physics.py": "347c82eda2b0f4ca26a657f2caad4979cd0660be91e58202be73e2e4f8ba9d0c",
+      "<pack:thermal-analytic>/selftest/bad_thermal.py": "489536b2768a036f41223eb3f6b1510c5f3d1be074598397ed97cb55c556aef6"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "clearness_number"
+        ],
+        "59a62a0c0dcb65be580d30c47169c84f4b74ae5ec925a86a2c7a3fde111a4515",
+        1.0
+      ],
+      [
+        [
+          "day_of_year"
+        ],
+        "340c5a2d9747930acc7b1ad9075c820b5d36654df2a9bc6f291b68d4eceb5c32",
+        172
+      ],
+      [
+        [
+          "design_irradiance_min_w_m2"
+        ],
+        "fb3b8783523a5441acdaad53a530ff24e0c9f421b3362e6cbac407f693b31718",
+        800.0
+      ],
+      [
+        [
+          "ground_albedo"
+        ],
+        "127909532a5e24f347add2b67044be692cea62932cbdb08ebb1ef9f0d2a0cfbe",
+        0.2
+      ],
+      [
+        [
+          "latitude_deg"
+        ],
+        "aa469652a020f31e40e981c91c5c9fbfbfddae78dfbfbeeabe8b64fe945036ab",
+        40.0
+      ],
+      [
+        [
+          "solar"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.clearness_number"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.day_of_year"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.design_irradiance_min_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.ground_albedo"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.latitude_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.solar_hour"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.surface_azimuth_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar.surface_tilt_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "solar_hour"
+        ],
+        "dc7763b01e941c8c84a7bb269e62458200667c85e9fb2c590163f6b4c86d7ab6",
+        12.0
+      ],
+      [
+        [
+          "surface_azimuth_deg"
+        ],
+        "11f06954eb39e50ceb5a95deb625462d5c6c86dbef0e3cf847e06beb72366bd6",
+        180.0
+      ],
+      [
+        [
+          "surface_tilt_deg"
+        ],
+        "aa469652a020f31e40e981c91c5c9fbfbfddae78dfbfbeeabe8b64fe945036ab",
+        40.0
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.clearness_number"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.day_of_year"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.design_irradiance_min_w_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.ground_albedo"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.latitude_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.solar_hour"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.surface_azimuth_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.surface_tilt_deg"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {},
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "clearness_number"
+          ],
+          "59a62a0c0dcb65be580d30c47169c84f4b74ae5ec925a86a2c7a3fde111a4515",
+          1.0
+        ],
+        [
+          [
+            "day_of_year"
+          ],
+          "340c5a2d9747930acc7b1ad9075c820b5d36654df2a9bc6f291b68d4eceb5c32",
+          172
+        ],
+        [
+          [
+            "design_irradiance_min_w_m2"
+          ],
+          "fb3b8783523a5441acdaad53a530ff24e0c9f421b3362e6cbac407f693b31718",
+          800.0
+        ],
+        [
+          [
+            "ground_albedo"
+          ],
+          "127909532a5e24f347add2b67044be692cea62932cbdb08ebb1ef9f0d2a0cfbe",
+          0.2
+        ],
+        [
+          [
+            "latitude_deg"
+          ],
+          "aa469652a020f31e40e981c91c5c9fbfbfddae78dfbfbeeabe8b64fe945036ab",
+          40.0
+        ],
+        [
+          [
+            "solar"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.clearness_number"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.day_of_year"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.design_irradiance_min_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.ground_albedo"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.latitude_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.solar_hour"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.surface_azimuth_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar.surface_tilt_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "solar_hour"
+          ],
+          "dc7763b01e941c8c84a7bb269e62458200667c85e9fb2c590163f6b4c86d7ab6",
+          12.0
+        ],
+        [
+          [
+            "surface_azimuth_deg"
+          ],
+          "a4107358283f49baaa6b4c6cf6f83c37775f68878d615d257bd6950391fbfea4",
+          0.0
+        ],
+        [
+          [
+            "surface_tilt_deg"
+          ],
+          "aa469652a020f31e40e981c91c5c9fbfbfddae78dfbfbeeabe8b64fe945036ab",
+          40.0
+        ],
+        [
+          [
+            "thermal-analytic"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.clearness_number"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.day_of_year"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.design_irradiance_min_w_m2"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.ground_albedo"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.latitude_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.solar_hour"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.surface_azimuth_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "thermal-analytic.surface_tilt_deg"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ]
+      ],
+      "files": {},
+      "dirs": {},
+      "ledger": {},
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 932.4,
+    "limit": 800.0,
+    "units": "W/m2",
+    "detail": "POA 932 W/m2 vs 800 required (beam 806 + diffuse 104 + ground 22); sun alt 73.4 deg az 0.0 deg, incidence 23.4 deg, AM 1.04; ASHRAE clear-day +-10%, albedo declared",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_thermal.py:north_facing (the array is mounted facing away from the sun: the surface azimuth swings 180 deg at the same site, day, hour and albedo, and the plane is tipped further over if a near-horizontal tilt leaves the azimuth unable to move POA at all. The beam term collapses — to exactly zero once the incidence angle passes 90 deg — and POA lands clear below the design minimum): POA 611 W/m2 vs 800 required (beam 484 + diffuse 104 + ground 22); sun alt 73.4 deg az 0.0 deg, incidence 56.6 deg, AM 1.04; ASHRAE clear-day +-10%, albedo declared",
+  "measured": 610.7,
+  "limit": 800.0,
+  "units": "W/m2",
+  "digest": "82108fd4280a43638a4cef2c354c6b18ae395edb147569c4c7997893ef7e860f"
+}

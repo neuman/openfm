@@ -1,0 +1,18 @@
+{
+  "statement": "Complete small-batch (5-unit) OpenFM-1 BOM is fully orderable in USD, totals <= $100/unit (JLCPCB PCBA + Amazon/LCSC parts), satisfies JLCPCB process capability, lead time <= 4 weeks, and bounded MOQ overbuy.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "unit build cost",
+    "comparator": "<=",
+    "limit": 100.0,
+    "units": "USD"
+  },
+  "rationale": "Directly enforces the user's <= $100 small-batch budget and easy online sourcing with minimal builder soldering.",
+  "tags": ["bom", "build-cost", "currency", "lead-time", "moq", "process-rules", "single-source"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Roll up 5-unit JLCPCB PCBA + Amazon/LCSC BOM with MOQs, NRE amortization, lead times, and vendor process rules",
+    "evaluators": ["bom.complete", "bom.currency", "bom.cost", "bom.availability", "bom.moq", "bom.process_rules", "bom.single_source"]
+  },
+  "requirements": ["R6", "R7", "R8"]
+}

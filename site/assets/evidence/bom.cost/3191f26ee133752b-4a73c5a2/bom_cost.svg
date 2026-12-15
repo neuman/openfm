@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif">
+  <rect width="520" height="260" fill="#ffffff"/>
+  <text x="260.0" y="21" fill="#111827" font-size="11.5" font-weight="600" text-anchor="middle">bom.cost: 83.09 USD/unit · 415.45 USD total (14 lines)</text>
+  <line x1="128.0" y1="34.0" x2="128.0" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="128.0" y1="216.0" x2="128.0" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="128.0" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">0</text>
+  <line x1="195.2" y1="34.0" x2="195.2" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="195.2" y1="216.0" x2="195.2" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="195.2" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">17</text>
+  <line x1="262.4" y1="34.0" x2="262.4" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="262.4" y1="216.0" x2="262.4" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="262.4" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">33</text>
+  <line x1="329.6" y1="34.0" x2="329.6" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="329.6" y1="216.0" x2="329.6" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="329.6" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">50</text>
+  <line x1="396.8" y1="34.0" x2="396.8" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="396.8" y1="216.0" x2="396.8" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="396.8" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">67</text>
+  <line x1="464.0" y1="34.0" x2="464.0" y2="216.0" stroke="#d1d5db" stroke-dasharray="2 2" stroke-width="0.8"/>
+  <line x1="464.0" y1="216.0" x2="464.0" y2="220.0" stroke="#111827" stroke-width="0.9"/>
+  <text x="464.0" y="232.0" fill="#111827" font-size="9.5" text-anchor="middle">83</text>
+  <text x="120.0" y="52.7" fill="#111827" font-size="9.5" text-anchor="end">PCBA-SVC</text>
+  <rect x="128.0" y="39.8" width="292.2" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="425.2" y="52.7" fill="#4b5563" font-size="9">72.50</text>
+  <text x="120.0" y="83.0" fill="#111827" font-size="9.5" text-anchor="end">PCB-6L</text>
+  <rect x="128.0" y="70.1" width="237.8" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="370.8" y="83.0" fill="#4b5563" font-size="9">59.00</text>
+  <text x="120.0" y="113.3" fill="#111827" font-size="9.5" text-anchor="end">CTRL-ENCPOT</text>
+  <rect x="128.0" y="100.4" width="197.5" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="330.5" y="113.3" fill="#4b5563" font-size="9">49.00</text>
+  <text x="120.0" y="143.7" fill="#111827" font-size="9.5" text-anchor="end">BAT-LIPO</text>
+  <rect x="128.0" y="130.8" width="191.4" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="324.4" y="143.7" fill="#4b5563" font-size="9">47.50</text>
+  <text x="120.0" y="174.0" fill="#111827" font-size="9.5" text-anchor="end">DISP-TFT</text>
+  <rect x="128.0" y="161.1" width="140.0" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="273.0" y="174.0" fill="#4b5563" font-size="9">34.75</text>
+  <text x="120.0" y="204.3" fill="#111827" font-size="9.5" text-anchor="end">SW-EVQP2</text>
+  <rect x="128.0" y="191.4" width="118.5" height="18.8" fill="#1e3a5f" fill-opacity="0.80"/>
+  <text x="251.5" y="204.3" fill="#4b5563" font-size="9">29.40</text>
+  <rect x="128.0" y="34.0" width="336.0" height="182.0" fill="none" stroke="#111827" stroke-width="1.0"/>
+  <text x="296.0" y="252.0" fill="#111827" font-size="10.5" text-anchor="middle">Extended line cost (USD)</text>
+</svg>

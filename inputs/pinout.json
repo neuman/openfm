@@ -1,0 +1,18 @@
+{
+  "path": "inputs/references/Pinout.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "d4935883be4687eedf99bd4971c95fd5dbc3dfc05ea326817376b857c9acabf1",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "Exact AC7911B QFN-48 GPIO map: 2x74HC595 on PA4(SER)/PA3(SRCLK)/PA1(RCLK)/PA2(/OE+LCD_BL active-low); matrix rows PA0/PA5-PA8/PB7; LEDs PA9/PA10/PH6/PH9; ADC PB1(batt)/PB6(MASTER); PB5 HP jack switch; I2S ALNK0 PC0(MCLK)/PC1(BCLK)/PC2(LRCK)/PC6(SDIN); SPI1 LCD PC7(CS)/PC8(DC)/PC9(SCK)/PC10(MOSI); UART1 MIDI RX PH8; USB0 D+/D-",
+      "grounds": [
+        "pin_map",
+        "matrix_cols",
+        "matrix_rows"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

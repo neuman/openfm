@@ -1,0 +1,1147 @@
+{
+  "centre_tol_mm": 0.5,
+  "controls": {
+    "btn_arp": {
+      "declared_at": [
+        37.6,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        37.6,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_arp__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_arp"
+    },
+    "btn_edit": {
+      "declared_at": [
+        59.2,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        59.2,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_edit__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_edit"
+    },
+    "btn_env": {
+      "declared_at": [
+        37.6,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        37.6,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_env__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_env"
+    },
+    "btn_fx": {
+      "declared_at": [
+        16.0,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        16.0,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_fx__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_fx"
+    },
+    "btn_glo": {
+      "declared_at": [
+        70.0,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        70.0,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_glo__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_glo"
+    },
+    "btn_home": {
+      "declared_at": [
+        16.0,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        16.0,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_home__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_home"
+    },
+    "btn_lfo": {
+      "declared_at": [
+        48.4,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        48.4,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_lfo__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_lfo"
+    },
+    "btn_oct_dn": {
+      "declared_at": [
+        -61.5,
+        0.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -61.5,
+        0.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_oct_dn__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_oct_dn"
+    },
+    "btn_oct_up": {
+      "declared_at": [
+        -49.0,
+        0.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -49.0,
+        0.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_oct_up__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_oct_up"
+    },
+    "btn_play": {
+      "declared_at": [
+        59.2,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        59.2,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_play__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_play"
+    },
+    "btn_rec": {
+      "declared_at": [
+        70.0,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        70.0,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_rec__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_rec"
+    },
+    "btn_save": {
+      "declared_at": [
+        26.8,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        26.8,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_save__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_save"
+    },
+    "btn_scl": {
+      "declared_at": [
+        26.8,
+        15.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        26.8,
+        15.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_scl__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_scl"
+    },
+    "btn_seq": {
+      "declared_at": [
+        48.4,
+        4.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        48.4,
+        4.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-btn_seq__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-btn_seq"
+    },
+    "enc_algorithm": {
+      "declared_at": [
+        -46.0,
+        15.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -46.0,
+        15.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_algorithm__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_algorithm"
+    },
+    "enc_knob1": {
+      "declared_at": [
+        16.0,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        16.0,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_knob1__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_knob1"
+    },
+    "enc_knob2": {
+      "declared_at": [
+        33.3,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        33.3,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_knob2__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_knob2"
+    },
+    "enc_knob3": {
+      "declared_at": [
+        50.6,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        50.6,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_knob3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_knob3"
+    },
+    "enc_knob4": {
+      "declared_at": [
+        67.9,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        67.9,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_knob4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_knob4"
+    },
+    "enc_presets": {
+      "declared_at": [
+        -65.0,
+        15.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -65.0,
+        15.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_presets__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_presets"
+    },
+    "enc_select": {
+      "declared_at": [
+        -46.0,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -46.0,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-enc_select__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-enc_select"
+    },
+    "key_a3": {
+      "declared_at": [
+        -48.4,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -48.4,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_a3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_a3"
+    },
+    "key_a4": {
+      "declared_at": [
+        13.2,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        13.2,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_a4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_a4"
+    },
+    "key_as3": {
+      "declared_at": [
+        -44.0,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -44.0,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_as3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_as3"
+    },
+    "key_as4": {
+      "declared_at": [
+        17.6,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        17.6,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_as4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_as4"
+    },
+    "key_b3": {
+      "declared_at": [
+        -39.6,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -39.6,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_b3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_b3"
+    },
+    "key_b4": {
+      "declared_at": [
+        22.0,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        22.0,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_b4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_b4"
+    },
+    "key_c4": {
+      "declared_at": [
+        -30.8,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -30.8,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_c4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_c4"
+    },
+    "key_c5": {
+      "declared_at": [
+        30.8,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        30.8,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_c5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_c5"
+    },
+    "key_cs4": {
+      "declared_at": [
+        -26.4,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -26.4,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_cs4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_cs4"
+    },
+    "key_cs5": {
+      "declared_at": [
+        35.2,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        35.2,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_cs5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_cs5"
+    },
+    "key_d4": {
+      "declared_at": [
+        -22.0,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -22.0,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_d4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_d4"
+    },
+    "key_d5": {
+      "declared_at": [
+        39.6,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        39.6,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_d5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_d5"
+    },
+    "key_ds4": {
+      "declared_at": [
+        -17.6,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -17.6,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_ds4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_ds4"
+    },
+    "key_ds5": {
+      "declared_at": [
+        44.0,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        44.0,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_ds5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_ds5"
+    },
+    "key_e4": {
+      "declared_at": [
+        -13.2,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -13.2,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_e4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_e4"
+    },
+    "key_e5": {
+      "declared_at": [
+        48.4,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        48.4,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_e5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_e5"
+    },
+    "key_f3": {
+      "declared_at": [
+        -66.0,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -66.0,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_f3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_f3"
+    },
+    "key_f4": {
+      "declared_at": [
+        -4.4,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -4.4,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_f4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_f4"
+    },
+    "key_f5": {
+      "declared_at": [
+        57.2,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        57.2,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_f5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_f5"
+    },
+    "key_fs3": {
+      "declared_at": [
+        -61.6,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -61.6,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_fs3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_fs3"
+    },
+    "key_fs4": {
+      "declared_at": [
+        0.0,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        0.0,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_fs4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_fs4"
+    },
+    "key_fs5": {
+      "declared_at": [
+        61.6,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        61.6,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_fs5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_fs5"
+    },
+    "key_g3": {
+      "declared_at": [
+        -57.2,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -57.2,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_g3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_g3"
+    },
+    "key_g4": {
+      "declared_at": [
+        4.4,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        4.4,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_g4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_g4"
+    },
+    "key_g5": {
+      "declared_at": [
+        66.0,
+        -32.0,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        66.0,
+        -32.0,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_g5__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_g5"
+    },
+    "key_gs3": {
+      "declared_at": [
+        -52.8,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -52.8,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_gs3__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_gs3"
+    },
+    "key_gs4": {
+      "declared_at": [
+        8.8,
+        -15.5,
+        19.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        8.8,
+        -15.5,
+        19.5
+      ],
+      "nodes": [
+        "ctl-key_gs4__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-key_gs4"
+    },
+    "pot_master": {
+      "declared_at": [
+        -65.0,
+        33.0,
+        28.5
+      ],
+      "drawn": true,
+      "drawn_top": [
+        -65.0,
+        33.0,
+        28.5
+      ],
+      "nodes": [
+        "ctl-pot_master__0"
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "off_mm": 0.0,
+      "part": "ctl-pot_master"
+    }
+  },
+  "declared_diameter_mm": null,
+  "disagreements": [],
+  "girth_tol_mm": 1.0,
+  "grips": {
+    "left": {
+      "kind": "slab",
+      "section_checked": false
+    },
+    "right": {
+      "kind": "slab",
+      "section_checked": false
+    }
+  },
+  "position_tol_mm": 0.5,
+  "scene": "hand_layout_scene build/cad/openfm1_ergo.glb"
+}

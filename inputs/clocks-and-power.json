@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/Clocks-and-Power.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "586ca30fcba380a13fac57c732f4e2316bcdf6ac0ca58d89b7b24e65676fe3b9",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "24 MHz crystal drives 320-360 MHz CPU and 44117.65 Hz audio PLL; PB1 battery divider MUST NOT be driven low (8 s hardware reset); 3.7V 2000 mAh LiPo",
+      "grounds": [
+        "crystal_mhz",
+        "battery_mah"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

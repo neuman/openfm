@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "gate": "pcb.usbc_receptacle",
+  "rho": "925a77dce8f6591d5786a211b256f3de055b9d419c1a95543af93a6644b38acf",
+  "code": {
+    "digest": "1211ae67da8168151139293abb22a84f96150a8b0672a31b81c6b3340a9adfb0",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/usbc.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_matings"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_usbc"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_matings"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_usbc"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "a",
+          "board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "a",
+          "ref"
+        ],
+        "2f4264be9f6d993c83b42f9895ed4d610030da68dd050dd81980d971a068a79d",
+        "J_BATT"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "a",
+          "value"
+        ],
+        "7f0ab8800a43c031afb0e62a5fd42d34ddd1e604d24e391ba0cf555488ec6d10",
+        "DTP704060_2000mAh"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "a"
+        ],
+        "2834a5d23d8f61e08ee4450dd88d0d96e44460873530b205e0723cbb69bd2445"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "b",
+          "battery"
+        ],
+        "73e1ddac1293b88735ed15353af4abc2fa64b0da912653811478e3d6b57730c9",
+        "main_lipo"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "b"
+        ],
+        "4b89e707461456954307167347fb5318d704aa3a5432f1dd3235cec624eff8c0"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "map"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "modes"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack",
+          "source"
+        ],
+        "d0813123596738ade612beab1e1eca34a7800ac932ea24eab2dc0832a3d09652"
+      ],
+      [
+        [
+          "pcb_matings",
+          "batt_pack"
+        ],
+        "76cbcacb236b34563fd55417186c0aefd7cab7b599e3d45658d8210f30945d5d"
+      ],
+      [
+        [
+          "pcb_matings"
+        ],
+        "9480f593ed25d0b3f15a276a66cae298f1aa33a01c0fb4aaf6a6fd729695ec95"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "cc_by"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "cc_resistor_tol_pct"
+        ],
+        "4bcd3657d0c29f255a305bffd762d00dbc16c2b6e76f8a3a3a4e9b476a1cdfac",
+        1
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "others"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "pins"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "reads_rp"
+        ],
+        "3e6d34694d06b348877bb97cf8b818e7457cff42404e2409e670ef364190d6b9",
+        false
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "ref"
+        ],
+        "616a0cdc7a6af80db0145989b6cabf764c6c2c0c575fb0b5cf4c1bf4a0f5084d",
+        "J_USB"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "role"
+        ],
+        "ac6c20b2b173a285f3322f1448fd79fe5a6e85dff935cb435778078b58e2e2cf",
+        "sink"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "rp"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "source"
+        ],
+        "e158709119dba4f146458dea42b2c9595bcea33aa5e576d9cc7239cc2e7b5b81"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "usb2"
+        ],
+        "ed219f47c82b99858f79f7575c1585d96e008afd7c0451d15bc8ad29a081f6c0",
+        true
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "value"
+        ],
+        "c23017737e14990ca8fabf3e0eccea3d4b92d282fcd48912f911d2474f0851f0",
+        "TYPE-C-31-M-12"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main",
+          "vbus_switch"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_usbc",
+          "usb_main"
+        ],
+        "4c935ae72dceb36435b83577df4da311fbe9607aca71da9b2b90de622cff27bc"
+      ],
+      [
+        [
+          "pcb_usbc"
+        ],
+        "cbef0fd33d6ed9c3222358c5ca89a884e1e37215b2b25bfbd2a0bbef9a857ce1"
+      ]
+    ],
+    "files": {
+      ".": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "<pack:pcb-kicad>/gates/usbc.json": "42b7eb64d5fec5deb5c892f459f5d2e37b60a77102044ee643aa363f9a396403",
+      "build": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/pcb": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/pcb/openfm1.kicad_pcb": "9c4fd5ff9ef5d9695685af0b0fdb0bd129f7aa87bc1a4c75ab48f1588b5913ca"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "violations",
+    "comparator": "<=",
+    "settles": "usb-c cc termination",
+    "detail": "J_USB (sink, USB 2.0): CC1 R_CC1 5.1k and CC2 R_CC2 5.1k to GND, at 5.049k..5.151k inside Rd 4.08k..6.12k (5.1k +-20 %, Table 4-25); A6, B6, A7 and B7 each on a net, D+ apart from D-; VBUS, GND and each data pair bussed: pcb.pin_names' check on this board",
+    "evidence": [
+      "<out>/pcb-kicad/usbc_receptacle.json"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "usb-c",
+      "charging-interface"
+    ],
+    "tier": 0,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "1211ae67da8168151139293abb22a84f96150a8b0672a31b81c6b3340a9adfb0"
+  },
+  "digest": "5e23107f5548d35620e0396026ef72d7b5d265c10d5ee7aec044f11e5aec4ee3"
+}

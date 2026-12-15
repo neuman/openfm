@@ -1,0 +1,17 @@
+{
+  "statement": "Built physical prototype flashes and boots m-vave/fm1_open and Felucca unmodified over USB-C, with clean CS4344 headphone/speaker audio, crisp ST7789 240x240 display, responsive soft-touch 95A TPU keymat across all 27 keys and 14 buttons, smooth 7 encoders, working TRS MIDI-in, comfortable two-handed reach, and clean fit in a MakerWorld FM-1 stand/cover.",
+  "kind": "physical",
+  "acceptance": {
+    "quantity": "end-to-end physical bring-up and ergonomics pass",
+    "comparator": "==",
+    "limit": 1,
+    "units": "pass"
+  },
+  "rationale": "Digital DRC, CAD, and netlist parity cannot prove real silicon bring-up, JieLi bootrom flashing, audio noise floor, 95A TPU tactile feel, or real hand comfort.",
+  "tags": ["physical-bringup"],
+  "mechanism": {
+    "by": "measurement",
+    "how": "Flash m-bootloader + Felucca + fm1_open over USB-C on first assembled JLCPCB + printed unit; test every key/button/LED/encoder/jack/MIDI/display/thermal hotspot and MakerWorld stand fit"
+  },
+  "requirements": ["R2", "R3", "R5", "R9"]
+}

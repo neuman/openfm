@@ -1,0 +1,18 @@
+{
+  "statement": "2000 mAh 1S LiPo charging and protection circuit stays within cell charge voltage/current limits, JEITA/NTC temperature window (0-45 C), short-circuit fault trip limits, and over-discharge cutoff.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "battery safety rule violations",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "A pocket battery-powered instrument charged over USB-C needs hardware charger regulation, NTC thermal cutoff, PTC/overcurrent protection, and deep-discharge protection.",
+  "tags": ["charge-limits", "charge-temperature", "overcurrent-protection", "deep-discharge"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Verify charger RPROG/VREG, NTC comparator corners, PTC trip curve, and protection FET cutoff directly from the KiCad netlist",
+    "evaluators": ["pcb.charge_limits", "pcb.charge_temperature", "pcb.fault_current", "pcb.discharge_cutoff"]
+  },
+  "requirements": ["R6", "R7", "R9"]
+}

@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "gate": "pcb.antenna_keepout",
+  "rho": "7d8061e1da0614528d4b43d627f74de7245d21bcbc9e2e87ed00c126ca904f4a",
+  "code": {
+    "digest": "51c15f0e24b3e6adac73c3b0fabd46e385279d686c27d04e450cce82e33c3d0f",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_antennas"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_antennas"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "keepout"
+        ],
+        "2182c91d40aa0c63ae1940b42562bd3af5d4a72bd2471e4b466ae8f38c890f73"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "own_nets"
+        ],
+        "14b8c99ba070502c9fb9cd3d17352feda2f6516bc906321563e3e53f4bfc2ea2"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "ref"
+        ],
+        "4b2a19ccda81d08f9ab0f00aca40904a6bd20dbdc30e08dfb10b618f0b4a24d5",
+        "AE1"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "source"
+        ],
+        "5dd77176ec5990049ffa5b2bea198102806be56f7ee15948c00513853a8624d3"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4",
+          "value"
+        ],
+        "1461eea7a3cbc690e8e674da15e8a884beeb0024699367abda49d2362cb456f4",
+        "2450AT18A100"
+      ],
+      [
+        [
+          "pcb_antennas",
+          "wifi_ble_2g4"
+        ],
+        "ab5707fcdf078017406650c572c9309ff445258728cb8811ffe74787e724bf69"
+      ],
+      [
+        [
+          "pcb_antennas"
+        ],
+        "84344afb3a9794e35f90762b3b8682f3a2cb19b27b454928477589fd49e5931b"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ]
+    ],
+    "files": {
+      ".": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "<pack:pcb-kicad>/gates/_keepout_fill.py": "58c9b4566529798ea3d9a0eeb425db14cd534b21913b66f087635040a03b9e05",
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5",
+      "<pack:pcb-kicad>/gates/pcbnew-pairs/10.0.8.json": "dc859cbe29174235e7af1bca1bb3aafdc44a3f199c0627c82b5724b8cc2518e0",
+      "<pack:pcb-kicad>/gates/pcbnew-pairs/9.0.9.json": "21a3b8fb28faeb0254c5e527a80bcf6740cf2b22b65ec24d1da4886b142981db",
+      "build": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/pcb": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/pcb/fp-lib-table": null,
+      "build/pcb/openfm1.kicad_dru": null,
+      "build/pcb/openfm1.kicad_pcb": "6e280c67f9f91a143002b591aa73e21d11155e701adcebc82ec1d79729327a4c",
+      "build/pcb/openfm1.kicad_pro": "ed69fe24577028656606ae14ac68d9c543e1e0bf1ac537c47f8d3d0f1e80eaf2",
+      "build/pcb/sym-lib-table": null
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81",
+      "<pack:pcb-kicad>/gates/pcbnew-pairs": "dea241b878646bd479272ce3ef5029725ec66192ae39fa67ad34a32003355760"
+    },
+    "ledger": {},
+    "model": null,
+    "opaque": [
+      "out:pcb-kicad/pcb_antenna_keepout_0/refilled/drc.json (not written by this gate)",
+      "out:pcb-kicad/pcb_antenna_keepout_0/stored/drc.json (not written by this gate)",
+      "self-modified:<out>/pcb-kicad/pcb_antenna_keepout_0/refilled/openfm1.kicad_pcb",
+      "subprocess:kicad-cli",
+      "subprocess:python3"
+    ]
+  },
+  "instruments": {
+    "pcbnew": "unknown"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0,
+    "limit": 0,
+    "units": "findings",
+    "comparator": "<=",
+    "settles": "copper in a radio module's antenna keep-out",
+    "detail": "no track, via, other part's pad or zone fill on any copper layer in an antenna's keep-out, as stored and as refilled (copper drawings and text not judged): AE1 (rule area 'RF_ANT_KEEPOUT') on openfm1.kicad_pcb, 6 copper layers",
+    "evidence": [
+      "<out>/pcb-kicad/antenna_keepout.json",
+      "<out>/pcb-kicad/pcb_antenna_keepout_0/refill.log",
+      "<out>/pcb-kicad/pcb_antenna_keepout_0/stored/drc.json",
+      "<out>/pcb-kicad/pcb_antenna_keepout_0/stored/kicad-cli.log",
+      "<out>/pcb-kicad/pcb_antenna_keepout_0/refilled/drc.json",
+      "<out>/pcb-kicad/pcb_antenna_keepout_0/refilled/kicad-cli.log"
+    ],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "antenna-keepout",
+      "rf-layout"
+    ],
+    "tier": 1,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "51c15f0e24b3e6adac73c3b0fabd46e385279d686c27d04e450cce82e33c3d0f"
+  },
+  "digest": "dde04e7b58c1adf6753b7255528139e3ee1c557b4ebc66350e95d43d6c5e9f1a"
+}

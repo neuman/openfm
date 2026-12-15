@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "gate": "bom.availability",
+  "rho": "ddca2bac65c36d3f73b78d44b2aa38c7f448217bf247532c9ead40f9406125fc",
+  "code": {
+    "digest": "c2f5aae7c31fa07c400bf74e07fcbf1666485cf9f2e19084d65acef7f127796e",
+    "files": [
+      "<pack:sourcing>/bomlib.py",
+      "<pack:sourcing>/gates/sourcing.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "bom",
+          "bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "currency"
+        ],
+        "80d78a1fa9b71501a051a47776aa3278e6e0fa97b83a72e02141ddfe0d4b486c",
+        "USD"
+      ],
+      [
+        [
+          "bom",
+          "lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom",
+          "lines"
+        ],
+        "72af388a17a922b6f2c39de03131aafb67b9e5c0cceb8c957bc1ad78d321fb7a"
+      ],
+      [
+        [
+          "bom",
+          "nre"
+        ],
+        "7acc585478bbe701b58a6ba5d89ed5e4055fce21d238f1bb4e7b6d3733fd1778"
+      ],
+      [
+        [
+          "bom",
+          "process_rules"
+        ],
+        "6487a591280e51337cd8c87dc2f609a7c89160abbffa611e47350ec89161d502"
+      ],
+      [
+        [
+          "bom",
+          "product"
+        ],
+        "4a857b332eff1cfd5bc336d4b695359892c740312cc0380691c0193636767755",
+        "OpenFM-1 Open-Source M-VAVE FM-1 Hardware Clone"
+      ],
+      [
+        [
+          "bom",
+          "schema"
+        ],
+        "ec05e2e7609cd37cc85a36007a2adfeb4a5c9daabccdd9a40d8e63996acd2dc4",
+        "nopekit.bom/1"
+      ],
+      [
+        [
+          "bom"
+        ],
+        "13dae0ca6df0439b4d9de830f34588bdc8c57b3fda66d737a7a44e43b0cb4c6d"
+      ],
+      [
+        [
+          "bom.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "bom.lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "build_quantity"
+        ],
+        "af16d4638988c76cd82596ee3d48540a862853a1c04040855923c22753f27e85",
+        5
+      ],
+      [
+        [
+          "lead_time_budget_weeks"
+        ],
+        "b18e7328d2f581ab2b436bebd60c4b24ad4132bff4f2d1449e7a34f3c4b8b707",
+        4.0
+      ],
+      [
+        [
+          "sourcing"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.bom"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.build_quantity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sourcing.lead_time_budget_weeks"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "<pack:sourcing>/gates/_visuals.py": "3217cbc3d38e8582e60dff39a00b5c849ab9a4aaf1eb9c5bddd120440f96b59b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 4.0,
+    "units": "weeks",
+    "comparator": "<=",
+    "settles": "longest lead time",
+    "detail": "longest lead 0 wk (PCB-6L); vs 4 wk budget; 0 unknown, 0 EOL, 0 flagged",
+    "evidence": [
+      "<out>/bom_availability.json",
+      "<out>/bom_availability.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "availability",
+      "lead-time",
+      "ship-date",
+      "stock"
+    ],
+    "tier": 0,
+    "pack": "sourcing"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "c2f5aae7c31fa07c400bf74e07fcbf1666485cf9f2e19084d65acef7f127796e"
+  },
+  "digest": "48e54c2c397c3fe7d4cdd6b9c28d9eaecd9c9d67b2d7e8a390249dd995f85b0e"
+}

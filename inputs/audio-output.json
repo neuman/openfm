@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/Audio-Output.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "686a2522cab2123a356c50fae5f6f064fbec1be3f5b07451c9d7e29f87e8bb74",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "I2S ALNK0 stereo 24-bit Q23 at 44117.65 Hz (24 MHz / 544) into Cirrus Logic CS4344 MSOP-10 DAC (no I2C config required), headphone amp stage, and mono class-D speaker amp",
+      "grounds": [
+        "audio_dac",
+        "audio_sample_rate"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

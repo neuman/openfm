@@ -1,0 +1,576 @@
+{
+  "chains": {},
+  "contacts": [
+    {
+      "a": "bottom_shell",
+      "b": "lipo_battery",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "LiPo pouch seated in bottom shell cradle",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "main_pcb",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "Mainboard bolted onto 6 integral bottom-shell standoffs",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "screws_set",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": true,
+      "missing": [],
+      "reason": "6 back-in ISO 7380 M2x14 stainless button-head screws seat in recessed 44-deg bottom wells",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "the parts share material \u2014 interpenetration is contact"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "speaker_28mm",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "28 mm speaker seated in bottom acoustic chamber",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "top_shell",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "Upper and lower PETG shells mate at Z=10.5 mm split line",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "tpu_feet",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "TPU anti-slip feet bonded to bottom exterior",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "screws_set",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0075,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "6 M2x14 button-head screws thread 4.0 mm into top-shell brass heat-set inserts",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0075 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "top_shell",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0099,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "6 M2x4.0 brass heat-set inserts melt-fit into top-shell downstand boss pilot bores",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0099 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "knobs_set",
+      "b": "main_pcb",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0606,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "8 printed knob caps press-fit onto encoder/pot shafts",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0606 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "main_pcb",
+      "b": "tpu_keymat",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "TPU keymat rests cleanly on 41 SMD soft-touch switch actuators",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "tft_module",
+      "b": "top_shell",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "1.54-inch TFT seated flush behind top-shell display bezel",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "top_shell",
+      "b": "tpu_keymat",
+      "chains": [],
+      "closed": true,
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "missing": [],
+      "reason": "Top shell underside clamps TPU keymat retention flange",
+      "sources": [
+        "mating_pairs"
+      ],
+      "steps": [],
+      "tolerance_mm": 0.15,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    }
+  ],
+  "coverage": {
+    "components": [
+      [
+        "bottom_shell",
+        "inserts_set",
+        "knobs_set",
+        "lipo_battery",
+        "main_pcb",
+        "screws_set",
+        "speaker_28mm",
+        "tft_module",
+        "top_shell",
+        "tpu_feet",
+        "tpu_keymat"
+      ]
+    ],
+    "contact_tolerance_mm": 0.15,
+    "contacts_found": 14,
+    "detached_groups": [],
+    "free_standing": {},
+    "free_standing_key": "free_standing_parts",
+    "pairs_measured": 26,
+    "pairs_total": 55,
+    "pairs_within_reach": 26,
+    "parts": 11,
+    "parts_held": 11,
+    "tolerance_source": "max_mating_gap_mm=0.15 mm",
+    "unheld": []
+  },
+  "default_tolerance_mm": 0.15,
+  "headline": {
+    "a": "knobs_set",
+    "b": "main_pcb",
+    "kind": "loosest contact",
+    "limit_mm": 0.15,
+    "measured_mm": 0.0606,
+    "note": "the part whose closest contact is the widest of any part's"
+  },
+  "pairs": [
+    {
+      "a": "bottom_shell",
+      "b": "lipo_battery",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "main_pcb",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "screws_set",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": true,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "the parts share material \u2014 interpenetration is contact"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "speaker_28mm",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "top_shell",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "bottom_shell",
+      "b": "tpu_feet",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "main_pcb",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.09999942779540838,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.1000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "screws_set",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0074989907830324215,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0075 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "tft_module",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 5.713562156351589,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "5.7136 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "inserts_set",
+      "b": "top_shell",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.00991208602426771,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0099 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "inserts_set",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": 0.057377515238932766,
+      "gap_mm": 1.6953698238495916,
+      "interpenetrating": false,
+      "lattice_points": 58608,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "1.6954 mm between the nearest surfaces (+-0.0574 mm, the refinement lattice's covering radius)"
+    },
+    {
+      "a": "knobs_set",
+      "b": "main_pcb",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.06063245626807496,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0606 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "knobs_set",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 3.556386228940602,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "3.5564 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "lipo_battery",
+      "b": "screws_set",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 11.221854443745094,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "11.2219 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "main_pcb",
+      "b": "screws_set",
+      "decidable": false,
+      "error_mm": 0.46674776664665957,
+      "gap_mm": 0.19828507035378118,
+      "interpenetrating": false,
+      "lattice_points": 111048,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "0.1983 mm between the nearest surfaces (+-0.4667 mm, the refinement lattice's covering radius); the refinement lattice hit its point cap before it could separate this from the tolerance, so the pair is UNDECIDED"
+    },
+    {
+      "a": "main_pcb",
+      "b": "tft_module",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 0.5999994277954084,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "0.6000 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "main_pcb",
+      "b": "top_shell",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.08887352088159799,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0889 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "main_pcb",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "screws_set",
+      "b": "speaker_28mm",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 22.165347138020547,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "22.1653 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "screws_set",
+      "b": "tft_module",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 6.103088535059164,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "6.1031 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "screws_set",
+      "b": "top_shell",
+      "decidable": false,
+      "error_mm": 0.46674776664665957,
+      "gap_mm": 0.25,
+      "interpenetrating": false,
+      "lattice_points": 129370,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "0.2500 mm between the nearest surfaces (+-0.4667 mm, the refinement lattice's covering radius); the refinement lattice hit its point cap before it could separate this from the tolerance, so the pair is UNDECIDED"
+    },
+    {
+      "a": "screws_set",
+      "b": "tpu_feet",
+      "decidable": true,
+      "error_mm": 0.09723143144087358,
+      "gap_mm": 1.2622736757906938,
+      "interpenetrating": false,
+      "lattice_points": 58236,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "1.2623 mm between the nearest surfaces (+-0.0972 mm, the refinement lattice's covering radius)"
+    },
+    {
+      "a": "screws_set",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": 0.14288196938163047,
+      "gap_mm": 2.0820304735793282,
+      "interpenetrating": false,
+      "lattice_points": 61200,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "2.0820 mm between the nearest surfaces (+-0.1429 mm, the refinement lattice's covering radius)"
+    },
+    {
+      "a": "tft_module",
+      "b": "top_shell",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    },
+    {
+      "a": "tft_module",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": null,
+      "gap_mm": 7.5,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": false,
+      "why": "7.5000 mm between the nearest surfaces; proven more than 0.15 mm apart by the bounding-box filter \u2014 no triangle of either part comes within the tolerance of the other, so no lattice was needed and the figure is a sampled UPPER bound"
+    },
+    {
+      "a": "top_shell",
+      "b": "tpu_keymat",
+      "decidable": true,
+      "error_mm": 0.0,
+      "gap_mm": 0.0,
+      "interpenetrating": false,
+      "lattice_points": 0,
+      "tolerance_mm": 0.15,
+      "touching": true,
+      "why": "0.0000 mm between the nearest surfaces, within 0.15 mm"
+    }
+  ],
+  "refused_entries": [],
+  "samples_per_part": 2000,
+  "tolerance_key": "max_mating_gap_mm"
+}

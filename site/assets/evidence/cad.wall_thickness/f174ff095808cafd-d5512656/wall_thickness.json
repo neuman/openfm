@@ -1,0 +1,329 @@
+{
+  "box_rays": 0,
+  "box_spacing_of_min": 0.5,
+  "boxes": [],
+  "edge_rays_not_counted": 5419,
+  "exempt": {
+    "inserts_set": "COTS machined M2x4.0 brass heat-set inserts (OD 3.2 mm / ID 2.0 mm); not an FDM-printed wall",
+    "screws_set": "COTS ISO 7380 M2x14 stainless steel button-head screws; not an FDM-printed wall"
+  },
+  "graze_deg": 10.0,
+  "min_cast_altitude_mm": 0.005728996163075943,
+  "minimums": {
+    "bottom_shell": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "knobs_set": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "lipo_battery": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "main_pcb": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "speaker_28mm": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "tft_module": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "top_shell": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "tpu_feet": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    },
+    "tpu_keymat": {
+      "from": "process_min_wall_mm",
+      "mm": 0.8
+    }
+  },
+  "nearest_its_minimum": {
+    "at_mm": [
+      -0.587,
+      -40.649,
+      16.55
+    ],
+    "from": "process_min_wall_mm",
+    "minimum_mm": 0.8,
+    "mm": 0.9500007629394402,
+    "part": "top_shell",
+    "ratio": 1.1875009536743002
+  },
+  "parts": [
+    {
+      "at_mm": [
+        73.785,
+        39.621,
+        2.411
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 354,
+      "faces": 3652,
+      "hits": 3294,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 1.0984853453467471,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "bottom_shell",
+      "rays": 3652,
+      "sliver_faces_not_cast": 4,
+      "worst_at_mm": [
+        73.785,
+        39.621,
+        2.411
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 1.0984853453467471,
+      "worst_ratio": 1.3731066816834339
+    },
+    {
+      "at_mm": [
+        71.931,
+        33.167,
+        18.533
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 1849,
+      "faces": 7744,
+      "hits": 5767,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 0.9638950501536138,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "knobs_set",
+      "rays": 7744,
+      "sliver_faces_not_cast": 128,
+      "worst_at_mm": [
+        71.931,
+        33.167,
+        18.533
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 0.9638950501536138,
+      "worst_ratio": 1.204868812692017
+    },
+    {
+      "at_mm": [
+        8.064,
+        -14.385,
+        3.0
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 0,
+      "faces": 140,
+      "hits": 140,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 6.199999809265055,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "lipo_battery",
+      "rays": 140,
+      "sliver_faces_not_cast": 0,
+      "worst_at_mm": [
+        8.064,
+        -14.385,
+        3.0
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 6.199999809265055,
+      "worst_ratio": 7.749999761581319
+    },
+    {
+      "at_mm": [
+        75.186,
+        41.296,
+        11.567
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 151,
+      "faces": 2294,
+      "hits": 2079,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 1.577121996271571,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "main_pcb",
+      "rays": 2294,
+      "sliver_faces_not_cast": 0,
+      "worst_at_mm": [
+        75.186,
+        41.296,
+        11.567
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 1.577121996271571,
+      "worst_ratio": 1.9714024953394638
+    },
+    {
+      "at_mm": [
+        -58.394,
+        -15.786,
+        3.0
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 0,
+      "faces": 188,
+      "hits": 188,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 4.499999999999999,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "speaker_28mm",
+      "rays": 188,
+      "sliver_faces_not_cast": 0,
+      "worst_at_mm": [
+        -58.394,
+        -15.786,
+        3.0
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 4.499999999999999,
+      "worst_ratio": 5.624999999999998
+    },
+    {
+      "at_mm": [
+        -21.167,
+        14.333,
+        12.7
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 0,
+      "faces": 12,
+      "hits": 12,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 2.800000190734864,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "tft_module",
+      "rays": 12,
+      "sliver_faces_not_cast": 0,
+      "worst_at_mm": [
+        -21.167,
+        14.333,
+        12.7
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 2.800000190734864,
+      "worst_ratio": 3.50000023841858
+    },
+    {
+      "at_mm": [
+        -0.587,
+        -40.649,
+        16.55
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 2019,
+      "faces": 10304,
+      "hits": 8278,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 0.9500007629394402,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "top_shell",
+      "rays": 10304,
+      "sliver_faces_not_cast": 3,
+      "worst_at_mm": [
+        -0.587,
+        -40.649,
+        16.55
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 0.9500007629394402,
+      "worst_ratio": 1.1875009536743002
+    },
+    {
+      "at_mm": [
+        -70.648,
+        -36.877,
+        0.0
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 0,
+      "faces": 560,
+      "hits": 560,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 0.9999999999999999,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "tpu_feet",
+      "rays": 560,
+      "sliver_faces_not_cast": 0,
+      "worst_at_mm": [
+        -70.648,
+        -36.877,
+        0.0
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 0.9999999999999999,
+      "worst_ratio": 1.2499999999999998
+    },
+    {
+      "at_mm": [
+        13.667,
+        -19.469,
+        15.5
+      ],
+      "box_rays": 0,
+      "edge_rays_not_counted": 1046,
+      "faces": 15098,
+      "hits": 14005,
+      "min_from": "process_min_wall_mm",
+      "min_minimum_mm": 0.8,
+      "min_mm": 1.4999999999999662,
+      "minimum_from": "process_min_wall_mm",
+      "minimum_mm": 0.8,
+      "part": "tpu_keymat",
+      "rays": 15098,
+      "sliver_faces_not_cast": 9,
+      "worst_at_mm": [
+        13.667,
+        -19.469,
+        15.5
+      ],
+      "worst_from": "process_min_wall_mm",
+      "worst_minimum_mm": 0.8,
+      "worst_mm": 1.4999999999999662,
+      "worst_ratio": 1.8749999999999578
+    }
+  ],
+  "sliver_faces_not_cast": 144,
+  "thinnest": {
+    "at_mm": [
+      -0.587,
+      -40.649,
+      16.55
+    ],
+    "from": "process_min_wall_mm",
+    "minimum_mm": 0.8,
+    "mm": 0.9500007629394402,
+    "part": "top_shell",
+    "ratio": 1.1875009536743002
+  }
+}

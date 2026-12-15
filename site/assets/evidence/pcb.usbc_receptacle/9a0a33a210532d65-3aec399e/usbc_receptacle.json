@@ -1,0 +1,16 @@
+{
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ],
+  "receptacles": [
+    {
+      "line": "J_USB (sink, USB 2.0): CC1 R_CC1 5.1k and CC2 R_CC2 5.1k to GND, at 5.049k..5.151k inside Rd 4.08k..6.12k (5.1k +-20 %, Table 4-25); A6, B6, A7 and B7 each on a net, D+ apart from D-; VBUS, GND and each data pair bussed: pcb.pin_names' check on this board",
+      "receptacle": "usb_main",
+      "ref": "J_USB",
+      "role": "sink",
+      "usb2": true,
+      "violations": []
+    }
+  ],
+  "specification": "Universal Serial Bus Type-C Cable and Connector Specification, Release 2.0, August 2019 (USB 3.0 Promoter Group, published by USB-IF), 4.11.1 Termination Parameters, read 2026-11-24"
+}

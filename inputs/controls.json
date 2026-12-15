@@ -1,0 +1,19 @@
+{
+  "path": "inputs/references/Controls.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "c8c4bbf2465abf3b8744a8f758b5be894b9102ae72eda09eb04e009972bb7f5d",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "11-col x 6-row diode matrix scanned at up to 10 kHz; 7 quadrature encoders have NO push switch; 41 switches (14 buttons + 27 note keys); LEDs share 11 columns via 4 row lines",
+      "grounds": [
+        "matrix_cols",
+        "matrix_rows",
+        "encoder_count",
+        "switch_count"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

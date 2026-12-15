@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "gate": "thermal.skin_temperature",
+  "rho": "75b6737a26dd13a2eb6f1a2649ff055f40927950a0415d3c739472143c345c28",
+  "code": {
+    "digest": "12035cf81b29c7ff5e6ac4396993a0c3d1096a0604d5d77d1a35e0f0cc94d532",
+    "files": [
+      "<pack:thermal-analytic>/gates/_thermal_physics.py",
+      "<pack:thermal-analytic>/gates/_visuals.py",
+      "<pack:thermal-analytic>/gates/thermal.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "heat_sources",
+          "ac7911ba_tft_audio",
+          "linear"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "heat_sources",
+          "ac7911ba_tft_audio",
+          "source"
+        ],
+        "65b0a730e5ebd45f1484a58731a508c2bb10174925804b608823bc9676713160"
+      ],
+      [
+        [
+          "heat_sources",
+          "ac7911ba_tft_audio",
+          "states"
+        ],
+        "91f7354da56a920d81625f1daed5d6f82e11feca13a09f071d971eeb7a0204dc"
+      ],
+      [
+        [
+          "heat_sources",
+          "ac7911ba_tft_audio",
+          "w"
+        ],
+        "71006f0cc3009095a2efc287245254170f9eba4f87a378f63a7a2d1e7c05fce5",
+        0.95
+      ],
+      [
+        [
+          "heat_sources",
+          "ac7911ba_tft_audio"
+        ],
+        "7da58243b50dec4de508cca4454592315c975d7c2bd1b0959e292af4dfdb6f61"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_charge",
+          "linear"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_charge",
+          "source"
+        ],
+        "50678f0e7cfff248ae0c9557c9a012996d5cb98b86da01344ec0264e614d0614",
+        "0.463 A^2 * 0.12 Ohm end-of-life cell ESR"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_charge",
+          "states"
+        ],
+        "d52323b765e4c38f323b6ed7c6c98d12a45ae061ce06ae94462b3d099b912372"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_charge",
+          "w"
+        ],
+        "5fea8f25be091171a689d98438195d77a06057190ba64ac63d13a586b07bf95a",
+        0.026
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_charge"
+        ],
+        "51e7c843ab3c2ac76a87517e40236849eb7696808be7153e7598123084600033"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_discharge",
+          "linear"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_discharge",
+          "source"
+        ],
+        "c1436733810b49e96b21c67c03a02a226cb483d5c375aabf5bab722090a1a778",
+        "0.35 A^2 * 0.12 Ohm end-of-life cell ESR"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_discharge",
+          "states"
+        ],
+        "c9154bc88bea12f03b906f682dc50fddb6c34e0224c4bf644c1ad95555dbef13"
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_discharge",
+          "w"
+        ],
+        "ece472ba95f5ed65f3588f8929abf9f93f4806fa91e7f7135b76629bd4d19919",
+        0.015
+      ],
+      [
+        [
+          "heat_sources",
+          "lipo_i2r_discharge"
+        ],
+        "9eb61a549346d9f8d674d264c62f4a94b79649ce6719740e0c616bf01d168563"
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "linear",
+          "i_max_a"
+        ],
+        "aaacbf7333c6b4ad799376c89d441fe9df52316db1f58d2e7e76a440efe7eaf2",
+        0.463
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "linear",
+          "vin_max_v"
+        ],
+        "5abfcccd43c763ab72203b50f9a4a90f3552b458d40da18089d593473c939e65",
+        5.5
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "linear",
+          "vout_min_v"
+        ],
+        "55da3374d16bff02ddd713a81a8663b51507102a3f0dec673f2946d98d64be93",
+        3.0
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "linear"
+        ],
+        "0a4f6f20b552642779b324dff2be953e80a6fea2b800b5cd6cc24be2ba8914e5"
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "source"
+        ],
+        "5c4a46233aa3da3a75343d5f79de4468f8ebf7c7c24b665becb1badb1a6dcd3c"
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "states"
+        ],
+        "d52323b765e4c38f323b6ed7c6c98d12a45ae061ce06ae94462b3d099b912372"
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger",
+          "w"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "heat_sources",
+          "mcp73833_linear_charger"
+        ],
+        "f51aa4aa4a68fe3ab913f4f6e2609779f36a492b815287ef015ff1c6d0dfa997"
+      ],
+      [
+        [
+          "heat_sources",
+          "standby_while_charging",
+          "linear"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "heat_sources",
+          "standby_while_charging",
+          "source"
+        ],
+        "3b4b46364d3fa16ae11c0a54ef00cce058032ff56deb988102e381e9f136e7ae",
+        "Powered-off / standby charging quiescent draw"
+      ],
+      [
+        [
+          "heat_sources",
+          "standby_while_charging",
+          "states"
+        ],
+        "93b37f21f591334c1306a92f38858aef183842a2959013ab9b69f9b12ccf402a"
+      ],
+      [
+        [
+          "heat_sources",
+          "standby_while_charging",
+          "w"
+        ],
+        "8930eddd09d06debfd222220100eeb52529efa75a414d879da5945376486aacd",
+        0.15
+      ],
+      [
+        [
+          "heat_sources",
+          "standby_while_charging"
+        ],
+        "7c662f5875eb92c31d9ff7dddb426d828f77efc6e16fecbcede53ed66fe33454"
+      ],
+      [
+        [
+          "heat_sources"
+        ],
+        "7e4715156ae26c3a51c240fbd6b1dd641907e7052990323069edde1cdedd359b"
+      ],
+      [
+        [
+          "shell_ambient_c"
+        ],
+        "20ff0340ca64f3e6d6490970d6a47c7a765b5b6dcf23a117bcc98c456d64de2a",
+        25.0
+      ],
+      [
+        [
+          "shell_area_m2"
+        ],
+        "deab4945dcef0fd9be4b0c413c927faec8a0ac096a622718357fcdc15c05d1de",
+        0.03968
+      ],
+      [
+        [
+          "shell_cooling"
+        ],
+        "23f4fbd8a180dac46dbb71376b22637e5007d67964203170b409a46920e6129a",
+        "sealed"
+      ],
+      [
+        [
+          "shell_covered_fraction"
+        ],
+        "adff0665d3c29afea4dc48796e292c25fb6692d6417b249a7546653c0e82a1e7",
+        0.35
+      ],
+      [
+        [
+          "shell_emissivity"
+        ],
+        "fcea16856af59cbc2eed6afefaac47fe24ad9618eae4faaceaf03fe3f7b0ed2b",
+        0.9
+      ],
+      [
+        [
+          "shell_length_m"
+        ],
+        "8d6654256b8ff7581048457dc011d12168827dcb79309752e06a05618f8debff",
+        0.1615
+      ],
+      [
+        [
+          "thermal"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.heat_sources"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_cooling"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_covered_fraction"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_emissivity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal-analytic.shell_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.heat_sources"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_ambient_c"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_area_m2"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_cooling"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_covered_fraction"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_emissivity"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "thermal.shell_length_m"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {},
+    "dirs": {},
+    "ledger": {
+      "acceptance-shape:average-skin-temperature": "807dad1df1a45fcd456dee58cf66f2e13d3aa7c2c2463e2b66aaa996626552d6",
+      "acceptance:average-skin-temperature": "beeab7fa0aaecec443883714b2aadc24d7543ab55c3ae9ff2eb885fa0865cc33"
+    },
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": 33.81,
+    "limit": 42.0,
+    "units": "degC",
+    "comparator": "<=",
+    "settles": "average skin temperature",
+    "detail": "average skin 33.81 C within <= 42 C, the average over the uncovered shell, not the peak over a source (a 2 mm polymer wall spreads heat about 6 mm): settle the peak by claim physical or a solver; 0.02579 of 0.03968 m2 uncovered, L 0.162 m, eps 0.9, ambient 25 C: h_c 3.73 + h_r 5.65 W/m2K, radiation 60% of the loss; in state 'charge-in-use': 2.133 W, largest 'mcp73833_linear_charger' 1.157 W = (5.5 - 3) V x 0.463 A",
+    "evidence": [
+      "<out>/skin_states.txt",
+      "<out>/thermal-analytic/thermal-skin-temperature.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "average-skin-temperature"
+    ],
+    "tier": 0,
+    "pack": "thermal-analytic"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "12035cf81b29c7ff5e6ac4396993a0c3d1096a0604d5d77d1a35e0f0cc94d532"
+  },
+  "digest": "1c3d6510422e092f30f999d6909360f92945a14ebb41929a9e78e06a40a96565"
+}

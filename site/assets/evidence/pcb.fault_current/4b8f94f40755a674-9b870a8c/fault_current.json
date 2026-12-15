@@ -1,0 +1,35 @@
+{
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ],
+  "conductors": [
+    {
+      "checks": [
+        {
+          "ratio": 1.4285714285714286,
+          "said": "F_BAT SF-1206F075 interrupts 50 A of 35 A"
+        },
+        {
+          "ratio": 1.167210854617553,
+          "said": "F_BAT SF-1206F075 trips by 1.5 A, against 1.45 x 1.207 A"
+        },
+        {
+          "ratio": 10.3840547505852,
+          "said": "F_BAT SF-1206F075 trips by 1 ms at 8 A, where the conductor takes 10.4 ms to reach 130 C"
+        }
+      ],
+      "conductor": "vsys_bus",
+      "fault_a": [
+        10.0,
+        35.0
+      ],
+      "least": 1.167210854617553
+    }
+  ],
+  "faults": [],
+  "formulas": {
+    "adiabatic": "t = (K S / I)^2 ln((limit + beta) / (start + beta)), K 226, beta 234.5 (IEC 60949, copper)",
+    "overload": "I2 <= 1.45 Iz (IEC 60364-4-43 433.1, by analogy)"
+  },
+  "unstated": []
+}

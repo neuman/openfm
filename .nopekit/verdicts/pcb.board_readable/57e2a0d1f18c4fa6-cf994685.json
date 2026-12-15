@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "gate": "pcb.board_readable",
+  "rho": "57e2a0d1f18c4fa6133d66853b83159b84a7c18bba72513eea473171c5c2f05c",
+  "code": {
+    "digest": "72ee682b6ae0c2701dcf9a08aec2a1df579f468f32b4f00391c9bf5aed01a91c",
+    "files": [
+      "<pack:pcb-kicad>/gates/_kicad.py",
+      "<pack:pcb-kicad>/gates/_power.py",
+      "<pack:pcb-kicad>/gates/pcb.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "071c50693f06dba50e03ab890745868bdb7c7bb7f74172562cdef37f42b3afc8",
+        "build/pcb/openfm1.kicad_pcb"
+      ]
+    ],
+    "files": {
+      "build/pcb/openfm1.kicad_pcb": "4188dba6cde57a42b61dc94c2e6073d3e4d74ec1282ae96a1e84ba74baea6b7c"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {},
+  "verdict": {
+    "passed": true,
+    "measured": null,
+    "limit": null,
+    "units": "",
+    "comparator": "",
+    "settles": "board file readability",
+    "detail": "KiCad board version 20241229: 134 net(s), 203 footprint(s), 2963 track(s) on B.Cu, F.Cu, In2.Cu, In3.Cu",
+    "evidence": [],
+    "locators": [],
+    "claims": [
+      "pcb",
+      "pcb-model-validity"
+    ],
+    "tier": 0,
+    "pack": "pcb-kicad"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "72ee682b6ae0c2701dcf9a08aec2a1df579f468f32b4f00391c9bf5aed01a91c"
+  },
+  "digest": "712835a02b284dba5fe82b5507cc1d52b75767478a1a2a27d6076590d2b694f3"
+}

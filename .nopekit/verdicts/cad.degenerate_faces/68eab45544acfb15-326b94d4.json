@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "gate": "cad.degenerate_faces",
+  "rho": "68eab45544acfb15243b46e4999968fdf6d11bad9353b77e4c9e816ee6da449a",
+  "code": {
+    "digest": "30716c2752c4b419a98fb45efbee2f7db3baf9ab02f1c923e1991744bf23fd93",
+    "files": [
+      "<pack:cad-solid>/cad_solid_parts.py",
+      "<pack:cad-solid>/gates/_visuals.py",
+      "<pack:cad-solid>/gates/solid.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "cad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "meshes",
+          "bottom_shell"
+        ],
+        "ccc4d52327800355400f0b710beddd43c13b1363518537cd459eb05d90e6adf5",
+        "build/cad/bottom_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "inserts_set"
+        ],
+        "75317796ce9cce6de8fc5a407e75f3684bc0435d8effe71b155459da5ff9a17d",
+        "build/cad/inserts_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "knobs_set"
+        ],
+        "4809b033f583d01236a2723b88a2de9aad338b5220e7839c531f42dc170517bf",
+        "build/cad/knobs_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "lipo_battery"
+        ],
+        "2f16a6efcbfcd35354ad8987f69a000f962e8892261b8e3b87bdd5d8ad0f021d",
+        "build/cad/lipo_battery.stl"
+      ],
+      [
+        [
+          "meshes",
+          "main_pcb"
+        ],
+        "9e3342cec662e72bf61b19e34053ca4c88ff212c817707177c35e9cc7c610c9b",
+        "build/cad/main_pcb.stl"
+      ],
+      [
+        [
+          "meshes",
+          "screws_set"
+        ],
+        "fead09def9309a643811ce42bb5a68c78e363df2ea81d5ad372f16628b185af2",
+        "build/cad/screws_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "speaker_28mm"
+        ],
+        "5e4b2c1876168283531f05e153ffd1d5144bb58cec8ae56a0cfaeb3751e593c4",
+        "build/cad/speaker_28mm.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tft_module"
+        ],
+        "d0d084808b9e388a61642e6aa0db4f693a0458688c327a39b949131539350d0c",
+        "build/cad/tft_module.stl"
+      ],
+      [
+        [
+          "meshes",
+          "top_shell"
+        ],
+        "8699ac5cd13dfbc645fb6be0c8b3afd789bb242d9fcd2d51becd539358c55984",
+        "build/cad/top_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_feet"
+        ],
+        "7e2c714a9438feeabc673a505b9aa4fdfe42203ffa231767362f572ccda77f6f",
+        "build/cad/tpu_feet.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_keymat"
+        ],
+        "63d12e9e3ac1e63001e64a55c7c2a2dc2bd6a39bed01401b812b528447b0a35b",
+        "build/cad/tpu_keymat.stl"
+      ],
+      [
+        [
+          "meshes"
+        ],
+        "d416b54a3564b294413342c90f2c9e76271a8755e4e214a479b8f5c5e31038cf"
+      ]
+    ],
+    "files": {
+      "build/cad": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/cad/bottom_shell.stl": "a1bbb1a95564855eca29c64f01cb668c439e54d1173374d24f255e6aa344cc03",
+      "build/cad/inserts_set.stl": "fac894e818d79667e3fb55870b4c10016e8cb5fb7607a75b7f373f0230524093",
+      "build/cad/knobs_set.stl": "1534b759abae747ea43e676c8447abd730a99994e93dcaf11691151b6919bedb",
+      "build/cad/lipo_battery.stl": "8035399e496ebdca5603a78e6c0930b230a8f0449f7fd3658998a554816caf0e",
+      "build/cad/main_pcb.stl": "439207087f01761dc0fa309cdd4bbe9120e63368ec3f58d8040ff2314b33a9d4",
+      "build/cad/screws_set.stl": "b5c03c1f54f2299e4449b67576608a742aea0b94681cb5787eaeabb9273c4d41",
+      "build/cad/speaker_28mm.stl": "8dda29dc9ec25c3bd5f304d892c964c409e12293961d5cfe8e248d44541e0524",
+      "build/cad/tft_module.stl": "78c93dacbada13db2caf42a034a0d1c29178236261a143e560ec2eab8062f39a",
+      "build/cad/top_shell.stl": "c7a961349dbb295dbd510d58344833bf12c741a3e1abf7bb601efc281935822a",
+      "build/cad/tpu_feet.stl": "3b9e224b6a3f628a0e2b281cccd561d58e2a2b694783304de3489aa5e1c6dc87",
+      "build/cad/tpu_keymat.stl": "1e3283dd0d4042559190b46b9e7a02bf9effc4ebfd0014f11550366a575c423b"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {
+    "manifold3d": "unknown",
+    "numpy": "2.0.0",
+    "trimesh": "5.1.1"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "repairs",
+    "comparator": "<=",
+    "settles": "degenerate faces",
+    "detail": "0 repair(s) needed across 11 part(s), limit 0 — worst bottom_shell: welded 0 vertex/vertices at 0.0001 mm, dropped 0 face(s) below 1e-08 mm^2 over 1 pass(es); 11 part(s) welded at 0.0001 mm on load (bottom_shell, inserts_set, knobs_set...) — a soup format has no vertex identity of its own",
+    "evidence": [
+      "<out>/cad-solid/cad-degenerate-faces.svg"
+    ],
+    "locators": [],
+    "claims": [
+      "geometry",
+      "mesh",
+      "mesh-validity",
+      "cad",
+      "manufacturability"
+    ],
+    "tier": 1,
+    "pack": "cad-solid"
+  },
+  "score": {
+    "score": 45,
+    "prior": 45,
+    "source": "sourced-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "30716c2752c4b419a98fb45efbee2f7db3baf9ab02f1c923e1991744bf23fd93"
+  },
+  "digest": "ddddd97f86bf56bc2e492e918cf96fd252569d7ca7edc97d228c22db31bca9ca"
+}

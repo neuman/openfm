@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "pcb.parity",
+  "rho": "3eb84c525db5e673fa2d9e621bf5e1d62cdc38ba9147baa05446c4d2ac563724",
+  "static": "f4d0729dd18113779598eada1bbd4df3f20ca1cf3826c6214272dd269bfe1597",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "64515d381f82c0efd5fb7d89b38ae1f7664e455983e9bd1fbe7728ecfebf1768",
+      "files": [
+        "<pack:pcb-kicad>/gates/_kicad.py",
+        "<pack:pcb-kicad>/gates/_power.py",
+        "<pack:pcb-kicad>/gates/pcb.py"
+      ]
+    },
+    "selftest": {
+      "digest": "e85a5911f5c0c4719ef94e4038a5bb1c28d5017c6b72801469b72892b159dd0c",
+      "files": {
+        "selftest/assets/3d/PinHeader_1x04_P2.54mm_Vertical.step": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
+        "selftest/assets/3d/README.md": "ac5d64d95623b3339b798a0a53e21af1fd3a83c3bed9629016fcd58fd7a1fc30",
+        "selftest/assets/3d/SOT-23-6.step": "9491de18305b16fe125ee3d603109a29edd837d50d22305b6f929886492ce755",
+        "selftest/assets/enclosure.step": "bef7e0637b4ea7a4c03acc94e5b11292926aa9e0bfc7515c91def459ba8b6a7d",
+        "selftest/assets/esd_guard.kicad_dru": "c9e80ca78562a04a3fc924b2f79927cde86bd71b8f98d4e4921101b8009429ca",
+        "selftest/assets/esd_guard.kicad_pcb": "c44f8a2eacf8142e26486e5a5133abe1c9801f5559fabd28d4673b17cc927bb8",
+        "selftest/assets/esd_guard.kicad_pro": "f4951c9fdf4005c9e5fbb0dbbc3c97e705697be71fdc61ca078c7ca81cfcd6a7",
+        "selftest/assets/esd_guard.kicad_sch": "dcfa0684ced6cfe67226234371b7f5d6c87feed1514b39c45d06eea689b82b8a",
+        "selftest/assets/esd_guard.symbols.json": "6282b217c2b3cad0baa66d87174ef39b3c464aed64695609bedae76e9472e4c8",
+        "selftest/assets/esda6v1bc6_land.json": "ecc59d0146d116e28b7e1c9ca6ea3937ba62d43a79daa2626b38180eeed90e2b",
+        "selftest/assets/fp-lib-table": "9929320917423f3e6475020862121b71715aa264a4ce38dd83b5c26e62f58a13",
+        "selftest/assets/kicad10/esd_guard.kicad_dru": "c9e80ca78562a04a3fc924b2f79927cde86bd71b8f98d4e4921101b8009429ca",
+        "selftest/assets/kicad10/esd_guard.kicad_pcb": "187486c9235c1fbac7445221cfd146819a571d797627050ca572b770213425f5",
+        "selftest/assets/kicad10/esd_guard.kicad_pro": "f4951c9fdf4005c9e5fbb0dbbc3c97e705697be71fdc61ca078c7ca81cfcd6a7",
+        "selftest/assets/kicad10/esd_guard.kicad_sch": "c7440c8de206cbf394bda155a37ac597d06216cd2dea0dd7e158586c8b2d065b",
+        "selftest/assets/kicad10/fp-lib-table": "572a17b8eb33a8f619da1915f3a7d2e75f727791569e1489d6cd319616be4b6a",
+        "selftest/assets/kicad10/reader.kicad_pcb": "c8b6f2181d2bcbcd87bc4144c8803d3ac01fa88fde83a1de91f0f170b4ded6ac",
+        "selftest/assets/kicad10/sym-lib-table": "b23179499ccc414e0f7054140d7cf56ec8f7813530fe9299beebd622518c7db8",
+        "selftest/assets/lib/Connector_Generic.kicad_sym": "e67a7b010d2bef6240b44f30792003ff56b3d6543957d8a5d8fc50e8b5ea80eb",
+        "selftest/assets/lib/Connector_PinHeader_2.54mm.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod": "c8a8c6c1c6b56a03d9c97cee74e7ff8f3f8bcfeca01d4b3f8b9bdfce8e891441",
+        "selftest/assets/lib/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod": "b3aa6ca7610c1f0b1859074deea26ad0b3c0df69a700e1e96b01956edbcd756e",
+        "selftest/assets/lib/Power_Protection.kicad_sym": "02bd3e808568b2d9db8a0c985a3207f54d6566f81fc58ca9ab887d4c74a2312e",
+        "selftest/assets/lib/README.md": "f2a668623df09451dafecacb15b92f22e22cac846b119c9afabdcdfc520c3b0d",
+        "selftest/assets/lib/power.kicad_sym": "f053cc70499509b45c54c895deec19bc29d5dfee3f5f4083a45e74356d9951bc",
+        "selftest/assets/make_baseline.py": "87cccb08773382f5bf7d7e4e53ba2099c8410cf314555f33e761ac0f6c40ac00",
+        "selftest/assets/make_enclosure.py": "2adef9dd6b9f4787d959773b0d7f33b9345f0de418e5a1bcb3a5dfb8a0eabe9b",
+        "selftest/assets/make_kicad10.py": "e6d9dca415fef0369206d74f4c967f25f0ab7b4067664286b1eaba765c502b33",
+        "selftest/assets/make_libraries.py": "158d5a55a3b2b1f498b27c3a5cd84b769ed58b75567639fafa4145efaec72a8f",
+        "selftest/assets/make_power_board.py": "3ef1200937f6e110b7c6b1da6fa39689525839c7d84c6f68b741e75b901434f0",
+        "selftest/assets/make_power_schematic.py": "d08587cf4dadb5decd5438da7e8e455f8560dde9184fc138d25286cff2b0c965",
+        "selftest/assets/make_radio_board.py": "08924745a35ad5eab96f3e0c937797cd99dcb35a547e557306be8372f39896ff",
+        "selftest/assets/make_schematic.py": "24c41217b7db32d95018f12303aa8c99c3cdfb01bc6d2ad8a6dda946f432dd06",
+        "selftest/assets/power_board.kicad_pcb": "47aa5c5a48d727bb6351de4676b2bfab22fdf33d35743e6f118a65f0d759836f",
+        "selftest/assets/power_board.kicad_sch": "c27c20fb660d5cd940e3560212910e6cbe33fb06ace8fe689454acdbc5bd9d3f",
+        "selftest/assets/radio_board.kicad_pcb": "04d0162173681bace0f1747d44d494aa64a6ed9954edf34ef49fe9344c498a21",
+        "selftest/assets/sym-lib-table": "522e4d71a84de4e912cf91eb4d11d7b9b1d7c1ab83ea46fdc4d746ede155c890",
+        "selftest/assets/vbus_droop.cir": "f64229db5531bd58e9895a4baff576e4aef316d55fc1d4f1a83f52da4fd33677",
+        "selftest/bad_boards.py": "95a7a7d0786778933a7195a569b61b3ecf9982b792ee74827a8ebdda7da1b3c3",
+        "selftest/baseline.json": "a0c05de02f084a578a140d971988d4967a52fe83dcc988c5b591172cfad6318e"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_boards.py:schematic_drift",
+      "expect": "fail",
+      "note": "the baseline schematic with U1 pin 6 moved to D-, and the board not updated: the board still routes D+ there",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "8a15d2d8e1e0e0068426297944888a19ecb670c961ccfea22dafe8c9be875b92",
+    "files": {
+      "<pack:pcb-kicad>/gates/_kicad.py": "aaa0af456c65dc16c22b6a6c3be81e58a9f1ce7c6dcab16f2765d1c51d102fa6",
+      "<pack:pcb-kicad>/selftest/bad_boards.py": "95a7a7d0786778933a7195a569b61b3ecf9982b792ee74827a8ebdda7da1b3c3"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "pcb"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb-kicad.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_board"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb.pcb_drc_timeout_s"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "pcb_board"
+        ],
+        "391507f93ccb4036861fd8709aa6d7bf1308b47039a213c4bd9856ce44efc076"
+      ],
+      [
+        [
+          "pcb_drc_timeout_s"
+        ],
+        "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+        120.0
+      ]
+    ],
+    "files": {
+      "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5"
+    },
+    "dirs": {
+      "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+    },
+    "ledger": {},
+    "host": [],
+    "opaque": [
+      "out:controls/pcb.parity/pcb-kicad/pcb_parity/drc.json (not written by this gate)",
+      "subprocess:kicad-cli"
+    ]
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "pcb"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_board"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb-kicad.pcb_drc_timeout_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_board"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb.pcb_drc_timeout_s"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "pcb_board"
+          ],
+          "b81af94547f7e3fe504e916bbc900cd4c9cfc13814ca421511cba7308273aad2",
+          "selftest/assets/esd_guard.kicad_pcb"
+        ],
+        [
+          [
+            "pcb_drc_timeout_s"
+          ],
+          "50c37b1a84310ced4c0b188d8403975b852ffdeaa9aecaf0c74518dfd554370e",
+          120.0
+        ]
+      ],
+      "files": {
+        "<pack:pcb-kicad>/gates/kicad-cli/9.0.9.json": "fde5770fec3e363fc358decee9fc5e49334d9ea6901de04372da815203a6d0e5"
+      },
+      "dirs": {
+        "<pack:pcb-kicad>/gates/kicad-cli": "f6043f40d96d71e2b2bd3c8e8e72f48f20d25d3d62d1d21377b27d1e677abd81"
+      },
+      "ledger": {},
+      "host": [],
+      "opaque": [
+        "out:controls/pcb.parity.good/pcb-kicad/pcb_parity/drc.json (not written by this gate)",
+        "subprocess:kicad-cli"
+      ]
+    },
+    "extra": [],
+    "measured": 0,
+    "limit": 0,
+    "units": "differences",
+    "detail": "the board matches its schematic: every part, value, footprint and pad net; kicad-cli 9.0.9",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_boards.py:schematic_drift (the baseline schematic with U1 pin 6 moved to D-, and the board not updated: the board still routes D+ there): 1 difference(s) between board and schematic: Pad net (DP) doesn't match net given by schematic (DM).; kicad-cli 9.0.9",
+  "measured": 1,
+  "limit": 0,
+  "units": "differences",
+  "digest": "dd79d4f2f7c60ee629983b4448eb6f844b6ad674b02ee7a7bab837e7db8ac0eb"
+}

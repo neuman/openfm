@@ -1,0 +1,16 @@
+{
+  "path": "inputs/specs/fm1_audio.h",
+  "kind": "spec",
+  "description": "felucca-bsp boards/fm1 working hardware drivers defining exact GPIO, matrix, encoder, LED, LCD, ADC, and I2S pin assignments",
+  "sha256": "0e5c6b583320344d0b633e98985ae16531aeef771e04e941955714f0f9dc2364",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "ALNK0 I2S pin assignments PC0 MCLK, PC1 BCLK, PC2 LRCK, PC6 SDIN with Q23 DMA contract",
+      "grounds": [
+        "i2s_pin_parity"
+      ]
+    }
+  ],
+  "licence": "MPL-2.0"
+}

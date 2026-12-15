@@ -1,0 +1,17 @@
+{
+  "path": "inputs/references/front.jpg",
+  "kind": "reference",
+  "description": "M-VAVE FM-1 front panel and labelled mainboard teardown photographs from fm1-dev/wiki",
+  "sha256": "965eae1d405cc828641db352c24441d23489c7a6960d7687b51d2c6bb0da9ef8",
+  "added": "2026-12-15T09:07:11Z",
+  "extractions": [
+    {
+      "what": "Visual layout of M-VAVE FM-1 (~161.5x96.5x28.6 mm): 2x2 left knobs (MASTER, SELECT, PRESETS, ALGORITHM) + OCT-/OCT+ below; 1.54-inch square TFT center-left; 4 top-right knobs (KNOB1-4) + 2x6 button grid (FX/SCL/ENV/LFO/EDIT/GLO, HOME/SAVE/ARP/SEQ/PLAY-STOP/REC); bottom 27-key chromatic stadium-pill keybed (16 lower + 11 upper in 3-2-3-2-1 groups) with centered vertical LED slits",
+      "grounds": [
+        "enclosure_dims",
+        "control_layout"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

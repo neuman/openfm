@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "kind": "control",
+  "gate": "ergo.digit_reach",
+  "rho": "04f82ac604eb9dbb53b7de1cc12605bcf233ae988831709c5f04419eec91d742",
+  "static": "37a8033ca1d730c88a7671a302a00cdf31b8b0f01835ea7e71a3f2cd0a326ff4",
+  "static_parts": {
+    "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+    "code": {
+      "digest": "90b49a9285cc3364155dcbd332b026a740e779859f0443013a4642d618abae32",
+      "files": [
+        "<pack:hand-ergonomics>/gates/_anthro.py",
+        "<pack:hand-ergonomics>/gates/_visuals.py",
+        "<pack:hand-ergonomics>/gates/reach.py"
+      ]
+    },
+    "selftest": {
+      "digest": "2429f6fd2b3c69e742125a8e3e260cae4304f28118737720b05e6b8f57ee1a4f",
+      "files": {
+        "selftest/bad_layouts.py": "b6b4b6f47ea467016c711c3cf17911065f4534056907ddd26f90a53c9fc5abd5",
+        "selftest/baseline.json": "0cb8d200dfeb8af1f3fb777dc3e5cfc735464033d124805f9f2f2656a255a0b9",
+        "selftest/make_handheld_glb.py": "4024c6f816956a094d657e9b0f8db2c722377100051794fab21f871a8b77813f",
+        "selftest/meshes/handheld.glb": "9d5a0b944c0bf55d2771551433c05a4032f564b96d594275cd9465c5e1cf6dc2",
+        "selftest/meshes/handheld_stale.glb": "b79f2b173a14d72c8fdcd85bf9152c6a1d7ea7e54315a06218242614d137ea1b"
+      }
+    },
+    "nc": {
+      "fixture": "selftest/bad_layouts.py:face_cluster_out_of_reach",
+      "expect": "fail",
+      "note": "the baseline with the four right-hand face buttons moved 10 mm up the face along the right hand's axis: 63.08% of women and 84.38% of men reach every control, against the baseline claim's >= 95%",
+      "good": "",
+      "mutation": false
+    }
+  },
+  "host": "live",
+  "fixture": {
+    "digest": "1a9544d4a5bbe1389c51d8a59897129b45fdd26d6efce074529e951b83d040df",
+    "files": {
+      "<pack:hand-ergonomics>/gates/_anthro.py": "ce40fbe855788e5e81bd55acb796795db282ec13e4245034ba1302a3a1a9efb5",
+      "<pack:hand-ergonomics>/selftest/bad_layouts.py": "b6b4b6f47ea467016c711c3cf17911065f4534056907ddd26f90a53c9fc5abd5"
+    }
+  },
+  "reads": {
+    "params": [
+      [
+        [
+          "ergo"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "ergo.hand_user_age_min_years"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_controls"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grip_diameter_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_grips"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand-ergonomics.hand_user_age_min_years"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "hand_controls"
+        ],
+        "162bdc8a8ebb5b87c47485dec3a639f362ff8ab2afcbe5799eece35b8309941b"
+      ],
+      [
+        [
+          "hand_grip_diameter_mm"
+        ],
+        "9624267e41aeee8a391ab9eb29e6bfe71b73872d9c3c59eb24e901d5ead49255",
+        36
+      ],
+      [
+        [
+          "hand_grips"
+        ],
+        "a0b9ae287bcf866a6e998b2d0a9b13cd4f85e0d74abb25a87f31c631d0beb25b"
+      ],
+      [
+        [
+          "hand_user_age_min_years"
+        ],
+        "c5b729ae46699c789b11b1a7b4d9a4adbf845e6d814a626631d4799de10aa659",
+        18
+      ]
+    ],
+    "files": {
+      "<pack:hand-ergonomics>/gates/data/PROVENANCE.json": "ad54ac10b1c3ce609dd3c964ed127252ab88731073d4556cedf7f9ff700a792d",
+      "<pack:hand-ergonomics>/gates/data/ansur1988_hand.csv": "1382c92ad96b1138c4ea87050ac9c8be7c71652bf0d0abfb94b3ca92b3cdbd69"
+    },
+    "dirs": {},
+    "ledger": {
+      "acceptance-shape:digit-reach": "c6c86c06c7eb62ba6ba7178c4a341008fbcce888959a036572928272c0c6ba13",
+      "acceptance:digit-reach": "0c9b1800c1c1dea0ad06c60ff9bcb51601700312e8690e9dcbf116fc074deb68"
+    },
+    "host": [],
+    "opaque": []
+  },
+  "bad": "fail",
+  "bad_extra": [],
+  "good": {
+    "outcome": "pass",
+    "reads": {
+      "params": [
+        [
+          [
+            "ergo"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_controls"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_grip_diameter_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_grips"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "ergo.hand_user_age_min_years"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_controls"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_grip_diameter_mm"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_grips"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand-ergonomics.hand_user_age_min_years"
+          ],
+          "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+        ],
+        [
+          [
+            "hand_controls"
+          ],
+          "4b59dcb22e65aead03e689221f40d04bc38c1f2e731015f3698f6de6f7c328de"
+        ],
+        [
+          [
+            "hand_grip_diameter_mm"
+          ],
+          "9624267e41aeee8a391ab9eb29e6bfe71b73872d9c3c59eb24e901d5ead49255",
+          36
+        ],
+        [
+          [
+            "hand_grips"
+          ],
+          "a0b9ae287bcf866a6e998b2d0a9b13cd4f85e0d74abb25a87f31c631d0beb25b"
+        ],
+        [
+          [
+            "hand_user_age_min_years"
+          ],
+          "c5b729ae46699c789b11b1a7b4d9a4adbf845e6d814a626631d4799de10aa659",
+          18
+        ]
+      ],
+      "files": {
+        "<pack:hand-ergonomics>/gates/data/PROVENANCE.json": "ad54ac10b1c3ce609dd3c964ed127252ab88731073d4556cedf7f9ff700a792d",
+        "<pack:hand-ergonomics>/gates/data/ansur1988_hand.csv": "1382c92ad96b1138c4ea87050ac9c8be7c71652bf0d0abfb94b3ca92b3cdbd69"
+      },
+      "dirs": {},
+      "ledger": {
+        "acceptance-shape:digit-reach": "c6c86c06c7eb62ba6ba7178c4a341008fbcce888959a036572928272c0c6ba13",
+        "acceptance:digit-reach": "0c9b1800c1c1dea0ad06c60ff9bcb51601700312e8690e9dcbf116fc074deb68"
+      },
+      "host": [],
+      "opaque": []
+    },
+    "extra": [],
+    "measured": 97.96,
+    "limit": 95,
+    "units": "%",
+    "detail": "worst-sex reach 97.96% (women; men 99.71%) vs >= 95%: btn_y limits at 97.96%; 11 judged, 1 regrip (power), 0 other; 2 grips, D 36 mm, users 18+; ANSUR 1988 2208 F / 1774 M",
+    "goalpost": []
+  },
+  "mutation": null,
+  "admitted": "paired",
+  "detail": "correctly failed on selftest/bad_layouts.py:face_cluster_out_of_reach (the baseline with the four right-hand face buttons moved 10 mm up the face along the right hand's axis: 63.08% of women and 84.38% of men reach every control, against the baseline claim's >= 95%): worst-sex reach 63.08% (women; men 84.38%) vs >= 95%: btn_y limits at 63.08%; 11 judged, 1 regrip (power), 0 other; 2 grips, D 36 mm, users 18+; ANSUR 1988 2208 F / 1774 M",
+  "measured": 63.08,
+  "limit": 95,
+  "units": "%",
+  "digest": "1d85f9348ced76aef2ae74727eafd68f9e552f169838bfa6d60f88060306d9e0"
+}

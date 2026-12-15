@@ -1,0 +1,18 @@
+{
+  "statement": "Sealed fanless PETG enclosure average skin temperature remains <= 42.0 C at 25 C ambient under worst-case charging + 360 MHz SoC + WiFi/BLE + speaker load.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "average skin temperature",
+    "comparator": "<=",
+    "limit": 42.0,
+    "units": "degC"
+  },
+  "rationale": "Keeps handheld polymer touch temperature well below the IEC 62368-1 TS1 48 C continuous touch limit and well below PETG's ~75 C softening point.",
+  "tags": ["average-skin-temperature"],
+  "mechanism": {
+    "by": "closed_form",
+    "how": "Churchill-Chu natural convection + radiation energy balance on uncovered sealed shell surface across power states",
+    "evaluators": ["thermal.skin_temperature"]
+  },
+  "requirements": ["R4", "R9"]
+}

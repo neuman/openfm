@@ -1,0 +1,16 @@
+{
+  "path": "inputs/references/Flash-Storage.md",
+  "kind": "reference",
+  "description": "fm1-dev community wiki hardware, pinout, teardown, audio, display, controls, power, MIDI, and recovery specifications",
+  "sha256": "9ed7c0817c3820dda40de73c087f6e425cf02e00740b63b8cf9f5a4978f67ff6",
+  "added": "2026-12-15T09:06:53Z",
+  "extractions": [
+    {
+      "what": "Internal 1 MiB SiP SPI NOR flash (Puya 0x856014 or UC25HQ80 0xB36014) inside AC7911B QFN-48 package; no external SOIC-8 flash needed",
+      "grounds": [
+        "flash_internal"
+      ]
+    }
+  ],
+  "licence": "CC-BY-SA-4.0"
+}

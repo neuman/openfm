@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "gate": "cad.clash",
+  "rho": "d8e5465a3d2a3b4e752c876d09c26edd6c305fec5307e27aef333f5603134cc4",
+  "code": {
+    "digest": "716eca7bf68617672d4566d2a8690bf913a32d691fe7d4205e94d528b713bdf3",
+    "files": [
+      "<pack:cad-solid>/cad_solid_parts.py",
+      "<pack:cad-solid>/gates/_visuals.py",
+      "<pack:cad-solid>/gates/solid.py"
+    ],
+    "fallback": ""
+  },
+  "spine": "98cf6295635cfab4cb748a6b9c143d307847385046da022e3b35ccfe8517d95d",
+  "reads": {
+    "params": [
+      [
+        [
+          "bonded_joints"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.bonded_joints"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_allow"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_depth_tol_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_depth_tols_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_tolerance_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.clash_tolerances_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.organic_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad-solid.sliding_fits"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.bonded_joints"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_allow"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_depth_tol_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_depth_tols_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_tolerance_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.clash_tolerances_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.meshes"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.organic_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "cad.sliding_fits"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_allow"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_depth_tol_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_depth_tols_mm"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_tolerance_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "clash_tolerances_mm3"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "meshes",
+          "bottom_shell"
+        ],
+        "ccc4d52327800355400f0b710beddd43c13b1363518537cd459eb05d90e6adf5",
+        "build/cad/bottom_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "knobs_set"
+        ],
+        "4809b033f583d01236a2723b88a2de9aad338b5220e7839c531f42dc170517bf",
+        "build/cad/knobs_set.stl"
+      ],
+      [
+        [
+          "meshes",
+          "lipo_battery"
+        ],
+        "2f16a6efcbfcd35354ad8987f69a000f962e8892261b8e3b87bdd5d8ad0f021d",
+        "build/cad/lipo_battery.stl"
+      ],
+      [
+        [
+          "meshes",
+          "main_pcb"
+        ],
+        "9e3342cec662e72bf61b19e34053ca4c88ff212c817707177c35e9cc7c610c9b",
+        "build/cad/main_pcb.stl"
+      ],
+      [
+        [
+          "meshes",
+          "speaker_28mm"
+        ],
+        "5e4b2c1876168283531f05e153ffd1d5144bb58cec8ae56a0cfaeb3751e593c4",
+        "build/cad/speaker_28mm.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tft_module"
+        ],
+        "d0d084808b9e388a61642e6aa0db4f693a0458688c327a39b949131539350d0c",
+        "build/cad/tft_module.stl"
+      ],
+      [
+        [
+          "meshes",
+          "top_shell"
+        ],
+        "8699ac5cd13dfbc645fb6be0c8b3afd789bb242d9fcd2d51becd539358c55984",
+        "build/cad/top_shell.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_feet"
+        ],
+        "7e2c714a9438feeabc673a505b9aa4fdfe42203ffa231767362f572ccda77f6f",
+        "build/cad/tpu_feet.stl"
+      ],
+      [
+        [
+          "meshes",
+          "tpu_keymat"
+        ],
+        "63d12e9e3ac1e63001e64a55c7c2a2dc2bd6a39bed01401b812b528447b0a35b",
+        "build/cad/tpu_keymat.stl"
+      ],
+      [
+        [
+          "meshes"
+        ],
+        "b59a0de1cbe03aff0471e9465b04263bdb5e447e0407de69964284a966312575"
+      ],
+      [
+        [
+          "organic_parts"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ],
+      [
+        [
+          "sliding_fits"
+        ],
+        "f90507c9e202c31d8d48c448437daae103814dd74a4ef526b3fc2d1d1b998fcb"
+      ]
+    ],
+    "files": {
+      "build/cad": "4433de9af2b8baf71915620e53c8394f6197fca3d7570a1845627532ad1f7a0f",
+      "build/cad/bottom_shell.stl": "aa8ed2161d763b78d5d79f3cebe01a6dd75357b5c37297aa71f03ea7899272e7",
+      "build/cad/knobs_set.stl": "ef640eafe451351ce72af354af3377fd525efe9fb15fc3572c3a0a4abf913f14",
+      "build/cad/lipo_battery.stl": "8035399e496ebdca5603a78e6c0930b230a8f0449f7fd3658998a554816caf0e",
+      "build/cad/main_pcb.stl": "70b82703a22dd9f86f57a787c2cbdc2f33a70e92ab8394852bbd1a2c7d512b00",
+      "build/cad/speaker_28mm.stl": "8dda29dc9ec25c3bd5f304d892c964c409e12293961d5cfe8e248d44541e0524",
+      "build/cad/tft_module.stl": "78c93dacbada13db2caf42a034a0d1c29178236261a143e560ec2eab8062f39a",
+      "build/cad/top_shell.stl": "2c761805b4c2260f7657acd5072ad6ee9eceaa33c376b31382bb997eeb8af0ab",
+      "build/cad/tpu_feet.stl": "3b9e224b6a3f628a0e2b281cccd561d58e2a2b694783304de3489aa5e1c6dc87",
+      "build/cad/tpu_keymat.stl": "c8457264f2e3e5e3817b61b340841120a1478a9a4e6400ed083a8b34aece74bc"
+    },
+    "dirs": {},
+    "ledger": {},
+    "model": null,
+    "opaque": []
+  },
+  "instruments": {
+    "manifold3d": "unknown",
+    "numpy": "2.0.0",
+    "trimesh": "5.1.1"
+  },
+  "verdict": {
+    "passed": true,
+    "measured": 0.0,
+    "limit": 0.0,
+    "units": "pairs",
+    "comparator": "<=",
+    "settles": "part interference",
+    "detail": "0 interfering pairs of 36 (9 booleaned, 4 in surface contact, rest AABB-clear); largest shared volume 0.0000 mm^3 on bottom_shell/knobs_set vs 0.2 mm^3 tolerance; deepest equivalent penetration 0.0000 mm",
+    "evidence": [
+      "<out>/cad-solid/clash_pairs.json"
+    ],
+    "locators": [],
+    "claims": [
+      "geometry",
+      "fit",
+      "assembly",
+      "interference",
+      "mechanical",
+      "cad"
+    ],
+    "tier": 1,
+    "pack": "cad-solid"
+  },
+  "score": {
+    "score": 55,
+    "prior": 55,
+    "source": "solver-pack",
+    "builds": 0,
+    "confirmations": 0,
+    "contradictions": 0,
+    "false_alarms": 0,
+    "prior_builds": 0,
+    "prior_contradictions": 0,
+    "code_digest": "716eca7bf68617672d4566d2a8690bf913a32d691fe7d4205e94d528b713bdf3"
+  },
+  "digest": "30dd34274092b2d59c405cdb6ac3fd7d98ee5a8e6db305d3db7f89b2e43645af"
+}

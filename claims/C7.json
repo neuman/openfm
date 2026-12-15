@@ -1,0 +1,18 @@
+{
+  "statement": "Printed PETG shells and 95A TPU keymat fit a 220 x 220 mm FDM bed with brim, hold overhangs <= 45 deg and bridges <= 15 mm, avoid layer-normal bending loads, and print within 8 hours.",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "FDM printability violations",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "Clean support-free or minimal-support printing on modern 0.4 mm multimaterial printers (Bambu X1C/H2D, Prusa XL/MK4) keeps the build accessible.",
+  "tags": ["bed-fit", "overhang", "bridge-span", "layer-alignment", "print-time"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Check print-oriented STLs (Z=0 bed) against 0.4 mm nozzle bed, overhang, bridge, layer-alignment, and print-time rules",
+    "evaluators": ["fdm.bed_fit", "fdm.overhang", "fdm.bridge_span", "fdm.layer_alignment", "fdm.print_time_est"]
+  },
+  "requirements": ["R4"]
+}

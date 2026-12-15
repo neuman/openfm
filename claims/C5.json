@@ -1,0 +1,18 @@
+{
+  "statement": "Every printed wall satisfies structural and 0.4 mm nozzle perimeter minimums (>= 1.6 mm PETG shell walls, >= 0.8 mm 95A TPU compliant webs, >= 3 perimeters on rigid shells).",
+  "kind": "measurable",
+  "acceptance": {
+    "quantity": "thin wall violations",
+    "comparator": "==",
+    "limit": 0,
+    "units": "count"
+  },
+  "rationale": "At 0.42 mm extrusion width, 3 perimeters need >= 1.26 mm; 1.6 mm PETG walls resist pocket flexing while 0.8-1.0 mm 95A TPU webs flex softly.",
+  "tags": ["wall", "perimeters"],
+  "mechanism": {
+    "by": "solver",
+    "how": "Inward ray-cast wall thickness check on exported meshes plus FDM perimeter count check",
+    "evaluators": ["cad.wall_thickness", "fdm.min_wall"]
+  },
+  "requirements": ["R4", "R5"]
+}

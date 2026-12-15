@@ -1,0 +1,28 @@
+{
+  "batteries": {
+    "main_lipo": {
+      "elements": [
+        {
+          "cold_c": 5.3409,
+          "element": "charger",
+          "flags": [
+            "the cold edge, 5.34 C, is below the B pair 25/85 C, where the B equation extrapolates and reads a cold trip warm (the maker's R/T table would not)"
+          ],
+          "hot_c": 43.4705,
+          "model": "the B equation, B25/85 4250 K"
+        }
+      ],
+      "faults": [],
+      "firmware": [],
+      "headroom": 1.5294999999999987,
+      "unstated": "",
+      "window_c": [
+        0.0,
+        45.0
+      ]
+    }
+  },
+  "boards": [
+    "/home/neuman/Documents/work/openfm/build/pcb/openfm1.kicad_pcb"
+  ]
+}

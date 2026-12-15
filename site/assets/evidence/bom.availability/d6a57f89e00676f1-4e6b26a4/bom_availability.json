@@ -1,0 +1,122 @@
+{
+  "lines": [
+    {
+      "ref": "PCB-6L",
+      "purchase_qty": 5.0,
+      "stock": 9999,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "IC-AC7911BA",
+      "purchase_qty": 5.0,
+      "stock": 1200,
+      "lead_time_weeks": 2.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "IC-CS4344",
+      "purchase_qty": 5.0,
+      "stock": 4500,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "IC-LOGIC-AUDIO",
+      "purchase_qty": 5.0,
+      "stock": 8000,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "IC-PWR-RF",
+      "purchase_qty": 5.0,
+      "stock": 3000,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "SW-EVQP2",
+      "purchase_qty": 210.0,
+      "stock": 25000,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "PASSIVES-LEDS",
+      "purchase_qty": 5.0,
+      "stock": 99999,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "CONN-SMD",
+      "purchase_qty": 5.0,
+      "stock": 5000,
+      "lead_time_weeks": 1.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "PCBA-SVC",
+      "purchase_qty": 5.0,
+      "stock": 9999,
+      "lead_time_weeks": 2.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "DISP-TFT",
+      "purchase_qty": 5.0,
+      "stock": 500,
+      "lead_time_weeks": 1.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "BAT-LIPO",
+      "purchase_qty": 5.0,
+      "stock": 400,
+      "lead_time_weeks": 1.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "SPK-28MM",
+      "purchase_qty": 6.0,
+      "stock": 1000,
+      "lead_time_weeks": 1.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "CTRL-ENCPOT",
+      "purchase_qty": 5.0,
+      "stock": 2000,
+      "lead_time_weeks": 1.0,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    },
+    {
+      "ref": "HW-FASTENERS",
+      "purchase_qty": 5.0,
+      "stock": 5000,
+      "lead_time_weeks": 0.5,
+      "effective_weeks": 0.0,
+      "lifecycle": "active"
+    }
+  ],
+  "unknown": [],
+  "eol": [],
+  "flagged": [],
+  "longest_weeks": 0.0,
+  "longest_ref": "PCB-6L",
+  "lead_time_budget_weeks": 4.0
+}
